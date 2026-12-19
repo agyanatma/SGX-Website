@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { applyMatches, characterId, derive } from "./rules.mjs";
-import { parsePlayerPage } from "./wavu.mjs";
+import { getPlayerPage, parsePlayerPage } from "./wavu.mjs";
 
 const characters = [{ id: 38, name: "Eddy" }, { id: 24, name: "Panda" }, { id: 48, name: "Roger Jr.", wavuName: "Roger" }];
 const ranks = ["Beginner", "1st Dan", "2nd Dan"];
@@ -70,4 +70,20 @@ test("halaman pemain terbaca, termasuk entitas HTML pada nama", () => {
     name: "A & B",
     ratings: [{ chara: "Eddy", rating: 2097, deviation: 67, games: 10726, lastSeen: 1794402706 }],
   });
+});
+
+test("replay: hanya match pemain terdaftar yang disimpan untuk deduplikasi", () => {
+  const players = new Map([["B", { season: {} }]]);
+  const seen = new Set();
+  applyMatches(players, [match({ p2_polaris_id: "C" }), match()], {
+    minGameVersion: 30000, countGames: true, seen,
+  });
+  assert.equal(seen.size, 1);
+  assert.equal(players.get("B").season[24].games, 1);
+});
+
+test("halaman pemain yang tidak ditemukan tidak diminta ulang", async (t) => {
+  const request = t.mock.method(globalThis, "fetch", async () => new Response("", { status: 404 }));
+  await assert.rejects(getPlayerPage("A"), /HTTP 404/);
+  assert.equal(request.mock.callCount(), 1);
 });

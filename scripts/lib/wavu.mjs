@@ -1,25 +1,35 @@
 // Akses Wavu Wank: satu request pada satu waktu, dengan jeda dan ulang bertahap.
 const BASE = process.env.WAVU_BASE ?? "https://wank.wavu.wiki";
-const DELAY_MS = Number(process.env.WAVU_DELAY_MS ?? 1000);
+// Wavu mengizinkan request berurutan tanpa jeda (https://wank.wavu.wiki/api).
+// Jarak minimum antar awal request, termasuk waktu menunggu respons.
+const DELAY_MS = Number(process.env.WAVU_DELAY_MS ?? 0);
 const ATTEMPTS = 5;
 
 export const WINDOW = 700; // detik data replay per request
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
+let nextRequestAt = 0;
+
 async function get(path) {
   for (let attempt = 1; ; attempt++) {
+    const wait = nextRequestAt - performance.now();
+    if (wait > 0) await sleep(Math.ceil(wait));
+    nextRequestAt = performance.now() + DELAY_MS;
     try {
       const response = await fetch(BASE + path, {
         headers: { "User-Agent": "sgx-player-catalog" },
         signal: AbortSignal.timeout(90_000),
       });
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      const body = await response.text();
-      await sleep(DELAY_MS);
-      return body;
+      if (!response.ok) {
+        await response.body?.cancel();
+        throw Object.assign(new Error(`HTTP ${response.status}`), { status: response.status });
+      }
+      return await response.text();
     } catch (error) {
-      if (attempt === ATTEMPTS) throw new Error(`Gagal mengambil ${path}: ${error.message}`);
+      if (attempt === ATTEMPTS || (error.status === 404 && path.startsWith("/player/"))) {
+        throw new Error(`Gagal mengambil ${path}: ${error.message}`);
+      }
       await sleep(5000 * 2 ** (attempt - 1));
     }
   }

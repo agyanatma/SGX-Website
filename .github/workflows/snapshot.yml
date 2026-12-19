@@ -33,9 +33,3 @@ jobs:
           git commit -m "Perbarui snapshot pemain"
           git pull --rebase
           git push
-      # Isi secret ini bila commit dari bot tidak memicu deploy di Vercel.
-      - name: Picu deploy Vercel
-        env:
-          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
-        run: |
-          if [ -n "$HOOK" ]; then curl -fsS -X POST "$HOOK"; fi

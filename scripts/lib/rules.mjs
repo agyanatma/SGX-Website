@@ -8,6 +8,7 @@ export const normalizeId = (tekkenId) => tekkenId.replaceAll("-", "").trim();
 export function applyMatches(players, matches, { minGameVersion, countGames = false, seen = new Set() }) {
   for (const match of matches) {
     if (match.game_version < minGameVersion) continue;
+    if (!players.has(match.p1_polaris_id) && !players.has(match.p2_polaris_id)) continue;
     // API tidak mengirim ID match, jadi pakai waktu + kedua pemain.
     const key = `${match.battle_at}:${match.p1_polaris_id}:${match.p2_polaris_id}`;
     if (seen.has(key)) continue;

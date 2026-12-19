@@ -69,6 +69,27 @@ async function main() {
     throw new Error("Tidak satu pun halaman pemain terbaca; snapshot lama tidak ditimpa.");
   }
 
+  // Kelompokkan pemain baru agar tiap waktu replay cukup dibaca sekali.
+  const pending = new Map();
+  const backfills = new Map();
+  for (const player of players.values()) {
+    if (player.backfilled || !fresh.has(player.tekkenId)) continue;
+    const played = player.ratings.filter((r) => r.charaId !== null && r.lastSeen >= seasonStart);
+    backfills.set(player, played.length);
+    for (const { lastSeen } of played) {
+      const at = lastSeen + 1;
+      if (!pending.has(at)) pending.set(at, new Map());
+      pending.get(at).set(player.tekkenId, player);
+    }
+  }
+
+  function fillAt(at, matches) {
+    const group = pending.get(at);
+    if (!group) return;
+    applyMatches(group, matches, { minGameVersion });
+    pending.delete(at);
+  }
+
   // 2. Match baru sejak run sebelumnya, untuk pemain yang sudah pernah diisi.
   const known = new Map([...players].filter(([, p]) => p.backfilled));
   if (sameSeason && known.size) {
@@ -76,25 +97,20 @@ async function main() {
     const total = Math.max(0, Math.ceil((end - start) / WINDOW));
     const seen = new Set();
     for (let i = 0; i < total; i++) {
-      const matches = (await getReplays(end - i * WINDOW))
-        .filter((m) => m.battle_at > start && m.battle_at <= end);
-      applyMatches(known, matches, { minGameVersion, countGames: true, seen });
+      const at = end - i * WINDOW;
+      const matches = await getReplays(at);
+      fillAt(at, matches);
+      const recent = matches.filter((m) => m.battle_at > start && m.battle_at <= end);
+      applyMatches(known, recent, { minGameVersion, countGames: true, seen });
       if ((i + 1) % 25 === 0 || i + 1 === total) console.log(`Pindai ${i + 1}/${total}`);
     }
   }
 
-  // 3. Pengisian cepat untuk pemain baru.
-  const windows = new Map();
-  for (const player of players.values()) {
-    if (player.backfilled || !fresh.has(player.tekkenId)) continue;
-    const played = player.ratings.filter((r) => r.charaId !== null && r.lastSeen >= seasonStart);
-    for (const { lastSeen } of played) {
-      const at = lastSeen + 1;
-      if (!windows.has(at)) windows.set(at, await getReplays(at));
-      applyMatches(new Map([[player.tekkenId, player]]), windows.get(at), { minGameVersion });
-    }
+  // 3. Ambil hanya waktu yang belum tercakup pemindaian harian.
+  for (const at of pending.keys()) fillAt(at, await getReplays(at));
+  for (const [player, count] of backfills) {
     player.backfilled = true;
-    console.log(`${player.slug}: diisi, ${Object.keys(player.season).length}/${played.length} karakter`);
+    console.log(`${player.slug}: diisi, ${Object.keys(player.season).length}/${count} karakter`);
   }
 
   const snapshot = {

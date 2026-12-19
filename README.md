@@ -30,6 +30,8 @@ Buka http://localhost:8788. Next.js membuat HTML untuk setiap halaman, termasuk 
 
 Untuk deploy otomatis dari Git, sambungkan repo ke proyek Pages. Gunakan branch produksi `main`, perintah build `npm run build:production`, dan direktori output `out`. Atur `NODE_VERSION` ke versi Node.js 22.19 atau lebih baru di pengaturan build Pages.
 
+Workflow **Snapshot harian** memperbarui `data/snapshot.json` setiap hari dan mendorong perubahan ke `main`. Cloudflare Pages menjalankan build produksi saat menerima push tersebut. Untuk memperbarui data di luar jadwal, jalankan **Snapshot harian** dari tab Actions pada branch `main`.
+
 Untuk upload manual lewat Wrangler, gunakan proyek Pages yang sudah ada atau buat dengan `npx wrangler pages project create`. Samakan `name` di `wrangler.jsonc` dengan nama proyek. Setelah login lewat `npx wrangler login`, jalankan build dan upload dalam satu langkah:
 
 ```bash
@@ -44,7 +46,7 @@ Setiap build membuat ulang [sitemap](https://sgxesports.web.id/sitemap.xml) dan 
 
 `npm run build:production` menjalankan `npm run test:seo -- --production` sebelum deploy. Pemeriksaan ini mencakup domain, akses perayap di robots.txt, tautan antarbahasa, metadata, data terstruktur, gambar pratinjau, dan kesesuaian daftar URL dengan HTML di `out/`. Untuk hasil build lokal, jalankan `NEXT_PUBLIC_SITE_URL=http://localhost:8788 npm run test:seo`.
 
-Setelah deploy, pastikan Cloudflare mengizinkan perayap pencarian mengakses halaman publik. Daftarkan `https://sgxesports.web.id/sitemap.xml` di Google Search Console dan Bing Webmaster Tools. Workflow GitHub Pages lama hanya menerbitkan folder `site/`, terpisah dari ekspor Next.js di `out/`.
+Setelah deploy, pastikan Cloudflare mengizinkan perayap pencarian mengakses halaman publik. Daftarkan `https://sgxesports.web.id/sitemap.xml` di Google Search Console dan Bing Webmaster Tools.
 
 ## Mengisi data lewat /kelola
 
