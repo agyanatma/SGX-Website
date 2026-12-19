@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-19T03:53:34.000Z",
+  "updatedAt": "2026-12-19T04:09:19.000Z",
   "season": 3,
-  "scannedUntil": 1797652414,
+  "scannedUntil": 1797653359,
   "gamesCountedSince": "2026-12-04T11:38:04.000Z",
   "players": [
     {
@@ -4875,6 +4875,173 @@
           "rankName": "God of Destruction IV"
         },
         "cardCharaId": 9
+      }
+    },
+    {
+      "tekkenId": "5EDAq3QEJHTr",
+      "slug": "sweet_martabak",
+      "name": "Sweet Martabak",
+      "inGameName": "Sweet Martabak",
+      "ratings": [
+        {
+          "charaId": 23,
+          "chara": "Kuma",
+          "rating": 1712,
+          "deviation": 72,
+          "games": 2122,
+          "lastSeen": 1793631327
+        },
+        {
+          "charaId": 24,
+          "chara": "Panda",
+          "rating": 1668,
+          "deviation": 71,
+          "games": 183,
+          "lastSeen": 1794316533
+        },
+        {
+          "charaId": 38,
+          "chara": "Eddy",
+          "rating": 1829,
+          "deviation": 208,
+          "games": 15,
+          "lastSeen": 1712037425
+        },
+        {
+          "charaId": 45,
+          "chara": "Miary Zo",
+          "rating": 1311,
+          "deviation": 123,
+          "games": 41,
+          "lastSeen": 1764765852
+        },
+        {
+          "charaId": 41,
+          "chara": "Clive",
+          "rating": 1289,
+          "deviation": 159,
+          "games": 38,
+          "lastSeen": 1735128584
+        },
+        {
+          "charaId": 34,
+          "chara": "Azucena",
+          "rating": 1286,
+          "deviation": 130,
+          "games": 35,
+          "lastSeen": 1784293182
+        },
+        {
+          "charaId": 5,
+          "chara": "Xiaoyu",
+          "rating": 1274,
+          "deviation": 122,
+          "games": 172,
+          "lastSeen": 1792294033
+        },
+        {
+          "charaId": 28,
+          "chara": "Zafina",
+          "rating": 1266,
+          "deviation": 221,
+          "games": 5,
+          "lastSeen": 1714821272
+        },
+        {
+          "charaId": 44,
+          "chara": "Armor King",
+          "rating": 1219,
+          "deviation": 174,
+          "games": 10,
+          "lastSeen": 1760449435
+        },
+        {
+          "charaId": 11,
+          "chara": "Asuka",
+          "rating": 1211,
+          "deviation": 159,
+          "games": 43,
+          "lastSeen": 1731845523
+        },
+        {
+          "charaId": 48,
+          "chara": "Roger",
+          "rating": 1189,
+          "deviation": 131,
+          "games": 10,
+          "lastSeen": 1794496359
+        },
+        {
+          "charaId": 40,
+          "chara": "Heihachi",
+          "rating": 1188,
+          "deviation": 181,
+          "games": 15,
+          "lastSeen": 1728280515
+        },
+        {
+          "charaId": 0,
+          "chara": "Paul",
+          "rating": 1184,
+          "deviation": 227,
+          "games": 4,
+          "lastSeen": 1726145502
+        },
+        {
+          "charaId": 33,
+          "chara": "Reina",
+          "rating": 1062,
+          "deviation": 172,
+          "games": 4,
+          "lastSeen": 1793105493
+        }
+      ],
+      "season": {
+        "5": {
+          "rank": 28,
+          "lastSeen": 1792294033,
+          "games": 0
+        },
+        "23": {
+          "rank": 31,
+          "lastSeen": 1793631327,
+          "games": 0
+        },
+        "24": {
+          "rank": 30,
+          "lastSeen": 1794316533,
+          "games": 0
+        },
+        "33": {
+          "rank": 28,
+          "lastSeen": 1793105493,
+          "games": 0
+        },
+        "34": {
+          "rank": 27,
+          "lastSeen": 1784293182,
+          "games": 0
+        },
+        "48": {
+          "rank": 29,
+          "lastSeen": 1794496359,
+          "games": 0
+        }
+      },
+      "backfilled": true,
+      "top": {
+        "rating": {
+          "charaId": 38,
+          "chara": "Eddy",
+          "value": 1829
+        },
+        "rank": {
+          "charaId": 23,
+          "chara": "Kuma",
+          "rankId": 31,
+          "rankName": "God of Destruction II"
+        },
+        "cardCharaId": 23
       }
     }
   ]
