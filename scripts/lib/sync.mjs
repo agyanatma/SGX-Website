@@ -1,11 +1,11 @@
 import { mkdir, mkdtemp, rename, rm, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { cms } from "./strapi.mjs";
-import { content } from "./content.mjs";
+import { branding, content } from "./content.mjs";
 import { mediaWriter } from "./media.mjs";
 
 const folders = ["public/characters", "public/ranks", "public/mitra", "public/turnamen"];
-const artwork = ["public/naga.webp", "public/sgx-logo.webp", "assets/SGX.png"];
+const artwork = Object.values(branding).filter((path) => !folders.includes(dirname(path)));
 
 async function json(path, value) {
   await writeFile(path, JSON.stringify(value, (_, v) => v ?? undefined, 2) + "\n");

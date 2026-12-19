@@ -51,7 +51,7 @@ const site = {
   profile: { activities: null, highlight: null, logo: image, banner: image, brandArtwork: image, characterPlaceholder: image, base: role },
   contact: { whatsapp: "https://wa.me/1", discord: "https://discord.gg/x", instagram: "https://instagram.com/x", address: "Semarang" },
   "team-members": [{ name: "Rio", role }],
-  quotes: [{ role: null, name: "Rio", text: { indonesian: "Halo" } }],
+  quotes: [{ name: "Rio", text: { indonesian: "Halo" } }],
   partners: [{ name: "A", documentId: "a", approved: true, type: "media", support: null, logo: image },
     { name: "B", documentId: "b", approved: false, type: "media", support: null, logo: { url: "https://untrusted.example/image" } }],
   tournaments: [{ name: "Open", location: null, about: null, date: "2026-01-02", partners: [{ documentId: "a" }, { documentId: "b" }],

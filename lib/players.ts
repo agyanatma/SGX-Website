@@ -21,7 +21,7 @@ type Snapshot = {
     season: Record<string, { rank: number; lastSeen: number }>;
     top: {
       rating: { charaId: number | null; chara: string; value: number } | null;
-      rank: { chara: string; rankId: number; rankName: string } | null;
+      rank: { charaId: number; chara: string; rankId: number; rankName: string } | null;
       cardCharaId: number | null;
     };
   }[];
@@ -101,8 +101,8 @@ export const players = data.players
       },
       rank: p.top.rank && {
         id: p.top.rank.rankId,
-        name: p.top.rank.rankName,
-        chara: p.top.rank.chara,
+        name: ranks[p.top.rank.rankId] ?? p.top.rank.rankName,
+        chara: characterName(p.top.rank.charaId, p.top.rank.chara),
         emblem: rankEmblem(p.top.rank.rankId),
       },
       latest: latest && { chara: latest.chara, at: latest.lastSeen },

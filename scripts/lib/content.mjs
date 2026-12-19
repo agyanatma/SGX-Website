@@ -10,7 +10,7 @@ const contact = z.object({
   youtube: optionalLink.transform((v) => v ?? ""), tiktok: optionalLink.transform((v) => v ?? ""),
   email: z.email().or(z.literal("")).nullish().transform((v) => v ?? ""),
 });
-const branding = {
+export const branding = {
   logo: "public/sgx-logo.webp", banner: "public/naga.webp",
   brandArtwork: "assets/SGX.png", characterPlaceholder: "public/characters/placeholder.svg",
 };
@@ -19,7 +19,7 @@ const profile = z.object({
   highlight: translation.nullable(), logo: media, banner: media, brandArtwork: media, characterPlaceholder: media,
 });
 const member = z.object({ name: text, role: translation });
-const quote = member.extend({ role: translation.nullable(), text: translation });
+const quote = member.extend({ role: translation.nullish(), text: translation });
 const partner = z.object({
   documentId: text, name: text, type: z.enum(["sponsor", "tempat", "media", "komunitas", "lainnya"]),
   approved: z.boolean(), support: translation.nullable(), events: z.string().nullish(), link: optionalLink,
