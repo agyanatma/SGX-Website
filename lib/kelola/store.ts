@@ -272,7 +272,7 @@ export async function saveContacts(form: FormData) {
   };
   await write("contacts", {
     ...old,
-    whatsapp: link("whatsapp", "Grup WhatsApp"),
+    whatsapp: link("whatsapp", "Tautan WhatsApp"),
     discord: link("discord", "Server Discord"),
     instagram: link("instagram", "Instagram"),
     youtube: link("youtube", "YouTube"),

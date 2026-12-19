@@ -32,7 +32,7 @@ const id = {
     title: "Gabung SGX",
     text: "Pilih tempat ngobrolnya. Tautan dibuka di tab baru.",
     close: "Tutup",
-    whatsapp: "Grup WhatsApp",
+    whatsapp: "Chat di WhatsApp",
     discord: "Server Discord",
   },
   collab: {
@@ -42,7 +42,7 @@ const id = {
     email: "Kirim email",
   },
   channels: {
-    whatsapp: "Grup komunitas",
+    whatsapp: "Chat langsung",
     discord: "Server komunitas",
   },
   data: {
@@ -64,7 +64,7 @@ const id = {
     tagline: "Rumah komunitas fighting game Semarang",
     whatTitle: "SGX itu apa?",
     whatLead: "SGX Esport Semarang adalah komunitas fighting game di Semarang yang saat ini fokus di Tekken 8.",
-    whatText: "Penggemar fighting game dari Semarang dan sekitarnya bisa bergabung lewat grup WhatsApp atau server Discord kami.",
+    whatText: "Penggemar fighting game dari Semarang dan sekitarnya bisa menghubungi kami lewat WhatsApp atau bergabung lewat server Discord kami.",
     whatMore: "Selengkapnya tentang SGX",
     facts: {
       game: "Game",
@@ -187,13 +187,13 @@ const id = {
     map: "Lihat peta",
     team: "Pengurus",
     joinTitle: "Mau ikut main?",
-    joinText: "Gabung lewat grup WhatsApp atau server Discord SGX.",
+    joinText: "Hubungi SGX lewat WhatsApp atau gabung ke server Discord kami.",
   },
   contact: {
     title: "Kontak",
     heading: "Hubungi kami",
     description: "Hubungi SGX Esport Semarang lewat WhatsApp, Discord, email, atau media sosial.",
-    lead: "Cara tercepat menghubungi SGX adalah lewat grup WhatsApp atau server Discord. Untuk kerja sama, kirim email atau pesan di media sosial kami.",
+    lead: "Cara tercepat menghubungi SGX adalah lewat WhatsApp atau server Discord. Untuk kerja sama, kirim email atau pesan di media sosial kami.",
     address: "Alamat",
     map: "Buka di Google Maps",
   },
@@ -237,7 +237,7 @@ const en: Dictionary = {
     title: "Join SGX",
     text: "Pick where you'd like to chat. Links open in a new tab.",
     close: "Close",
-    whatsapp: "WhatsApp group",
+    whatsapp: "Chat on WhatsApp",
     discord: "Discord server",
   },
   collab: {
@@ -247,7 +247,7 @@ const en: Dictionary = {
     email: "Send an email",
   },
   channels: {
-    whatsapp: "Community group",
+    whatsapp: "Direct chat",
     discord: "Community server",
   },
   data: {
@@ -268,7 +268,7 @@ const en: Dictionary = {
     tagline: "Home to Semarang's fighting game community",
     whatTitle: "What is SGX?",
     whatLead: "SGX Esport Semarang is a fighting game community in Semarang, Indonesia, currently focused on Tekken 8.",
-    whatText: "If you play fighting games in or around the city, you can join our WhatsApp group or Discord server.",
+    whatText: "If you play fighting games in or around the city, message us on WhatsApp or join our Discord server.",
     whatMore: "More about SGX",
     facts: {
       game: "Game",
@@ -391,13 +391,13 @@ const en: Dictionary = {
     map: "View map",
     team: "Committee",
     joinTitle: "Want to play?",
-    joinText: "Join through the SGX WhatsApp group or Discord server.",
+    joinText: "Message SGX on WhatsApp or join our Discord server.",
   },
   contact: {
     title: "Contact",
     heading: "Contact us",
     description: "Reach SGX Esport Semarang on WhatsApp, Discord, email or social media.",
-    lead: "The quickest way to reach SGX is the WhatsApp group or the Discord server. For partnerships, email us or message us on social media.",
+    lead: "The quickest way to reach SGX is through WhatsApp or Discord. For partnerships, email us or message us on social media.",
     address: "Address",
     map: "Open in Google Maps",
   },

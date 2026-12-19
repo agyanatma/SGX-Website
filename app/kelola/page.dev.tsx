@@ -252,7 +252,7 @@ export default async function Kelola() {
             <Field label="TikTok" name="tiktok" type="url" value={contacts.tiktok} placeholder="https://www.tiktok.com/@" />
             <Field label="Instagram" name="instagram" type="url" value={contacts.instagram} required />
             <Field label="YouTube" name="youtube" type="url" value={contacts.youtube} required />
-            <Field label="Grup WhatsApp" name="whatsapp" type="url" value={contacts.whatsapp} required />
+            <Field label="Tautan WhatsApp" name="whatsapp" type="url" value={contacts.whatsapp} required />
             <Field label="Server Discord" name="discord" type="url" value={contacts.discord} required />
             <Field label="Alamat" name="address" value={contacts.address} required wide />
           </DataForm>
