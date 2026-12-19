@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-07T05:54:06.000Z",
+  "updatedAt": "2026-12-19T03:10:35.000Z",
   "season": 3,
-  "scannedUntil": 1796622846,
+  "scannedUntil": 1797649835,
   "gamesCountedSince": "2026-12-04T11:38:04.000Z",
   "players": [
     {
@@ -14,7 +14,7 @@
           "charaId": 48,
           "chara": "Roger",
           "rating": 1968,
-          "deviation": 64,
+          "deviation": 66,
           "games": 210,
           "lastSeen": 1796567028
         },
@@ -22,39 +22,47 @@
           "charaId": 40,
           "chara": "Heihachi",
           "rating": 1963,
-          "deviation": 66,
+          "deviation": 69,
           "games": 1553,
           "lastSeen": 1796522086
         },
         {
-          "charaId": 36,
-          "chara": "Raven",
-          "rating": 1928,
-          "deviation": 74,
-          "games": 520,
-          "lastSeen": 1791815902
+          "charaId": 42,
+          "chara": "Anna",
+          "rating": 1878,
+          "deviation": 67,
+          "games": 918,
+          "lastSeen": 1796995618
         },
         {
           "charaId": 1,
           "chara": "Law",
-          "rating": 1876,
-          "deviation": 73,
-          "games": 3180,
-          "lastSeen": 1791935417
+          "rating": 1865,
+          "deviation": 64,
+          "games": 3225,
+          "lastSeen": 1797352226
         },
         {
           "charaId": 34,
           "chara": "Azucena",
           "rating": 1942,
-          "deviation": 83,
+          "deviation": 85,
           "games": 3396,
           "lastSeen": 1786848277
+        },
+        {
+          "charaId": 36,
+          "chara": "Raven",
+          "rating": 1928,
+          "deviation": 76,
+          "games": 520,
+          "lastSeen": 1791815902
         },
         {
           "charaId": 45,
           "chara": "Miary Zo",
           "rating": 1899,
-          "deviation": 89,
+          "deviation": 91,
           "games": 407,
           "lastSeen": 1784298555
         },
@@ -62,7 +70,7 @@
           "charaId": 46,
           "chara": "Kunimitsu",
           "rating": 1827,
-          "deviation": 91,
+          "deviation": 92,
           "games": 321,
           "lastSeen": 1783735029
         },
@@ -70,7 +78,7 @@
           "charaId": 0,
           "chara": "Paul",
           "rating": 1821,
-          "deviation": 79,
+          "deviation": 81,
           "games": 1038,
           "lastSeen": 1788705396
         },
@@ -78,7 +86,7 @@
           "charaId": 44,
           "chara": "Armor King",
           "rating": 1787,
-          "deviation": 97,
+          "deviation": 99,
           "games": 382,
           "lastSeen": 1779288293
         },
@@ -86,23 +94,15 @@
           "charaId": 47,
           "chara": "Bob",
           "rating": 1756,
-          "deviation": 81,
+          "deviation": 83,
           "games": 197,
           "lastSeen": 1787668638
-        },
-        {
-          "charaId": 42,
-          "chara": "Anna",
-          "rating": 1923,
-          "deviation": 119,
-          "games": 843,
-          "lastSeen": 1769039382
         },
         {
           "charaId": 43,
           "chara": "Fahkumram",
           "rating": 1772,
-          "deviation": 132,
+          "deviation": 133,
           "games": 125,
           "lastSeen": 1752762194
         },
@@ -110,7 +110,7 @@
           "charaId": 33,
           "chara": "Reina",
           "rating": 1746,
-          "deviation": 155,
+          "deviation": 156,
           "games": 633,
           "lastSeen": 1731651949
         },
@@ -118,7 +118,7 @@
           "charaId": 13,
           "chara": "Feng",
           "rating": 1746,
-          "deviation": 129,
+          "deviation": 130,
           "games": 544,
           "lastSeen": 1795239776
         },
@@ -126,7 +126,7 @@
           "charaId": 9,
           "chara": "Steve",
           "rating": 1741,
-          "deviation": 152,
+          "deviation": 153,
           "games": 183,
           "lastSeen": 1735023299
         },
@@ -134,7 +134,7 @@
           "charaId": 6,
           "chara": "Jin",
           "rating": 1738,
-          "deviation": 120,
+          "deviation": 122,
           "games": 410,
           "lastSeen": 1763789480
         },
@@ -142,7 +142,7 @@
           "charaId": 41,
           "chara": "Clive",
           "rating": 1738,
-          "deviation": 152,
+          "deviation": 153,
           "games": 278,
           "lastSeen": 1735313023
         },
@@ -150,7 +150,7 @@
           "charaId": 22,
           "chara": "Lee",
           "rating": 1727,
-          "deviation": 153,
+          "deviation": 154,
           "games": 250,
           "lastSeen": 1734237176
         },
@@ -158,7 +158,7 @@
           "charaId": 12,
           "chara": "Devil Jin",
           "rating": 1705,
-          "deviation": 132,
+          "deviation": 133,
           "games": 68,
           "lastSeen": 1754312286
         },
@@ -166,7 +166,7 @@
           "charaId": 10,
           "chara": "Jack-8",
           "rating": 1689,
-          "deviation": 170,
+          "deviation": 171,
           "games": 222,
           "lastSeen": 1716548627
         },
@@ -174,7 +174,7 @@
           "charaId": 8,
           "chara": "Kazuya",
           "rating": 1683,
-          "deviation": 132,
+          "deviation": 133,
           "games": 193,
           "lastSeen": 1753592032
         },
@@ -182,7 +182,7 @@
           "charaId": 39,
           "chara": "Lidia",
           "rating": 1676,
-          "deviation": 144,
+          "deviation": 145,
           "games": 1350,
           "lastSeen": 1742980036
         },
@@ -190,7 +190,7 @@
           "charaId": 23,
           "chara": "Kuma",
           "rating": 1647,
-          "deviation": 167,
+          "deviation": 168,
           "games": 171,
           "lastSeen": 1720281440
         },
@@ -206,7 +206,7 @@
           "charaId": 18,
           "chara": "Alisa",
           "rating": 1571,
-          "deviation": 172,
+          "deviation": 173,
           "games": 49,
           "lastSeen": 1714127835
         },
@@ -214,7 +214,7 @@
           "charaId": 16,
           "chara": "Leo",
           "rating": 1544,
-          "deviation": 161,
+          "deviation": 162,
           "games": 53,
           "lastSeen": 1727007955
         },
@@ -222,7 +222,7 @@
           "charaId": 35,
           "chara": "Victor",
           "rating": 1525,
-          "deviation": 139,
+          "deviation": 140,
           "games": 200,
           "lastSeen": 1748591224
         },
@@ -230,7 +230,7 @@
           "charaId": 29,
           "chara": "Leroy",
           "rating": 1406,
-          "deviation": 187,
+          "deviation": 188,
           "games": 10,
           "lastSeen": 1725702300
         },
@@ -238,7 +238,7 @@
           "charaId": 17,
           "chara": "Lars",
           "rating": 1377,
-          "deviation": 184,
+          "deviation": 185,
           "games": 21,
           "lastSeen": 1716450461
         },
@@ -246,7 +246,7 @@
           "charaId": 3,
           "chara": "Yoshimitsu",
           "rating": 1376,
-          "deviation": 161,
+          "deviation": 162,
           "games": 63,
           "lastSeen": 1726904759
         },
@@ -267,8 +267,8 @@
         },
         "1": {
           "rank": 33,
-          "lastSeen": 1791935417,
-          "games": 0
+          "lastSeen": 1797352226,
+          "games": 45
         },
         "13": {
           "rank": 29,
@@ -289,6 +289,11 @@
           "rank": 34,
           "lastSeen": 1796522086,
           "games": 2
+        },
+        "42": {
+          "rank": 31,
+          "lastSeen": 1796995618,
+          "games": 75
         },
         "44": {
           "rank": 29,
@@ -342,7 +347,7 @@
           "charaId": 43,
           "chara": "Fahkumram",
           "rating": 1788,
-          "deviation": 68,
+          "deviation": 71,
           "games": 471,
           "lastSeen": 1794477467
         },
@@ -350,7 +355,7 @@
           "charaId": 13,
           "chara": "Feng",
           "rating": 1769,
-          "deviation": 64,
+          "deviation": 67,
           "games": 2453,
           "lastSeen": 1796369573
         },
@@ -358,7 +363,7 @@
           "charaId": 38,
           "chara": "Eddy",
           "rating": 1739,
-          "deviation": 185,
+          "deviation": 186,
           "games": 9,
           "lastSeen": 1749784056
         },
@@ -366,7 +371,7 @@
           "charaId": 29,
           "chara": "Leroy",
           "rating": 1636,
-          "deviation": 134,
+          "deviation": 135,
           "games": 451,
           "lastSeen": 1751788028
         }
@@ -406,34 +411,18 @@
       "inGameName": "SGX | Fael",
       "ratings": [
         {
-          "charaId": 28,
-          "chara": "Zafina",
-          "rating": 1724,
-          "deviation": 75,
-          "games": 640,
-          "lastSeen": 1795061418
-        },
-        {
           "charaId": 8,
           "chara": "Kazuya",
-          "rating": 1624,
-          "deviation": 67,
-          "games": 3129,
-          "lastSeen": 1796218011
-        },
-        {
-          "charaId": 40,
-          "chara": "Heihachi",
-          "rating": 1619,
-          "deviation": 73,
-          "games": 178,
-          "lastSeen": 1795076913
+          "rating": 1602,
+          "deviation": 66,
+          "games": 3135,
+          "lastSeen": 1797065698
         },
         {
           "charaId": 44,
           "chara": "Armor King",
           "rating": 1549,
-          "deviation": 66,
+          "deviation": 69,
           "games": 117,
           "lastSeen": 1795431288
         },
@@ -441,7 +430,7 @@
           "charaId": 43,
           "chara": "Fahkumram",
           "rating": 1509,
-          "deviation": 67,
+          "deviation": 70,
           "games": 278,
           "lastSeen": 1796034681
         },
@@ -449,7 +438,7 @@
           "charaId": 22,
           "chara": "Lee",
           "rating": 1495,
-          "deviation": 69,
+          "deviation": 71,
           "games": 831,
           "lastSeen": 1794219453
         },
@@ -457,23 +446,31 @@
           "charaId": 7,
           "chara": "Bryan",
           "rating": 1465,
-          "deviation": 72,
+          "deviation": 74,
           "games": 445,
           "lastSeen": 1795062576
         },
         {
-          "charaId": 15,
-          "chara": "Dragunov",
-          "rating": 1403,
-          "deviation": 75,
-          "games": 189,
-          "lastSeen": 1793425390
+          "charaId": 28,
+          "chara": "Zafina",
+          "rating": 1724,
+          "deviation": 77,
+          "games": 640,
+          "lastSeen": 1795061418
+        },
+        {
+          "charaId": 40,
+          "chara": "Heihachi",
+          "rating": 1619,
+          "deviation": 76,
+          "games": 178,
+          "lastSeen": 1795076913
         },
         {
           "charaId": 3,
           "chara": "Yoshimitsu",
           "rating": 1562,
-          "deviation": 81,
+          "deviation": 83,
           "games": 1429,
           "lastSeen": 1791036296
         },
@@ -481,7 +478,7 @@
           "charaId": 12,
           "chara": "Devil Jin",
           "rating": 1528,
-          "deviation": 78,
+          "deviation": 80,
           "games": 2108,
           "lastSeen": 1792654295
         },
@@ -489,23 +486,31 @@
           "charaId": 41,
           "chara": "Clive",
           "rating": 1449,
-          "deviation": 101,
+          "deviation": 102,
           "games": 262,
           "lastSeen": 1779768678
         },
         {
           "charaId": 6,
           "chara": "Jin",
-          "rating": 1408,
-          "deviation": 89,
-          "games": 243,
-          "lastSeen": 1796306515
+          "rating": 1412,
+          "deviation": 81,
+          "games": 251,
+          "lastSeen": 1797064572
+        },
+        {
+          "charaId": 15,
+          "chara": "Dragunov",
+          "rating": 1403,
+          "deviation": 77,
+          "games": 189,
+          "lastSeen": 1793425390
         },
         {
           "charaId": 2,
           "chara": "King",
           "rating": 1376,
-          "deviation": 107,
+          "deviation": 109,
           "games": 62,
           "lastSeen": 1773407579
         },
@@ -513,7 +518,7 @@
           "charaId": 35,
           "chara": "Victor",
           "rating": 1441,
-          "deviation": 151,
+          "deviation": 152,
           "games": 59,
           "lastSeen": 1737980211
         },
@@ -521,7 +526,7 @@
           "charaId": 33,
           "chara": "Reina",
           "rating": 1421,
-          "deviation": 110,
+          "deviation": 112,
           "games": 96,
           "lastSeen": 1786600791
         },
@@ -529,7 +534,7 @@
           "charaId": 21,
           "chara": "Nina",
           "rating": 1320,
-          "deviation": 148,
+          "deviation": 149,
           "games": 22,
           "lastSeen": 1768115844
         },
@@ -537,7 +542,7 @@
           "charaId": 10,
           "chara": "Jack-8",
           "rating": 1315,
-          "deviation": 212,
+          "deviation": 213,
           "games": 4,
           "lastSeen": 1744638158
         },
@@ -545,7 +550,7 @@
           "charaId": 1,
           "chara": "Law",
           "rating": 1299,
-          "deviation": 154,
+          "deviation": 155,
           "games": 28,
           "lastSeen": 1740492174
         },
@@ -553,7 +558,7 @@
           "charaId": 19,
           "chara": "Claudio",
           "rating": 1293,
-          "deviation": 135,
+          "deviation": 137,
           "games": 326,
           "lastSeen": 1760957916
         },
@@ -561,7 +566,7 @@
           "charaId": 18,
           "chara": "Alisa",
           "rating": 1271,
-          "deviation": 150,
+          "deviation": 151,
           "games": 68,
           "lastSeen": 1748774303
         },
@@ -569,7 +574,7 @@
           "charaId": 32,
           "chara": "Jun",
           "rating": 1207,
-          "deviation": 247,
+          "deviation": 248,
           "games": 2,
           "lastSeen": 1746621716
         },
@@ -577,7 +582,7 @@
           "charaId": 9,
           "chara": "Steve",
           "rating": 1143,
-          "deviation": 205,
+          "deviation": 206,
           "games": 7,
           "lastSeen": 1746869047
         },
@@ -585,7 +590,7 @@
           "charaId": 13,
           "chara": "Feng",
           "rating": 1013,
-          "deviation": 227,
+          "deviation": 228,
           "games": 3,
           "lastSeen": 1750302166
         }
@@ -598,8 +603,8 @@
         },
         "6": {
           "rank": 29,
-          "lastSeen": 1796306515,
-          "games": 0
+          "lastSeen": 1797064572,
+          "games": 8
         },
         "7": {
           "rank": 29,
@@ -608,8 +613,8 @@
         },
         "8": {
           "rank": 31,
-          "lastSeen": 1796218011,
-          "games": 0
+          "lastSeen": 1797065698,
+          "games": 6
         },
         "12": {
           "rank": 30,
@@ -682,32 +687,32 @@
         {
           "charaId": 21,
           "chara": "Nina",
-          "rating": 1654,
-          "deviation": 61,
-          "games": 3906,
-          "lastSeen": 1796568764
+          "rating": 1824,
+          "deviation": 62,
+          "games": 3964,
+          "lastSeen": 1797062031
+        },
+        {
+          "charaId": 8,
+          "chara": "Kazuya",
+          "rating": 1582,
+          "deviation": 62,
+          "games": 3758,
+          "lastSeen": 1797624422
         },
         {
           "charaId": 32,
           "chara": "Jun",
           "rating": 1539,
-          "deviation": 72,
+          "deviation": 74,
           "games": 3442,
           "lastSeen": 1792851964
-        },
-        {
-          "charaId": 8,
-          "chara": "Kazuya",
-          "rating": 1535,
-          "deviation": 62,
-          "games": 3657,
-          "lastSeen": 1796546414
         },
         {
           "charaId": 44,
           "chara": "Armor King",
           "rating": 1382,
-          "deviation": 91,
+          "deviation": 93,
           "games": 395,
           "lastSeen": 1784467160
         },
@@ -715,7 +720,7 @@
           "charaId": 33,
           "chara": "Reina",
           "rating": 1276,
-          "deviation": 82,
+          "deviation": 84,
           "games": 86,
           "lastSeen": 1788619861
         },
@@ -723,7 +728,7 @@
           "charaId": 41,
           "chara": "Clive",
           "rating": 1495,
-          "deviation": 152,
+          "deviation": 153,
           "games": 297,
           "lastSeen": 1735137086
         },
@@ -731,7 +736,7 @@
           "charaId": 11,
           "chara": "Asuka",
           "rating": 1472,
-          "deviation": 155,
+          "deviation": 156,
           "games": 555,
           "lastSeen": 1735223116
         },
@@ -739,7 +744,7 @@
           "charaId": 40,
           "chara": "Heihachi",
           "rating": 1426,
-          "deviation": 133,
+          "deviation": 134,
           "games": 545,
           "lastSeen": 1774256595
         },
@@ -747,7 +752,7 @@
           "charaId": 12,
           "chara": "Devil Jin",
           "rating": 1365,
-          "deviation": 156,
+          "deviation": 157,
           "games": 176,
           "lastSeen": 1774788494
         },
@@ -763,7 +768,7 @@
           "charaId": 3,
           "chara": "Yoshimitsu",
           "rating": 1148,
-          "deviation": 155,
+          "deviation": 156,
           "games": 65,
           "lastSeen": 1735308014
         }
@@ -776,8 +781,8 @@
         },
         "8": {
           "rank": 31,
-          "lastSeen": 1796546414,
-          "games": 29
+          "lastSeen": 1797624422,
+          "games": 130
         },
         "12": {
           "rank": 25,
@@ -786,8 +791,8 @@
         },
         "21": {
           "rank": 32,
-          "lastSeen": 1796568764,
-          "games": 81
+          "lastSeen": 1797062031,
+          "games": 139
         },
         "32": {
           "rank": 30,
@@ -815,7 +820,7 @@
         "rating": {
           "charaId": 21,
           "chara": "Nina",
-          "value": 1654
+          "value": 1824
         },
         "rank": {
           "charaId": 21,
@@ -835,96 +840,96 @@
         {
           "charaId": 48,
           "chara": "Roger",
-          "rating": 2028,
-          "deviation": 67,
-          "games": 311,
-          "lastSeen": 1794823955
+          "rating": 2023,
+          "deviation": 68,
+          "games": 312,
+          "lastSeen": 1797139369
         },
         {
           "charaId": 7,
           "chara": "Bryan",
           "rating": 2010,
-          "deviation": 73,
+          "deviation": 75,
           "games": 4354,
           "lastSeen": 1791856020
         },
         {
           "charaId": 42,
           "chara": "Anna",
-          "rating": 1913,
+          "rating": 1915,
           "deviation": 63,
-          "games": 1726,
-          "lastSeen": 1796233538
+          "games": 1839,
+          "lastSeen": 1797184012
         },
         {
           "charaId": 46,
           "chara": "Kunimitsu",
           "rating": 1808,
-          "deviation": 67,
+          "deviation": 70,
           "games": 367,
           "lastSeen": 1794415458
         },
         {
-          "charaId": 33,
-          "chara": "Reina",
-          "rating": 1798,
-          "deviation": 63,
-          "games": 844,
-          "lastSeen": 1796314101
+          "charaId": 8,
+          "chara": "Kazuya",
+          "rating": 1795,
+          "deviation": 62,
+          "games": 1638,
+          "lastSeen": 1797642510
         },
         {
           "charaId": 34,
           "chara": "Azucena",
           "rating": 1765,
-          "deviation": 70,
+          "deviation": 72,
           "games": 344,
           "lastSeen": 1794185716
         },
         {
-          "charaId": 8,
-          "chara": "Kazuya",
-          "rating": 1764,
-          "deviation": 62,
-          "games": 1524,
-          "lastSeen": 1796541403
+          "charaId": 33,
+          "chara": "Reina",
+          "rating": 1754,
+          "deviation": 64,
+          "games": 850,
+          "lastSeen": 1796884170
         },
         {
           "charaId": 15,
           "chara": "Dragunov",
-          "rating": 1748,
+          "rating": 1712,
           "deviation": 61,
-          "games": 1605,
-          "lastSeen": 1796313636
+          "games": 1636,
+          "lastSeen": 1797371242
         },
         {
           "charaId": 20,
           "chara": "Shaheen",
           "rating": 1822,
-          "deviation": 80,
+          "deviation": 82,
           "games": 541,
           "lastSeen": 1789681739
-        },
-        {
-          "charaId": 47,
-          "chara": "Bob",
-          "rating": 1770,
-          "deviation": 109,
-          "games": 18,
-          "lastSeen": 1794871327
         },
         {
           "charaId": 45,
           "chara": "Miary Zo",
           "rating": 1759,
-          "deviation": 81,
+          "deviation": 83,
           "games": 311,
           "lastSeen": 1789530227
+        },
+        {
+          "charaId": 47,
+          "chara": "Bob",
+          "rating": 1754,
+          "deviation": 95,
+          "games": 25,
+          "lastSeen": 1796758025
         },
         {
           "charaId": 13,
           "chara": "Feng",
           "rating": 1731,
-          "deviation": 77,
+          "deviation": 79,
           "games": 643,
           "lastSeen": 1794190603
         },
@@ -932,7 +937,7 @@
           "charaId": 40,
           "chara": "Heihachi",
           "rating": 1690,
-          "deviation": 85,
+          "deviation": 87,
           "games": 555,
           "lastSeen": 1793422926
         },
@@ -940,7 +945,7 @@
           "charaId": 43,
           "chara": "Fahkumram",
           "rating": 1657,
-          "deviation": 83,
+          "deviation": 84,
           "games": 399,
           "lastSeen": 1790339104
         },
@@ -948,7 +953,7 @@
           "charaId": 36,
           "chara": "Raven",
           "rating": 1472,
-          "deviation": 108,
+          "deviation": 109,
           "games": 284,
           "lastSeen": 1790348823
         },
@@ -956,7 +961,7 @@
           "charaId": 44,
           "chara": "Armor King",
           "rating": 1580,
-          "deviation": 123,
+          "deviation": 124,
           "games": 157,
           "lastSeen": 1760954884
         },
@@ -964,7 +969,7 @@
           "charaId": 4,
           "chara": "Hwoarang",
           "rating": 1408,
-          "deviation": 124,
+          "deviation": 125,
           "games": 447,
           "lastSeen": 1770455577
         },
@@ -972,7 +977,7 @@
           "charaId": 12,
           "chara": "Devil Jin",
           "rating": 1219,
-          "deviation": 297,
+          "deviation": 298,
           "games": 1,
           "lastSeen": 1734703056
         },
@@ -992,9 +997,9 @@
           "games": 0
         },
         "8": {
-          "rank": 32,
-          "lastSeen": 1796541403,
-          "games": 26
+          "rank": 33,
+          "lastSeen": 1797642510,
+          "games": 140
         },
         "13": {
           "rank": 31,
@@ -1003,8 +1008,8 @@
         },
         "15": {
           "rank": 32,
-          "lastSeen": 1796313636,
-          "games": 0
+          "lastSeen": 1797371242,
+          "games": 31
         },
         "20": {
           "rank": 32,
@@ -1013,8 +1018,8 @@
         },
         "33": {
           "rank": 32,
-          "lastSeen": 1796314101,
-          "games": 0
+          "lastSeen": 1796884170,
+          "games": 6
         },
         "34": {
           "rank": 32,
@@ -1033,8 +1038,8 @@
         },
         "42": {
           "rank": 34,
-          "lastSeen": 1796233538,
-          "games": 0
+          "lastSeen": 1797184012,
+          "games": 113
         },
         "43": {
           "rank": 30,
@@ -1053,13 +1058,13 @@
         },
         "47": {
           "rank": 30,
-          "lastSeen": 1794871327,
-          "games": 0
+          "lastSeen": 1796758025,
+          "games": 7
         },
         "48": {
           "rank": 35,
-          "lastSeen": 1794823955,
-          "games": 0
+          "lastSeen": 1797139369,
+          "games": 1
         }
       },
       "backfilled": true,
@@ -1067,7 +1072,7 @@
         "rating": {
           "charaId": 48,
           "chara": "Roger",
-          "value": 2028
+          "value": 2023
         },
         "rank": {
           "charaId": 48,
@@ -1088,7 +1093,7 @@
           "charaId": 0,
           "chara": "Paul",
           "rating": 1803,
-          "deviation": 91,
+          "deviation": 92,
           "games": 321,
           "lastSeen": 1788443109
         },
@@ -1096,7 +1101,7 @@
           "charaId": 18,
           "chara": "Alisa",
           "rating": 1601,
-          "deviation": 96,
+          "deviation": 98,
           "games": 153,
           "lastSeen": 1779220980
         }
@@ -1139,7 +1144,7 @@
           "charaId": 14,
           "chara": "Lili",
           "rating": 1554,
-          "deviation": 89,
+          "deviation": 91,
           "games": 4102,
           "lastSeen": 1785174767
         },
@@ -1147,7 +1152,7 @@
           "charaId": 42,
           "chara": "Anna",
           "rating": 1507,
-          "deviation": 92,
+          "deviation": 94,
           "games": 1093,
           "lastSeen": 1786622645
         },
@@ -1163,7 +1168,7 @@
           "charaId": 38,
           "chara": "Eddy",
           "rating": 1450,
-          "deviation": 227,
+          "deviation": 228,
           "games": 7,
           "lastSeen": 1713376096
         },
@@ -1171,7 +1176,7 @@
           "charaId": 4,
           "chara": "Hwoarang",
           "rating": 1369,
-          "deviation": 241,
+          "deviation": 242,
           "games": 4,
           "lastSeen": 1712587810
         },
@@ -1179,7 +1184,7 @@
           "charaId": 2,
           "chara": "King",
           "rating": 1340,
-          "deviation": 172,
+          "deviation": 173,
           "games": 52,
           "lastSeen": 1716227366
         },
@@ -1187,7 +1192,7 @@
           "charaId": 21,
           "chara": "Nina",
           "rating": 1314,
-          "deviation": 259,
+          "deviation": 260,
           "games": 3,
           "lastSeen": 1713373164
         },
@@ -1195,7 +1200,7 @@
           "charaId": 35,
           "chara": "Victor",
           "rating": 1247,
-          "deviation": 189,
+          "deviation": 190,
           "games": 17,
           "lastSeen": 1713374049
         },
@@ -1203,7 +1208,7 @@
           "charaId": 15,
           "chara": "Dragunov",
           "rating": 1203,
-          "deviation": 174,
+          "deviation": 175,
           "games": 42,
           "lastSeen": 1716649271
         },
@@ -1219,7 +1224,7 @@
           "charaId": 3,
           "chara": "Yoshimitsu",
           "rating": 1170,
-          "deviation": 179,
+          "deviation": 180,
           "games": 6,
           "lastSeen": 1780109071
         },
@@ -1227,7 +1232,7 @@
           "charaId": 9,
           "chara": "Steve",
           "rating": 1164,
-          "deviation": 283,
+          "deviation": 284,
           "games": 1,
           "lastSeen": 1779908473
         },
@@ -1235,7 +1240,7 @@
           "charaId": 41,
           "chara": "Clive",
           "rating": 1148,
-          "deviation": 258,
+          "deviation": 259,
           "games": 2,
           "lastSeen": 1734415534
         }
@@ -1287,16 +1292,16 @@
         {
           "charaId": 6,
           "chara": "Jin",
-          "rating": 1902,
-          "deviation": 66,
-          "games": 2389,
-          "lastSeen": 1794762707
+          "rating": 1891,
+          "deviation": 64,
+          "games": 2462,
+          "lastSeen": 1796674422
         },
         {
           "charaId": 28,
           "chara": "Zafina",
           "rating": 1858,
-          "deviation": 71,
+          "deviation": 74,
           "games": 378,
           "lastSeen": 1792251975
         },
@@ -1304,23 +1309,15 @@
           "charaId": 17,
           "chara": "Lars",
           "rating": 1849,
-          "deviation": 69,
+          "deviation": 72,
           "games": 617,
           "lastSeen": 1794066578
-        },
-        {
-          "charaId": 32,
-          "chara": "Jun",
-          "rating": 1848,
-          "deviation": 66,
-          "games": 339,
-          "lastSeen": 1795346150
         },
         {
           "charaId": 44,
           "chara": "Armor King",
           "rating": 1824,
-          "deviation": 72,
+          "deviation": 74,
           "games": 266,
           "lastSeen": 1792256342
         },
@@ -1328,15 +1325,23 @@
           "charaId": 16,
           "chara": "Leo",
           "rating": 1769,
-          "deviation": 70,
+          "deviation": 73,
           "games": 221,
           "lastSeen": 1792523829
+        },
+        {
+          "charaId": 32,
+          "chara": "Jun",
+          "rating": 1726,
+          "deviation": 65,
+          "games": 360,
+          "lastSeen": 1796678390
         },
         {
           "charaId": 41,
           "chara": "Clive",
           "rating": 1644,
-          "deviation": 106,
+          "deviation": 107,
           "games": 223,
           "lastSeen": 1774254919
         },
@@ -1344,7 +1349,7 @@
           "charaId": 46,
           "chara": "Kunimitsu",
           "rating": 1616,
-          "deviation": 82,
+          "deviation": 84,
           "games": 147,
           "lastSeen": 1788043310
         },
@@ -1352,7 +1357,7 @@
           "charaId": 8,
           "chara": "Kazuya",
           "rating": 1573,
-          "deviation": 91,
+          "deviation": 93,
           "games": 222,
           "lastSeen": 1786972867
         },
@@ -1360,7 +1365,7 @@
           "charaId": 39,
           "chara": "Lidia",
           "rating": 1789,
-          "deviation": 143,
+          "deviation": 144,
           "games": 22,
           "lastSeen": 1768064894
         },
@@ -1368,7 +1373,7 @@
           "charaId": 1,
           "chara": "Law",
           "rating": 1671,
-          "deviation": 151,
+          "deviation": 152,
           "games": 10,
           "lastSeen": 1770654708
         },
@@ -1376,7 +1381,7 @@
           "charaId": 14,
           "chara": "Lili",
           "rating": 1617,
-          "deviation": 123,
+          "deviation": 124,
           "games": 78,
           "lastSeen": 1760899263
         },
@@ -1384,7 +1389,7 @@
           "charaId": 38,
           "chara": "Eddy",
           "rating": 1593,
-          "deviation": 142,
+          "deviation": 143,
           "games": 32,
           "lastSeen": 1751813921
         },
@@ -1392,7 +1397,7 @@
           "charaId": 33,
           "chara": "Reina",
           "rating": 1591,
-          "deviation": 158,
+          "deviation": 159,
           "games": 138,
           "lastSeen": 1730564960
         },
@@ -1400,7 +1405,7 @@
           "charaId": 19,
           "chara": "Claudio",
           "rating": 1535,
-          "deviation": 138,
+          "deviation": 139,
           "games": 358,
           "lastSeen": 1752253073
         },
@@ -1408,7 +1413,7 @@
           "charaId": 35,
           "chara": "Victor",
           "rating": 1528,
-          "deviation": 165,
+          "deviation": 166,
           "games": 20,
           "lastSeen": 1767549437
         },
@@ -1416,7 +1421,7 @@
           "charaId": 12,
           "chara": "Devil Jin",
           "rating": 1498,
-          "deviation": 153,
+          "deviation": 154,
           "games": 94,
           "lastSeen": 1740236086
         },
@@ -1424,7 +1429,7 @@
           "charaId": 40,
           "chara": "Heihachi",
           "rating": 1494,
-          "deviation": 147,
+          "deviation": 148,
           "games": 133,
           "lastSeen": 1741775835
         },
@@ -1432,7 +1437,7 @@
           "charaId": 20,
           "chara": "Shaheen",
           "rating": 1418,
-          "deviation": 132,
+          "deviation": 134,
           "games": 278,
           "lastSeen": 1764428835
         },
@@ -1440,7 +1445,7 @@
           "charaId": 15,
           "chara": "Dragunov",
           "rating": 1415,
-          "deviation": 191,
+          "deviation": 192,
           "games": 13,
           "lastSeen": 1712508865
         },
@@ -1448,7 +1453,7 @@
           "charaId": 2,
           "chara": "King",
           "rating": 1350,
-          "deviation": 186,
+          "deviation": 187,
           "games": 5,
           "lastSeen": 1757075306
         },
@@ -1464,8 +1469,8 @@
       "season": {
         "6": {
           "rank": 34,
-          "lastSeen": 1794762707,
-          "games": 0
+          "lastSeen": 1796674422,
+          "games": 73
         },
         "8": {
           "rank": 27,
@@ -1488,9 +1493,9 @@
           "games": 0
         },
         "32": {
-          "rank": 32,
-          "lastSeen": 1795346150,
-          "games": 0
+          "rank": 33,
+          "lastSeen": 1796678390,
+          "games": 21
         },
         "41": {
           "rank": 25,
@@ -1513,7 +1518,7 @@
         "rating": {
           "charaId": 6,
           "chara": "Jin",
-          "value": 1902
+          "value": 1891
         },
         "rank": {
           "charaId": 6,
@@ -1534,55 +1539,55 @@
           "charaId": 6,
           "chara": "Jin",
           "rating": 1992,
-          "deviation": 62,
+          "deviation": 64,
           "games": 9080,
           "lastSeen": 1796527385
         },
         {
           "charaId": 2,
           "chara": "King",
-          "rating": 1775,
-          "deviation": 64,
-          "games": 815,
-          "lastSeen": 1796619041
+          "rating": 1879,
+          "deviation": 63,
+          "games": 1024,
+          "lastSeen": 1797528504
         },
         {
           "charaId": 8,
           "chara": "Kazuya",
-          "rating": 1540,
-          "deviation": 65,
-          "games": 918,
-          "lastSeen": 1795698866
+          "rating": 1675,
+          "deviation": 62,
+          "games": 1104,
+          "lastSeen": 1797614689
         },
         {
           "charaId": 44,
           "chara": "Armor King",
           "rating": 2104,
-          "deviation": 88,
+          "deviation": 90,
           "games": 4159,
           "lastSeen": 1785419478
-        },
-        {
-          "charaId": 28,
-          "chara": "Zafina",
-          "rating": 1994,
-          "deviation": 109,
-          "games": 30,
-          "lastSeen": 1791007992
         },
         {
           "charaId": 16,
           "chara": "Leo",
           "rating": 1717,
-          "deviation": 88,
+          "deviation": 89,
           "games": 32,
           "lastSeen": 1791052769
+        },
+        {
+          "charaId": 28,
+          "chara": "Zafina",
+          "rating": 1994,
+          "deviation": 111,
+          "games": 30,
+          "lastSeen": 1791007992
         },
         {
           "charaId": 15,
           "chara": "Dragunov",
           "rating": 1369,
-          "deviation": 198,
+          "deviation": 199,
           "games": 11,
           "lastSeen": 1714510182
         },
@@ -1590,7 +1595,7 @@
           "charaId": 46,
           "chara": "Kunimitsu",
           "rating": 1333,
-          "deviation": 228,
+          "deviation": 229,
           "games": 3,
           "lastSeen": 1785613080
         },
@@ -1622,16 +1627,16 @@
           "charaId": 0,
           "chara": "Paul",
           "rating": 966,
-          "deviation": 208,
+          "deviation": 209,
           "games": 9,
           "lastSeen": 1717777354
         }
       ],
       "season": {
         "2": {
-          "rank": 33,
-          "lastSeen": 1796619041,
-          "games": 4
+          "rank": 34,
+          "lastSeen": 1797528504,
+          "games": 213
         },
         "6": {
           "rank": 34,
@@ -1639,9 +1644,9 @@
           "games": 47
         },
         "8": {
-          "rank": 30,
-          "lastSeen": 1795698866,
-          "games": 0
+          "rank": 32,
+          "lastSeen": 1797614689,
+          "games": 186
         },
         "16": {
           "rank": 30,
@@ -1689,16 +1694,16 @@
         {
           "charaId": 8,
           "chara": "Kazuya",
-          "rating": 1489,
+          "rating": 1502,
           "deviation": 69,
-          "games": 4510,
-          "lastSeen": 1795922236
+          "games": 4514,
+          "lastSeen": 1797124133
         },
         {
           "charaId": 6,
           "chara": "Jin",
           "rating": 1455,
-          "deviation": 120,
+          "deviation": 121,
           "games": 383,
           "lastSeen": 1762875608
         },
@@ -1722,7 +1727,7 @@
           "charaId": 12,
           "chara": "Devil Jin",
           "rating": 1265,
-          "deviation": 173,
+          "deviation": 174,
           "games": 17,
           "lastSeen": 1731506451
         },
@@ -1730,7 +1735,7 @@
           "charaId": 1,
           "chara": "Law",
           "rating": 1184,
-          "deviation": 116,
+          "deviation": 117,
           "games": 48,
           "lastSeen": 1767371619
         }
@@ -1738,8 +1743,8 @@
       "season": {
         "8": {
           "rank": 29,
-          "lastSeen": 1795922236,
-          "games": 0
+          "lastSeen": 1797124133,
+          "games": 4
         }
       },
       "backfilled": true,
@@ -1747,7 +1752,7 @@
         "rating": {
           "charaId": 8,
           "chara": "Kazuya",
-          "value": 1489
+          "value": 1502
         },
         "rank": {
           "charaId": 8,
@@ -1768,7 +1773,7 @@
           "charaId": 32,
           "chara": "Jun",
           "rating": 1619,
-          "deviation": 64,
+          "deviation": 66,
           "games": 1450,
           "lastSeen": 1796566093
         },
@@ -1776,15 +1781,23 @@
           "charaId": 39,
           "chara": "Lidia",
           "rating": 1604,
-          "deviation": 67,
+          "deviation": 69,
           "games": 1660,
           "lastSeen": 1796489227
+        },
+        {
+          "charaId": 12,
+          "chara": "Devil Jin",
+          "rating": 1371,
+          "deviation": 65,
+          "games": 223,
+          "lastSeen": 1797527989
         },
         {
           "charaId": 15,
           "chara": "Dragunov",
           "rating": 1262,
-          "deviation": 73,
+          "deviation": 75,
           "games": 118,
           "lastSeen": 1796568461
         },
@@ -1792,7 +1805,7 @@
           "charaId": 33,
           "chara": "Reina",
           "rating": 1583,
-          "deviation": 82,
+          "deviation": 84,
           "games": 1602,
           "lastSeen": 1790785008
         },
@@ -1800,7 +1813,7 @@
           "charaId": 46,
           "chara": "Kunimitsu",
           "rating": 1513,
-          "deviation": 77,
+          "deviation": 79,
           "games": 502,
           "lastSeen": 1789754285
         },
@@ -1808,23 +1821,15 @@
           "charaId": 8,
           "chara": "Kazuya",
           "rating": 1317,
-          "deviation": 75,
+          "deviation": 77,
           "games": 636,
           "lastSeen": 1796488089
-        },
-        {
-          "charaId": 12,
-          "chara": "Devil Jin",
-          "rating": 1309,
-          "deviation": 78,
-          "games": 174,
-          "lastSeen": 1796566802
         },
         {
           "charaId": 6,
           "chara": "Jin",
           "rating": 1814,
-          "deviation": 119,
+          "deviation": 120,
           "games": 38,
           "lastSeen": 1771800838
         },
@@ -1832,7 +1837,7 @@
           "charaId": 19,
           "chara": "Claudio",
           "rating": 1652,
-          "deviation": 193,
+          "deviation": 194,
           "games": 31,
           "lastSeen": 1732377790
         },
@@ -1840,7 +1845,7 @@
           "charaId": 40,
           "chara": "Heihachi",
           "rating": 1427,
-          "deviation": 171,
+          "deviation": 172,
           "games": 11,
           "lastSeen": 1744614332
         },
@@ -1848,7 +1853,7 @@
           "charaId": 35,
           "chara": "Victor",
           "rating": 1301,
-          "deviation": 126,
+          "deviation": 127,
           "games": 174,
           "lastSeen": 1771319329
         },
@@ -1864,7 +1869,7 @@
           "charaId": 9,
           "chara": "Steve",
           "rating": 983,
-          "deviation": 260,
+          "deviation": 261,
           "games": 2,
           "lastSeen": 1745592895
         }
@@ -1877,8 +1882,8 @@
         },
         "12": {
           "rank": 29,
-          "lastSeen": 1796566802,
-          "games": 12
+          "lastSeen": 1797527989,
+          "games": 61
         },
         "15": {
           "rank": 29,
@@ -1932,7 +1937,7 @@
           "charaId": 39,
           "chara": "Lidia",
           "rating": 1901,
-          "deviation": 64,
+          "deviation": 67,
           "games": 1948,
           "lastSeen": 1796435201
         },
@@ -1940,7 +1945,7 @@
           "charaId": 9,
           "chara": "Steve",
           "rating": 1596,
-          "deviation": 186,
+          "deviation": 187,
           "games": 5,
           "lastSeen": 1766987559
         }
@@ -1978,7 +1983,7 @@
           "charaId": 9,
           "chara": "Steve",
           "rating": 1816,
-          "deviation": 66,
+          "deviation": 69,
           "games": 1269,
           "lastSeen": 1795092559
         },
@@ -1986,7 +1991,7 @@
           "charaId": 22,
           "chara": "Lee",
           "rating": 1633,
-          "deviation": 72,
+          "deviation": 74,
           "games": 79,
           "lastSeen": 1793032311
         },
@@ -1994,7 +1999,7 @@
           "charaId": 19,
           "chara": "Claudio",
           "rating": 1771,
-          "deviation": 103,
+          "deviation": 105,
           "games": 617,
           "lastSeen": 1779287022
         },
@@ -2002,7 +2007,7 @@
           "charaId": 4,
           "chara": "Hwoarang",
           "rating": 1700,
-          "deviation": 92,
+          "deviation": 94,
           "games": 1227,
           "lastSeen": 1789828677
         },
@@ -2010,7 +2015,7 @@
           "charaId": 17,
           "chara": "Lars",
           "rating": 1965,
-          "deviation": 337,
+          "deviation": 338,
           "games": 1,
           "lastSeen": 1727167675
         },
@@ -2018,7 +2023,7 @@
           "charaId": 15,
           "chara": "Dragunov",
           "rating": 1805,
-          "deviation": 148,
+          "deviation": 149,
           "games": 598,
           "lastSeen": 1740661480
         },
@@ -2026,7 +2031,7 @@
           "charaId": 1,
           "chara": "Law",
           "rating": 1766,
-          "deviation": 120,
+          "deviation": 122,
           "games": 202,
           "lastSeen": 1762489352
         },
@@ -2034,7 +2039,7 @@
           "charaId": 29,
           "chara": "Leroy",
           "rating": 1696,
-          "deviation": 112,
+          "deviation": 114,
           "games": 76,
           "lastSeen": 1768308875
         },
@@ -2042,7 +2047,7 @@
           "charaId": 20,
           "chara": "Shaheen",
           "rating": 1680,
-          "deviation": 144,
+          "deviation": 145,
           "games": 68,
           "lastSeen": 1764838150
         }
@@ -2095,55 +2100,55 @@
           "charaId": 1,
           "chara": "Law",
           "rating": 2073,
-          "deviation": 63,
+          "deviation": 65,
           "games": 12988,
           "lastSeen": 1796565541
+        },
+        {
+          "charaId": 15,
+          "chara": "Dragunov",
+          "rating": 2012,
+          "deviation": 62,
+          "games": 1263,
+          "lastSeen": 1797528504
         },
         {
           "charaId": 7,
           "chara": "Bryan",
           "rating": 1983,
-          "deviation": 64,
+          "deviation": 66,
           "games": 4364,
           "lastSeen": 1796570349
         },
         {
           "charaId": 8,
           "chara": "Kazuya",
-          "rating": 1698,
-          "deviation": 66,
-          "games": 1037,
-          "lastSeen": 1795340886
-        },
-        {
-          "charaId": 15,
-          "chara": "Dragunov",
-          "rating": 1688,
-          "deviation": 61,
-          "games": 729,
-          "lastSeen": 1796559463
-        },
-        {
-          "charaId": 38,
-          "chara": "Eddy",
-          "rating": 1778,
-          "deviation": 80,
-          "games": 252,
-          "lastSeen": 1795776720
+          "rating": 1729,
+          "deviation": 62,
+          "games": 1096,
+          "lastSeen": 1797613619
         },
         {
           "charaId": 29,
           "chara": "Leroy",
-          "rating": 1758,
-          "deviation": 94,
-          "games": 346,
-          "lastSeen": 1783577525
+          "rating": 1784,
+          "deviation": 78,
+          "games": 368,
+          "lastSeen": 1797618235
+        },
+        {
+          "charaId": 38,
+          "chara": "Eddy",
+          "rating": 1773,
+          "deviation": 78,
+          "games": 255,
+          "lastSeen": 1797531496
         },
         {
           "charaId": 20,
           "chara": "Shaheen",
           "rating": 1602,
-          "deviation": 94,
+          "deviation": 96,
           "games": 164,
           "lastSeen": 1780894997
         },
@@ -2151,7 +2156,7 @@
           "charaId": 6,
           "chara": "Jin",
           "rating": 1531,
-          "deviation": 101,
+          "deviation": 103,
           "games": 40,
           "lastSeen": 1780683196
         },
@@ -2159,7 +2164,7 @@
           "charaId": 28,
           "chara": "Zafina",
           "rating": 1831,
-          "deviation": 129,
+          "deviation": 130,
           "games": 16,
           "lastSeen": 1775159660
         },
@@ -2175,7 +2180,7 @@
           "charaId": 24,
           "chara": "Panda",
           "rating": 1525,
-          "deviation": 180,
+          "deviation": 181,
           "games": 4,
           "lastSeen": 1791564237
         },
@@ -2183,7 +2188,7 @@
           "charaId": 4,
           "chara": "Hwoarang",
           "rating": 1402,
-          "deviation": 130,
+          "deviation": 131,
           "games": 18,
           "lastSeen": 1779351304
         },
@@ -2199,7 +2204,7 @@
           "charaId": 22,
           "chara": "Lee",
           "rating": 1340,
-          "deviation": 129,
+          "deviation": 130,
           "games": 40,
           "lastSeen": 1768572533
         },
@@ -2231,7 +2236,7 @@
           "charaId": 33,
           "chara": "Reina",
           "rating": 1218,
-          "deviation": 267,
+          "deviation": 268,
           "games": 1,
           "lastSeen": 1788087614
         }
@@ -2258,14 +2263,14 @@
           "games": 25
         },
         "8": {
-          "rank": 32,
-          "lastSeen": 1795340886,
-          "games": 0
+          "rank": 33,
+          "lastSeen": 1797613619,
+          "games": 59
         },
         "15": {
-          "rank": 33,
-          "lastSeen": 1796559463,
-          "games": 65
+          "rank": 35,
+          "lastSeen": 1797528504,
+          "games": 599
         },
         "20": {
           "rank": 29,
@@ -2284,8 +2289,8 @@
         },
         "29": {
           "rank": 30,
-          "lastSeen": 1783577525,
-          "games": 0
+          "lastSeen": 1797618235,
+          "games": 22
         },
         "33": {
           "rank": 29,
@@ -2294,8 +2299,8 @@
         },
         "38": {
           "rank": 32,
-          "lastSeen": 1795776720,
-          "games": 0
+          "lastSeen": 1797531496,
+          "games": 3
         }
       },
       "backfilled": true,
@@ -2324,7 +2329,7 @@
           "charaId": 38,
           "chara": "Eddy",
           "rating": 2097,
-          "deviation": 68,
+          "deviation": 70,
           "games": 10726,
           "lastSeen": 1794402706
         },
@@ -2332,7 +2337,7 @@
           "charaId": 48,
           "chara": "Roger",
           "rating": 2063,
-          "deviation": 68,
+          "deviation": 70,
           "games": 244,
           "lastSeen": 1794733726
         },
@@ -2340,23 +2345,31 @@
           "charaId": 43,
           "chara": "Fahkumram",
           "rating": 1983,
-          "deviation": 65,
+          "deviation": 68,
           "games": 1925,
           "lastSeen": 1795369615
         },
         {
           "charaId": 42,
           "chara": "Anna",
-          "rating": 1859,
+          "rating": 1963,
           "deviation": 63,
-          "games": 1281,
-          "lastSeen": 1796621250
+          "games": 1474,
+          "lastSeen": 1797107101
+        },
+        {
+          "charaId": 28,
+          "chara": "Zafina",
+          "rating": 1821,
+          "deviation": 62,
+          "games": 299,
+          "lastSeen": 1797646841
         },
         {
           "charaId": 35,
           "chara": "Victor",
           "rating": 1633,
-          "deviation": 72,
+          "deviation": 75,
           "games": 97,
           "lastSeen": 1792941587
         },
@@ -2364,7 +2377,7 @@
           "charaId": 29,
           "chara": "Leroy",
           "rating": 2057,
-          "deviation": 76,
+          "deviation": 78,
           "games": 3776,
           "lastSeen": 1794373707
         },
@@ -2372,7 +2385,7 @@
           "charaId": 24,
           "chara": "Panda",
           "rating": 2046,
-          "deviation": 79,
+          "deviation": 81,
           "games": 2003,
           "lastSeen": 1789973807
         },
@@ -2380,7 +2393,7 @@
           "charaId": 23,
           "chara": "Kuma",
           "rating": 2014,
-          "deviation": 78,
+          "deviation": 80,
           "games": 397,
           "lastSeen": 1789731300
         },
@@ -2388,31 +2401,31 @@
           "charaId": 34,
           "chara": "Azucena",
           "rating": 1739,
-          "deviation": 83,
+          "deviation": 85,
           "games": 259,
           "lastSeen": 1786784761
-        },
-        {
-          "charaId": 45,
-          "chara": "Miary Zo",
-          "rating": 1708,
-          "deviation": 109,
-          "games": 673,
-          "lastSeen": 1770955587
         },
         {
           "charaId": 6,
           "chara": "Jin",
           "rating": 1865,
-          "deviation": 127,
+          "deviation": 128,
           "games": 64,
           "lastSeen": 1765593339
+        },
+        {
+          "charaId": 45,
+          "chara": "Miary Zo",
+          "rating": 1708,
+          "deviation": 110,
+          "games": 673,
+          "lastSeen": 1770955587
         },
         {
           "charaId": 36,
           "chara": "Raven",
           "rating": 1637,
-          "deviation": 128,
+          "deviation": 129,
           "games": 322,
           "lastSeen": 1758173327
         },
@@ -2420,7 +2433,7 @@
           "charaId": 44,
           "chara": "Armor King",
           "rating": 1560,
-          "deviation": 123,
+          "deviation": 124,
           "games": 117,
           "lastSeen": 1760610208
         },
@@ -2428,7 +2441,7 @@
           "charaId": 15,
           "chara": "Dragunov",
           "rating": 1535,
-          "deviation": 176,
+          "deviation": 177,
           "games": 9,
           "lastSeen": 1744797599
         },
@@ -2436,7 +2449,7 @@
           "charaId": 10,
           "chara": "Jack-8",
           "rating": 1523,
-          "deviation": 159,
+          "deviation": 160,
           "games": 23,
           "lastSeen": 1743642555
         },
@@ -2444,7 +2457,7 @@
           "charaId": 11,
           "chara": "Asuka",
           "rating": 1519,
-          "deviation": 114,
+          "deviation": 116,
           "games": 495,
           "lastSeen": 1767651407
         },
@@ -2452,7 +2465,7 @@
           "charaId": 32,
           "chara": "Jun",
           "rating": 1456,
-          "deviation": 129,
+          "deviation": 131,
           "games": 92,
           "lastSeen": 1755137624
         },
@@ -2460,7 +2473,7 @@
           "charaId": 1,
           "chara": "Law",
           "rating": 1369,
-          "deviation": 272,
+          "deviation": 273,
           "games": 2,
           "lastSeen": 1748049594
         },
@@ -2468,7 +2481,7 @@
           "charaId": 8,
           "chara": "Kazuya",
           "rating": 1327,
-          "deviation": 141,
+          "deviation": 142,
           "games": 27,
           "lastSeen": 1768484903
         },
@@ -2476,7 +2489,7 @@
           "charaId": 16,
           "chara": "Leo",
           "rating": 1306,
-          "deviation": 153,
+          "deviation": 154,
           "games": 46,
           "lastSeen": 1737033472
         },
@@ -2484,7 +2497,7 @@
           "charaId": 13,
           "chara": "Feng",
           "rating": 1298,
-          "deviation": 143,
+          "deviation": 144,
           "games": 302,
           "lastSeen": 1743088164
         },
@@ -2492,7 +2505,7 @@
           "charaId": 19,
           "chara": "Claudio",
           "rating": 1294,
-          "deviation": 163,
+          "deviation": 164,
           "games": 15,
           "lastSeen": 1739862081
         },
@@ -2500,7 +2513,7 @@
           "charaId": 0,
           "chara": "Paul",
           "rating": 1292,
-          "deviation": 147,
+          "deviation": 148,
           "games": 169,
           "lastSeen": 1739471742
         },
@@ -2508,7 +2521,7 @@
           "charaId": 46,
           "chara": "Kunimitsu",
           "rating": 1222,
-          "deviation": 185,
+          "deviation": 186,
           "games": 9,
           "lastSeen": 1780092395
         },
@@ -2516,7 +2529,7 @@
           "charaId": 39,
           "chara": "Lidia",
           "rating": 1221,
-          "deviation": 162,
+          "deviation": 163,
           "games": 73,
           "lastSeen": 1779809100
         },
@@ -2524,7 +2537,7 @@
           "charaId": 33,
           "chara": "Reina",
           "rating": 1214,
-          "deviation": 209,
+          "deviation": 210,
           "games": 8,
           "lastSeen": 1746026740
         },
@@ -2532,7 +2545,7 @@
           "charaId": 40,
           "chara": "Heihachi",
           "rating": 1121,
-          "deviation": 167,
+          "deviation": 168,
           "games": 32,
           "lastSeen": 1728259881
         }
@@ -2547,6 +2560,11 @@
           "rank": 35,
           "lastSeen": 1789973807,
           "games": 0
+        },
+        "28": {
+          "rank": 34,
+          "lastSeen": 1797646841,
+          "games": 299
         },
         "29": {
           "rank": 34,
@@ -2574,9 +2592,9 @@
           "games": 0
         },
         "42": {
-          "rank": 34,
-          "lastSeen": 1796621250,
-          "games": 107
+          "rank": 35,
+          "lastSeen": 1797107101,
+          "games": 300
         },
         "43": {
           "rank": 34,
@@ -2620,63 +2638,63 @@
           "charaId": 44,
           "chara": "Armor King",
           "rating": 1908,
-          "deviation": 68,
+          "deviation": 70,
           "games": 466,
           "lastSeen": 1794981469
         },
         {
           "charaId": 3,
           "chara": "Yoshimitsu",
-          "rating": 1822,
-          "deviation": 63,
-          "games": 734,
-          "lastSeen": 1796368318
-        },
-        {
-          "charaId": 6,
-          "chara": "Jin",
-          "rating": 1696,
-          "deviation": 74,
-          "games": 213,
-          "lastSeen": 1791712832
+          "rating": 1795,
+          "deviation": 64,
+          "games": 736,
+          "lastSeen": 1796889572
         },
         {
           "charaId": 46,
           "chara": "Kunimitsu",
-          "rating": 1661,
+          "rating": 1687,
           "deviation": 74,
-          "games": 389,
-          "lastSeen": 1795080400
+          "games": 392,
+          "lastSeen": 1796890528
         },
         {
           "charaId": 48,
           "chara": "Roger",
           "rating": 1645,
-          "deviation": 63,
+          "deviation": 66,
           "games": 104,
           "lastSeen": 1796367074
         },
         {
           "charaId": 35,
           "chara": "Victor",
-          "rating": 1639,
-          "deviation": 70,
-          "games": 208,
-          "lastSeen": 1795081111
+          "rating": 1559,
+          "deviation": 68,
+          "games": 218,
+          "lastSeen": 1797056428
         },
         {
           "charaId": 28,
           "chara": "Zafina",
           "rating": 2027,
-          "deviation": 75,
+          "deviation": 78,
           "games": 1801,
           "lastSeen": 1790961307
+        },
+        {
+          "charaId": 6,
+          "chara": "Jin",
+          "rating": 1696,
+          "deviation": 76,
+          "games": 213,
+          "lastSeen": 1791712832
         },
         {
           "charaId": 17,
           "chara": "Lars",
           "rating": 1689,
-          "deviation": 82,
+          "deviation": 84,
           "games": 797,
           "lastSeen": 1789270328
         },
@@ -2684,7 +2702,7 @@
           "charaId": 2,
           "chara": "King",
           "rating": 1547,
-          "deviation": 79,
+          "deviation": 81,
           "games": 62,
           "lastSeen": 1791733687
         },
@@ -2692,7 +2710,7 @@
           "charaId": 1,
           "chara": "Law",
           "rating": 1522,
-          "deviation": 86,
+          "deviation": 88,
           "games": 79,
           "lastSeen": 1791267868
         },
@@ -2700,7 +2718,7 @@
           "charaId": 5,
           "chara": "Xiaoyu",
           "rating": 1506,
-          "deviation": 78,
+          "deviation": 80,
           "games": 90,
           "lastSeen": 1791541263
         },
@@ -2708,7 +2726,7 @@
           "charaId": 19,
           "chara": "Claudio",
           "rating": 1496,
-          "deviation": 81,
+          "deviation": 83,
           "games": 105,
           "lastSeen": 1792195142
         },
@@ -2724,7 +2742,7 @@
           "charaId": 39,
           "chara": "Lidia",
           "rating": 1465,
-          "deviation": 126,
+          "deviation": 127,
           "games": 19,
           "lastSeen": 1769922593
         },
@@ -2740,7 +2758,7 @@
           "charaId": 8,
           "chara": "Kazuya",
           "rating": 1405,
-          "deviation": 119,
+          "deviation": 120,
           "games": 22,
           "lastSeen": 1789025440
         },
@@ -2748,7 +2766,7 @@
           "charaId": 47,
           "chara": "Bob",
           "rating": 1105,
-          "deviation": 173,
+          "deviation": 174,
           "games": 9,
           "lastSeen": 1787906841
         }
@@ -2766,8 +2784,8 @@
         },
         "3": {
           "rank": 33,
-          "lastSeen": 1796368318,
-          "games": 0
+          "lastSeen": 1796889572,
+          "games": 2
         },
         "5": {
           "rank": 29,
@@ -2801,8 +2819,8 @@
         },
         "35": {
           "rank": 30,
-          "lastSeen": 1795081111,
-          "games": 0
+          "lastSeen": 1797056428,
+          "games": 10
         },
         "38": {
           "rank": 29,
@@ -2816,8 +2834,8 @@
         },
         "46": {
           "rank": 31,
-          "lastSeen": 1795080400,
-          "games": 0
+          "lastSeen": 1796890528,
+          "games": 3
         },
         "47": {
           "rank": 29,
