@@ -9,12 +9,12 @@
     "start": "wrangler pages dev --port 3000",
     "test": "node --test scripts/lib/data.test.mjs scripts/lib/strapi.test.mjs",
     "test:seo": "node scripts/check_seo.mjs",
-    "snapshot": "node --env-file-if-exists=.env.local scripts/update_snapshot.mjs",
+    "snapshot": "node --env-file-if-exists=.env scripts/update_snapshot.mjs",
     "images": "node scripts/fetch_character_images.mjs",
     "preview": "wrangler pages dev",
     "build:production": "npm run build && npm run test:seo -- --production",
     "deploy": "npm run build:production && wrangler pages deploy",
-    "sync": "node --env-file-if-exists=.env.local scripts/sync.mjs"
+    "sync": "node --env-file-if-exists=.env scripts/sync.mjs"
   },
   "engines": {
     "node": ">=22.19.0"
