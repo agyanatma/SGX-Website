@@ -4,7 +4,9 @@ Situs dan CMS berjalan terpisah. Administrator CMS perlu mengaktifkan rute REST 
 
 ## Website dan Cloudflare Pages
 
-Pasang variabel berikut di `.env.local` atau pengaturan build Pages. Simpan token sebagai secret. Gunakan origin HTTPS tanpa path. HTTP hanya untuk localhost atau 127.0.0.1.
+Untuk Cloudflare Pages, buka **Workers & Pages → proyek Pages → Settings → Variables and Secrets**, lalu pasang variabel berikut pada lingkungan yang sesuai dengan deployment (**Production** atau **Preview**). Simpan token sebagai secret dan jalankan deployment baru setelah mengubah variabel. Pages memasukkan variabel langsung ke proses build.
+
+Untuk pengembangan lokal, simpan variabel di `.env.local`. Nilai dari lingkungan proses diprioritaskan, kemudian `.env.local` dan `.env`. Gunakan origin HTTPS tanpa path. HTTP hanya untuk localhost atau 127.0.0.1.
 
 ```dotenv
 STRAPI_URL=https://cms.example.com
