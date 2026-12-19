@@ -390,8 +390,13 @@ td:last-child { white-space: nowrap; color: var(--muted); }
   .nav { margin-right: 1.5rem; }
   .nav a { font-size: 0.95rem; }
   .block { padding-top: 6rem; }
-  .roster { grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 0; }
-  .roster li:nth-child(-n + 2) { border-top: 1px solid var(--ink); }
+  .roster {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(var(--roster-rows), auto);
+    grid-auto-flow: column;
+    border-top: 0;
+  }
+  .roster li:first-child, .roster .second-column { border-top: 1px solid var(--ink); }
   .player { grid-template-columns: 2rem 3.5rem minmax(0, 1fr) auto; gap: 1.1rem; padding-inline: 0.5rem 0.75rem; }
   .face { width: 3.5rem; height: 3.5rem; }
   .name { font-size: 1.1rem; }

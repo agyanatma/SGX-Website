@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { type CSSProperties, useState } from "react";
 import { dict } from "@/lib/i18n";
 import type { Locale } from "@/lib/paths";
 import type { PlayerCardData } from "@/lib/players";
@@ -34,6 +34,7 @@ export function Catalog({ players, lang, season }: { players: PlayerCardData[]; 
       (!chara || p.rating?.chara === chara || p.rank?.chara === chara) &&
       (!rank || p.rank?.name === rank),
   );
+  const rowsPerColumn = Math.ceil(shown.length / 2);
   const filtered = Boolean(query || chara || rank);
   const reset = () => {
     setQuery("");
@@ -78,9 +79,9 @@ export function Catalog({ players, lang, season }: { players: PlayerCardData[]; 
       </p>
 
       {shown.length ? (
-        <ul className="roster">
+        <ul className="roster" style={{ "--roster-rows": rowsPerColumn } as CSSProperties}>
           {shown.map((p, i) => (
-            <li key={p.slug}>
+            <li key={p.slug} className={i === rowsPerColumn ? "second-column" : undefined}>
               <PlayerRow
                 player={p}
                 lang={lang}
