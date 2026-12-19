@@ -10,3 +10,4 @@ data/snapshot.tmp
 __pycache__/
 .claude/settings.local.json
 .impeccable/config.local.json
+.private/

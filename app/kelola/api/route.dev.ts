@@ -23,8 +23,14 @@ function fromThisComputer(request: Request) {
 export async function POST(request: Request) {
   if (process.env.NODE_ENV !== "development") return fail("Tidak tersedia.", 404);
   if (!fromThisComputer(request)) return fail("Buka halaman ini lewat http://localhost untuk menyimpan.", 403);
+  const limit = 32 * 1024 * 1024;
+  const size = request.headers.get("content-length");
+  if (!size) return fail("Ukuran formulir wajib disertakan.", 411);
+  if (!/^\d+$/.test(size) || Number(size) > limit) return fail("Maksimal 32 MB per formulir.", 413);
+  if (!request.headers.get("content-type")?.startsWith("multipart/form-data;")) return fail("Format formulir salah.", 415);
+  const form = await request.formData().catch(() => null);
+  if (!form) return fail("Formulir tidak terbaca.", 400);
   try {
-    const form = await request.formData();
     const name = String(form.get("action"));
     if (!Object.hasOwn(actions, name)) return fail("Perintah tidak dikenal.", 400);
     await actions[name](form);

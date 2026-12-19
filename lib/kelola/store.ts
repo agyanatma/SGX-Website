@@ -1,5 +1,5 @@
 // Baca dan tulis berkas data untuk halaman /kelola. Hanya dipakai saat `npm run dev`.
-import { mkdir, readFile, rename, unlink, writeFile } from "node:fs/promises";
+import { copyFile, mkdir, readFile, rename, rm, unlink, writeFile } from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
 import type { Localized } from "@/lib/i18n";
@@ -25,7 +25,7 @@ export async function read<T>(name: "tournaments" | "partners" | "profile" | "co
 }
 
 // Ditulis ke berkas sementara dulu, supaya data lama tidak rusak bila penulisan terputus.
-async function write(name: string, data: unknown) {
+async function write(name: string, data: Tournament[] | Partner[] | Profile | Contacts) {
   const temp = `${file(name)}.tmp`;
   await writeFile(temp, `${JSON.stringify(data, null, 2)}\n`, "utf8");
   await rename(temp, file(name));
@@ -76,11 +76,14 @@ const uploads = (form: FormData, key: string) =>
   form.getAll(key).filter((f): f is File => typeof f !== "string" && f.size > 0);
 
 // Gambar diperkecil, diubah ke WebP, dan metadatanya (termasuk lokasi GPS) dibuang.
-async function saveImage(upload: File, folder: string, name: string, maxSize: number) {
+async function saveImage(upload: File, folder: string, name: string, maxSize: number, publish = true) {
   if (upload.size > 15 * 1024 * 1024) throw new InputError(`${upload.name} lebih besar dari 15 MB.`);
   let image: { data: Buffer; info: { width: number; height: number } };
   try {
-    image = await sharp(Buffer.from(await upload.arrayBuffer()))
+    const source = sharp(Buffer.from(await upload.arrayBuffer()), { limitInputPixels: 40_000_000 });
+    const { format, pages } = await source.metadata();
+    if (!["jpeg", "png", "webp"].includes(format) || (pages ?? 1) > 1) throw new InputError("Format gambar tidak didukung.");
+    image = await source
       .rotate()
       .resize({ width: maxSize, height: maxSize, fit: "inside", withoutEnlargement: true })
       .webp({ quality: 80 })
@@ -88,16 +91,17 @@ async function saveImage(upload: File, folder: string, name: string, maxSize: nu
   } catch {
     throw new InputError(`${upload.name} bukan gambar yang bisa dibaca. Pakai JPG, PNG, atau WebP.`);
   }
-  await mkdir(path.join(root, "public", folder), { recursive: true });
-  await writeFile(path.join(root, "public", folder, `${name}.webp`), image.data);
+  const directory = path.join(root, publish ? "public" : ".private", folder);
+  await mkdir(directory, { recursive: true });
+  await writeFile(path.join(directory, `${name}.webp`), image.data);
   return { src: `/${folder}/${name}.webp`, width: image.info.width, height: image.info.height };
 }
 
-// Hanya berkas unggahan di public/turnamen dan public/mitra yang boleh dihapus.
+// Hanya berkas unggahan di public/turnamen yang boleh dihapus.
 async function removeImage(src: string) {
   const base = path.join(root, "public");
   const target = path.resolve(base, `.${src}`);
-  const allowed = ["turnamen", "mitra"].some((folder) => target.startsWith(path.join(base, folder) + path.sep));
+  const allowed = target.startsWith(path.join(base, "turnamen") + path.sep);
   if (allowed) await unlink(target).catch(() => {});
 }
 
@@ -148,7 +152,9 @@ export async function saveTournament(form: FormData) {
   const folder = `turnamen/${slug(`${name} ${start.slice(0, 4)}`)}`;
   const added: string[] = [];
   try {
-    for (const [i, upload] of uploads(form, "newPhotos").entries()) {
+    const files = uploads(form, "newPhotos");
+    if (files.length > 10) throw new InputError("Maksimal 10 foto sekali simpan.");
+    for (const [i, upload] of files.entries()) {
       const image = await saveImage(upload, folder, `${Date.now()}-${i + 1}`, 1800);
       added.push(image.src);
       photos.push({ ...image, alt: `Foto ${name}` });
@@ -185,6 +191,17 @@ export async function deleteTournament(form: FormData) {
   await Promise.all((found.photos ?? []).map((p) => removeImage(p.src)));
 }
 
+function logoPath(src: string, approved = false) {
+  if (!/^\/mitra\/[a-z0-9-]+\.webp$/.test(src)) throw new InputError("Lokasi logo tidak valid.");
+  return path.join(root, approved ? "public" : ".private", src);
+}
+
+export async function previewLogo(partner: Partner) {
+  if (!partner.logo || partner.approved) return partner.logo?.src;
+  const bytes = await readFile(logoPath(partner.logo.src)).catch(() => null);
+  return bytes ? `data:image/webp;base64,${bytes.toString("base64")}` : undefined;
+}
+
 export async function savePartner(form: FormData) {
   const list = await read<Partner[]>("partners");
   const key = text(form, "key");
@@ -199,22 +216,29 @@ export async function savePartner(form: FormData) {
   const events = text(form, "events") || undefined;
   const link = url(form, "link", "Tautan");
 
-  const upload = uploads(form, "logo")[0];
+  const files = uploads(form, "logo");
+  if (files.length > 1) throw new InputError("Pilih satu logo.");
+  const approved = form.has("approved");
   let logo = old.logo;
-  const removed: string[] = [];
-  if (upload) {
-    if (logo) removed.push(logo.src);
-    logo = await saveImage(upload, "mitra", `${slug(name)}-${Date.now()}`, 600);
-  } else if (form.get("removeLogo") && logo) {
-    removed.push(logo.src);
+  if (files.length) {
+    logo = await saveImage(files[0], "mitra", `${slug(name)}-${Date.now()}`, 600, approved);
+  } else if (form.has("removeLogo")) {
     logo = undefined;
+  } else if (logo && Boolean(old.approved) !== approved) {
+    const destination = logoPath(logo.src, approved);
+    await mkdir(path.dirname(destination), { recursive: true });
+    await copyFile(logoPath(logo.src, old.approved), destination).catch(() => {
+      throw new InputError("Logo tidak tersedia di komputer ini. Unggah ulang logo.");
+    });
   }
 
-  const entry: Partner = { ...old, name, type, support, events, link, logo, approved: Boolean(form.get("approved")) };
+  const entry: Partner = { ...old, name, type, support, events, link, logo, approved };
   if (index < 0) list.push(entry);
   else list[index] = entry;
   await write("partners", list);
-  await Promise.all(removed.map(removeImage));
+  if (old.logo && (old.logo.src !== logo?.src || Boolean(old.approved) !== approved)) {
+    await rm(logoPath(old.logo.src, old.approved), { force: true });
+  }
 }
 
 export async function deletePartner(form: FormData) {
@@ -222,7 +246,7 @@ export async function deletePartner(form: FormData) {
   const found = list.find((p) => p.name === text(form, "key"));
   if (!found) throw new InputError("Mitra tidak ditemukan. Muat ulang halaman.");
   await write("partners", list.filter((p) => p !== found));
-  if (found.logo) await removeImage(found.logo.src);
+  if (found.logo) await rm(logoPath(found.logo.src, found.approved), { force: true });
 }
 
 export async function saveProfile(form: FormData) {
