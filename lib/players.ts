@@ -108,6 +108,10 @@ export type PlayerCardData = Omit<Player, "ratings">;
 
 export const cards: PlayerCardData[] = players.map(({ ratings: _ratings, ...card }) => card);
 
+export function playerParams() {
+  return players.map(({ slug }) => ({ slug }));
+}
+
 export const activeThisWeek = players.filter(
   (p) => p.latest && data.scannedUntil - p.latest.at < 7 * 86400,
 ).length;

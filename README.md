@@ -6,7 +6,7 @@ Dibuat dengan Next.js (TypeScript). Isi situs disimpan sebagai berkas JSON di fo
 
 ## Menjalankan di komputer sendiri
 
-Butuh Node.js 22 atau lebih baru.
+Butuh Node.js 22.19 atau lebih baru.
 
 ```bash
 git clone https://github.com/AsyRio/SGX-Website
@@ -16,6 +16,27 @@ npm run dev
 ```
 
 Buka http://localhost:3000.
+
+## Pratinjau produksi dengan Wrangler
+
+```bash
+NEXT_PUBLIC_SITE_URL=http://localhost:8788 npm run build
+npm run preview
+```
+
+Buka http://localhost:8788. Next.js membuat HTML untuk setiap halaman, termasuk profil pemain, serta sitemap dan gambar pratinjau di `out/`. Wrangler menyajikan folder itu sebagai Cloudflare Pages. Jalankan build lagi setelah mengubah kode atau data. Untuk pratinjau di port 3000, gunakan `npm start`.
+
+## Deploy ke Cloudflare Pages
+
+Untuk deploy otomatis dari Git, sambungkan repo ke proyek Pages. Gunakan branch produksi `main`, perintah build `npm run build`, dan direktori output `out`. Atur `NODE_VERSION` ke versi Node.js 22.19 atau lebih baru di pengaturan build Pages.
+
+Untuk upload manual lewat Wrangler, gunakan proyek Pages yang sudah ada atau buat dengan `npx wrangler pages project create`. Samakan `name` di `wrangler.jsonc` dengan nama proyek. Setelah login lewat `npx wrangler login`, jalankan build dan upload dalam satu langkah:
+
+```bash
+NEXT_PUBLIC_SITE_URL=https://sgx-website.pages.dev npm run deploy
+```
+
+Gunakan URL produksi yang sebenarnya untuk `NEXT_PUBLIC_SITE_URL`, termasuk bila memakai domain sendiri. Atur variabel yang sama di pengaturan build jika deploy dari Git agar URL kanonis, sitemap, dan gambar pratinjau memakai domain produksi.
 
 ## Mengisi data lewat /kelola
 
@@ -72,7 +93,9 @@ Semua orang boleh membuka situs di HP dan laptop untuk mengecek tampilan, lalu m
 | --- | --- |
 | `npm run dev` | Jalankan situs dan halaman /kelola di komputer sendiri |
 | `npm test` | Jalankan tes data |
-| `npm run build` | Cek bahwa situs bisa dibangun untuk produksi |
+| `npm run build` | Buat berkas statis produksi di `out/` |
+| `npm run preview` | Sajikan hasil build lewat Wrangler di port 8788 |
+| `npm run deploy` | Build dan unggah ke Cloudflare Pages lewat Wrangler |
 | `npm run snapshot` | Ambil rating terbaru dari Wavu Wank (lama, bisa lebih dari 10 menit) |
 
 ## Struktur folder

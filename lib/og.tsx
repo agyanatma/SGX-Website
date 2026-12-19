@@ -3,8 +3,11 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { ImageResponse } from "next/og";
 import sharp from "sharp";
+import { dict } from "./i18n";
+import type { Locale } from "./paths";
+import { cards, players, season } from "./players";
 
-export const size = { width: 1200, height: 630 };
+const size = { width: 1200, height: 630 };
 
 const NAVY = "#000834";
 
@@ -15,7 +18,7 @@ async function png(publicPath: string, height: number) {
   return { src: `data:image/png;base64,${image.toString("base64")}`, width, height };
 }
 
-export async function preview({
+async function preview({
   title,
   lines,
   image,
@@ -71,4 +74,27 @@ export async function preview({
       ],
     },
   );
+}
+
+export function sitePreview(lang: Locale) {
+  return preview({
+    title: "Welcome to SGX",
+    banner: "naga.webp",
+    lines: [dict(lang).home.description(cards.length)],
+  });
+}
+
+export function playerPreview(lang: Locale, slug: string) {
+  const player = players.find((entry) => entry.slug === slug);
+  if (!player) return new Response(null, { status: 404 });
+
+  const t = dict(lang).data;
+  return preview({
+    title: player.name,
+    image: player.image,
+    lines: [
+      player.rating ? `ELO ${player.rating.value}, ${player.rating.chara}` : t.noRating,
+      player.rank ? `${player.rank.name}, ${player.rank.chara}` : t.noRank(season),
+    ],
+  });
 }

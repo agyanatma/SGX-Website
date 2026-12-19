@@ -1,0 +1,14 @@
+/id / 308
+/id/opengraph-image /opengraph-image.png 308
+/opengraph-image /opengraph-image.png 308
+/en/opengraph-image /en/opengraph-image.png 308
+/en/pemain /en/players 308
+/en/turnamen /en/tournaments 308
+/en/tentang /en/about 308
+/en/kontak /en/contact 308
+/id/pemain/:slug/opengraph-image /pemain/opengraph/:slug.png 308
+/pemain/:slug/opengraph-image /pemain/opengraph/:slug.png 308
+/en/pemain/:slug/opengraph-image /en/players/opengraph/:slug.png 308
+/en/players/:slug/opengraph-image /en/players/opengraph/:slug.png 308
+/en/pemain/* /en/players/:splat 308
+/id/* /:splat 308

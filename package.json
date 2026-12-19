@@ -6,13 +6,15 @@
     "dev": "next dev",
     "prebuild": "node scripts/check_character_images.mjs",
     "build": "next build",
-    "start": "next start",
+    "start": "wrangler pages dev --port 3000",
     "test": "node --test scripts/lib/data.test.mjs",
     "snapshot": "node scripts/update_snapshot.mjs",
-    "images": "node scripts/fetch_character_images.mjs"
+    "images": "node scripts/fetch_character_images.mjs",
+    "preview": "wrangler pages dev",
+    "deploy": "npm run build && wrangler pages deploy"
   },
   "engines": {
-    "node": ">=22"
+    "node": ">=22.19.0"
   },
   "dependencies": {
     "@fontsource/barlow-condensed": "^5.3.0",
@@ -29,6 +31,7 @@
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "sharp": "^0.35.6",
-    "typescript": "^7.0.2"
+    "typescript": "^7.0.2",
+    "wrangler": "^4.176.0"
   }
 }

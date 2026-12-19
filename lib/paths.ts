@@ -1,13 +1,10 @@
 // Bahasa situs dan alamat halaman.
-// Folder halaman memakai nama Indonesia (/pemain, /tentang). Versi Indonesia tampil tanpa awalan,
-// versi Inggris di bawah /en dengan nama halaman Inggris (/en/players, /en/about).
-// proxy.ts menerjemahkan alamat itu kembali ke folder yang benar.
+// Rute Indonesia langsung di root, sedangkan rute Inggris memakai nama Inggris di bawah /en.
 
 export const locales = ["id", "en"] as const;
 export type Locale = (typeof locales)[number];
-export const isLocale = (value: string): value is Locale => (locales as readonly string[]).includes(value);
 
-// Nama folder -> nama di alamat Inggris.
+// Segmen rute Indonesia -> segmen rute Inggris.
 export const englishSegments: Record<string, string> = {
   pemain: "players",
   turnamen: "tournaments",

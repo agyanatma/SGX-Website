@@ -4,16 +4,16 @@ import Link from "next/link";
 import { useSelectedLayoutSegments } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { dict } from "@/lib/i18n";
-import { href, type Locale } from "@/lib/paths";
+import { href, routeSegments, type Locale } from "@/lib/paths";
 
 export type NavItem = { route: string; label: string };
 
 // Di layar lebar menu tampil sebaris; di HP menu dibuka lewat tombol "Menu".
-// Halaman aktif dibaca dari folder rute, bukan dari alamat browser, karena alamat Inggris
-// (/en/players) berbeda dari foldernya (/pemain).
+// Menu memakai nama rute Indonesia untuk mencocokkan halaman aktif di kedua bahasa.
 export function Nav({ items, lang }: { items: NavItem[]; lang: Locale }) {
   const segments = useSelectedLayoutSegments();
-  const route = `/${segments.join("/")}`;
+  const [first, ...rest] = segments;
+  const route = first ? `/${[lang === "en" ? (routeSegments[first] ?? first) : first, ...rest].join("/")}` : "/";
   const [open, setOpen] = useState(false);
   const nav = useRef<HTMLElement>(null);
   const t = dict(lang).site;
@@ -54,7 +54,7 @@ export function Nav({ items, lang }: { items: NavItem[]; lang: Locale }) {
       </button>
       <ul id="menu-utama" className="menu">
         {items.map((item) => {
-          const current = item.route === "/" ? segments.length === 0 : route.startsWith(item.route);
+          const current = route === item.route || route.startsWith(`${item.route}/`);
           return (
             <li key={item.route}>
               <Link
