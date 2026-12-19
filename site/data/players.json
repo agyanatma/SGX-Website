@@ -1,10 +1,10 @@
 {
-  "fetched_until": 1797643438,
+  "fetched_until": 1797648659,
   "players": [
     {
       "tekken_id": "2hRRJR3G7My6",
       "name": "DNEXUS|WARNINGZ",
-      "last_seen": 1797637235,
+      "last_seen": 1797646841,
       "characters": {
         "42": {
           "matches": 680,
@@ -12,8 +12,8 @@
           "rank_id": 35
         },
         "28": {
-          "matches": 290,
-          "last_seen": 1797637235,
+          "matches": 299,
+          "last_seen": 1797646841,
           "rank_id": 33
         }
       },
