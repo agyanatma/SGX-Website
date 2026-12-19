@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-19T07:17:53.000Z",
+  "updatedAt": "2026-12-19T07:23:14.000Z",
   "season": 3,
-  "scannedUntil": 1797664673,
+  "scannedUntil": 1797664994,
   "gamesCountedSince": "2026-12-04T11:38:04.000Z",
   "players": [
     {
@@ -5225,6 +5225,113 @@
           "rankName": "God of Destruction"
         },
         "cardCharaId": 33
+      }
+    },
+    {
+      "tekkenId": "5MLhATFYqyjj",
+      "slug": "mandrake",
+      "name": "Mandrake",
+      "inGameName": "Knee Grow",
+      "ratings": [
+        {
+          "charaId": 0,
+          "chara": "Paul",
+          "rating": 1845,
+          "deviation": 99,
+          "games": 1556,
+          "lastSeen": 1778658712
+        },
+        {
+          "charaId": 7,
+          "chara": "Bryan",
+          "rating": 1752,
+          "deviation": 90,
+          "games": 3003,
+          "lastSeen": 1791541951
+        },
+        {
+          "charaId": 38,
+          "chara": "Eddy",
+          "rating": 1662,
+          "deviation": 150,
+          "games": 93,
+          "lastSeen": 1737988416
+        },
+        {
+          "charaId": 15,
+          "chara": "Dragunov",
+          "rating": 1644,
+          "deviation": 122,
+          "games": 364,
+          "lastSeen": 1762355430
+        },
+        {
+          "charaId": 22,
+          "chara": "Lee",
+          "rating": 1617,
+          "deviation": 116,
+          "games": 413,
+          "lastSeen": 1767802472
+        },
+        {
+          "charaId": 2,
+          "chara": "King",
+          "rating": 1455,
+          "deviation": 149,
+          "games": 157,
+          "lastSeen": 1739545071
+        },
+        {
+          "charaId": 14,
+          "chara": "Lili",
+          "rating": 1437,
+          "deviation": 165,
+          "games": 34,
+          "lastSeen": 1728192899
+        },
+        {
+          "charaId": 6,
+          "chara": "Jin",
+          "rating": 1305,
+          "deviation": 170,
+          "games": 14,
+          "lastSeen": 1739610990
+        },
+        {
+          "charaId": 33,
+          "chara": "Reina",
+          "rating": 1296,
+          "deviation": 210,
+          "games": 8,
+          "lastSeen": 1728194791
+        }
+      ],
+      "season": {
+        "0": {
+          "rank": 30,
+          "lastSeen": 1778658712,
+          "games": 0
+        },
+        "7": {
+          "rank": 31,
+          "lastSeen": 1791541951,
+          "games": 0
+        }
+      },
+      "backfilled": true,
+      "top": {
+        "rating": {
+          "charaId": 0,
+          "chara": "Paul",
+          "value": 1845
+        },
+        "rank": {
+          "charaId": 7,
+          "chara": "Bryan",
+          "rankId": 31,
+          "rankName": "God of Destruction II"
+        },
+        "cardCharaId": 7
       }
     }
   ]
