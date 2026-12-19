@@ -1,10 +1,11 @@
 {
-  "updatedAt": "2026-12-19T07:23:14.000Z",
+  "updatedAt": "2026-12-19T23:21:57.000Z",
   "season": 3,
-  "scannedUntil": 1797664994,
+  "scannedUntil": 1797722517,
   "gamesCountedSince": "2026-12-04T11:38:04.000Z",
   "players": [
     {
+      "documentId": "edp8ifuej7rmhr92sxt806dj",
       "tekkenId": "3MqeJinQf2fJ",
       "slug": "gyaban",
       "name": "Gyaban",
@@ -338,6 +339,7 @@
       }
     },
     {
+      "documentId": "oqulz6zbzb0l7y0ztgoxr6yr",
       "tekkenId": "2iLDAfbGJdYd",
       "slug": "black-hat",
       "name": "Black Hat",
@@ -405,6 +407,7 @@
       }
     },
     {
+      "documentId": "l4eqzf193eqbjycbqjjmfa1u",
       "tekkenId": "2eigTbBeaNJB",
       "slug": "fael",
       "name": "Fael",
@@ -679,6 +682,7 @@
       }
     },
     {
+      "documentId": "je56eip6827wd99jionjjpfe",
       "tekkenId": "43GHN75a6rrJ",
       "slug": "ryndh",
       "name": "Ryndh",
@@ -832,6 +836,7 @@
       }
     },
     {
+      "documentId": "q0uuu16q50yzfffp2actqdor",
       "tekkenId": "5jEgL6rgDraB",
       "slug": "muteki",
       "name": "Muteki",
@@ -870,14 +875,6 @@
           "lastSeen": 1794415458
         },
         {
-          "charaId": 8,
-          "chara": "Kazuya",
-          "rating": 1795,
-          "deviation": 62,
-          "games": 1638,
-          "lastSeen": 1797642510
-        },
-        {
           "charaId": 34,
           "chara": "Azucena",
           "rating": 1765,
@@ -892,6 +889,14 @@
           "deviation": 64,
           "games": 850,
           "lastSeen": 1796884170
+        },
+        {
+          "charaId": 8,
+          "chara": "Kazuya",
+          "rating": 1734,
+          "deviation": 61,
+          "games": 1669,
+          "lastSeen": 1797685969
         },
         {
           "charaId": 15,
@@ -998,8 +1003,8 @@
         },
         "8": {
           "rank": 33,
-          "lastSeen": 1797642510,
-          "games": 140
+          "lastSeen": 1797685969,
+          "games": 171
         },
         "13": {
           "rank": 31,
@@ -1084,6 +1089,7 @@
       }
     },
     {
+      "documentId": "r67p2bgdeedzlmh0iv4bghbv",
       "tekkenId": "5tFRA65Di62B",
       "slug": "youwes",
       "name": "Youwes",
@@ -1135,6 +1141,7 @@
       }
     },
     {
+      "documentId": "oyifqbpv6fewxxa5ixhfa4aw",
       "tekkenId": "4tyeF99TYLf6",
       "slug": "otsuge",
       "name": "Otsuge",
@@ -1143,10 +1150,10 @@
         {
           "charaId": 14,
           "chara": "Lili",
-          "rating": 1554,
-          "deviation": 91,
-          "games": 4102,
-          "lastSeen": 1785174767
+          "rating": 1615,
+          "deviation": 68,
+          "games": 4138,
+          "lastSeen": 1797710643
         },
         {
           "charaId": 42,
@@ -1257,9 +1264,9 @@
           "games": 0
         },
         "14": {
-          "rank": 29,
-          "lastSeen": 1785174767,
-          "games": 0
+          "rank": 30,
+          "lastSeen": 1797710643,
+          "games": 36
         },
         "42": {
           "rank": 28,
@@ -1277,13 +1284,14 @@
         "rank": {
           "charaId": 14,
           "chara": "Lili",
-          "rankId": 29,
-          "rankName": "God of Destruction"
+          "rankId": 30,
+          "rankName": "God of Destruction I"
         },
         "cardCharaId": 14
       }
     },
     {
+      "documentId": "cxh45zfakpl5jbe3lnzbifdr",
       "tekkenId": "4GE8tN8YT9J8",
       "slug": "lompi",
       "name": "Lompi",
@@ -1530,6 +1538,7 @@
       }
     },
     {
+      "documentId": "xzt0rpo04hvjxlpq3wylnmnt",
       "tekkenId": "5aDFyG9iALdd",
       "slug": "bailraog",
       "name": "Bailraog",
@@ -1686,6 +1695,7 @@
       }
     },
     {
+      "documentId": "zpqzn4dsjj673katl5s3a8pa",
       "tekkenId": "2a7myeNReEL8",
       "slug": "takoyaki",
       "name": "Takoyaki",
@@ -1764,19 +1774,12 @@
       }
     },
     {
+      "documentId": "bhkxds86i81vsp2m3b2lqeso",
       "tekkenId": "4t9YYDr3JaTh",
       "slug": "meunangna",
       "name": "Meunangna",
       "inGameName": "SGX | MEUNANGNA",
       "ratings": [
-        {
-          "charaId": 32,
-          "chara": "Jun",
-          "rating": 1619,
-          "deviation": 66,
-          "games": 1450,
-          "lastSeen": 1796566093
-        },
         {
           "charaId": 39,
           "chara": "Lidia",
@@ -1786,12 +1789,20 @@
           "lastSeen": 1796489227
         },
         {
+          "charaId": 32,
+          "chara": "Jun",
+          "rating": 1583,
+          "deviation": 66,
+          "games": 1457,
+          "lastSeen": 1797697676
+        },
+        {
           "charaId": 12,
           "chara": "Devil Jin",
-          "rating": 1371,
-          "deviation": 65,
-          "games": 223,
-          "lastSeen": 1797527989
+          "rating": 1378,
+          "deviation": 63,
+          "games": 234,
+          "lastSeen": 1797696199
         },
         {
           "charaId": 15,
@@ -1882,8 +1893,8 @@
         },
         "12": {
           "rank": 29,
-          "lastSeen": 1797527989,
-          "games": 61
+          "lastSeen": 1797696199,
+          "games": 72
         },
         "15": {
           "rank": 29,
@@ -1892,8 +1903,8 @@
         },
         "32": {
           "rank": 31,
-          "lastSeen": 1796566093,
-          "games": 19
+          "lastSeen": 1797697676,
+          "games": 26
         },
         "33": {
           "rank": 29,
@@ -1919,15 +1930,16 @@
           "value": 1814
         },
         "rank": {
-          "charaId": 32,
-          "chara": "Jun",
+          "charaId": 39,
+          "chara": "Lidia",
           "rankId": 31,
           "rankName": "God of Destruction II"
         },
-        "cardCharaId": 32
+        "cardCharaId": 39
       }
     },
     {
+      "documentId": "qji7e9zq960zryx4i147pfle",
       "tekkenId": "3g46yLDt6hJ6",
       "slug": "crumbzy",
       "name": "Crumbzy",
@@ -1974,6 +1986,7 @@
       }
     },
     {
+      "documentId": "j3e43vbg7khmndbhma0wl8aa",
       "tekkenId": "25ehrAddNmJj",
       "slug": "denzelirius",
       "name": "Denzelirius",
@@ -2091,6 +2104,7 @@
       }
     },
     {
+      "documentId": "nehlx52cm6p4st4pxvkt4ebu",
       "tekkenId": "4nJeaQg9gfhE",
       "slug": "dori",
       "name": "Dori",
@@ -2325,6 +2339,7 @@
       }
     },
     {
+      "documentId": "vsdfa5wlnl0lsohqyb0zl44i",
       "tekkenId": "2hRRJR3G7My6",
       "slug": "warningz",
       "name": "WARNINGZ",
@@ -2366,9 +2381,9 @@
           "charaId": 28,
           "chara": "Zafina",
           "rating": 1859,
-          "deviation": 62,
-          "games": 315,
-          "lastSeen": 1797657258
+          "deviation": 61,
+          "games": 332,
+          "lastSeen": 1797719475
         },
         {
           "charaId": 35,
@@ -2568,8 +2583,8 @@
         },
         "28": {
           "rank": 34,
-          "lastSeen": 1797657258,
-          "games": 315
+          "lastSeen": 1797719475,
+          "games": 332
         },
         "29": {
           "rank": 34,
@@ -2634,6 +2649,7 @@
       }
     },
     {
+      "documentId": "kqm9fnjztzdcjs066z7zx1hd",
       "tekkenId": "574GNG4gYrM4",
       "slug": "lilrookie",
       "name": "lilROOKIE",
@@ -2870,6 +2886,7 @@
       }
     },
     {
+      "documentId": "d7bovslokw38ajriqwdj7jph",
       "tekkenId": "2i5RdMfa83YT",
       "slug": "apatox",
       "name": "Apatox",
@@ -2969,6 +2986,7 @@
       }
     },
     {
+      "documentId": "r1e5win2f88jqxe3zxsk9anm",
       "tekkenId": "5nmeir5LMmJB",
       "slug": "k3th3k",
       "name": "K3th3k",
@@ -3118,6 +3136,7 @@
       }
     },
     {
+      "documentId": "yrjqsni99nxhemlsq56f5ehj",
       "tekkenId": "2TTmjJ9FD3FB",
       "slug": "i-am-toji",
       "name": "I am Toji",
@@ -3193,6 +3212,7 @@
       }
     },
     {
+      "documentId": "jzw0x5vrdfhwyw0gjf162tga",
       "tekkenId": "2T4Y4FYggDJ2",
       "slug": "starkoverflow",
       "name": "starkoverflow",
@@ -3217,10 +3237,10 @@
         {
           "charaId": 40,
           "chara": "Heihachi",
-          "rating": 1739,
+          "rating": 1729,
           "deviation": 66,
-          "games": 722,
-          "lastSeen": 1797616688
+          "games": 725,
+          "lastSeen": 1797691765
         },
         {
           "charaId": 35,
@@ -3320,8 +3340,8 @@
         },
         "40": {
           "rank": 32,
-          "lastSeen": 1797616688,
-          "games": 0
+          "lastSeen": 1797691765,
+          "games": 3
         },
         "48": {
           "rank": 29,
@@ -3346,6 +3366,7 @@
       }
     },
     {
+      "documentId": "t3pi2zyjb5fmcoipggr861rd",
       "tekkenId": "39GFYdGneiT6",
       "slug": "sugar-daddy",
       "name": "Sugar Daddy",
@@ -3500,6 +3521,7 @@
       }
     },
     {
+      "documentId": "l9xj1liobnp1v3kvw4p6xwm6",
       "tekkenId": "5r7Gb3heYQBf",
       "slug": "azalea",
       "name": "Azalea",
@@ -3599,6 +3621,7 @@
       }
     },
     {
+      "documentId": "jk0yjell6ixlj2b28d3esf9q",
       "tekkenId": "48EF9qng7HMd",
       "slug": "g-republic",
       "name": "G Republic",
@@ -3674,6 +3697,7 @@
       }
     },
     {
+      "documentId": "yrt57f232iry1iirxa0pgqtl",
       "tekkenId": "4MET432nQ5BE",
       "slug": "agathaa",
       "name": "Agathaa",
@@ -3841,6 +3865,7 @@
       }
     },
     {
+      "documentId": "jkd0r1e2zzpmnok2l067bvj6",
       "tekkenId": "5YtjFA86rt8a",
       "slug": "ifeint",
       "name": "iFeint.",
@@ -3905,6 +3930,7 @@
       }
     },
     {
+      "documentId": "mxz7wl7a8vuw97ucyoxexfv4",
       "tekkenId": "2ej6RnQY2ina",
       "slug": "oguriinn",
       "name": "Oguriinn",
@@ -3969,6 +3995,7 @@
       }
     },
     {
+      "documentId": "ci7q0qu1vyvmuo9mg4g6go1o",
       "tekkenId": "2gHnQEgr85AE",
       "slug": "lostmemo",
       "name": "Lost​Memo",
@@ -4055,6 +4082,7 @@
       }
     },
     {
+      "documentId": "elt4gry5s0lr1mgjbmgq8vuq",
       "tekkenId": "52h7H4Df9NJ8",
       "slug": "bursttttt",
       "name": "Bursttttt",
@@ -4153,6 +4181,7 @@
       }
     },
     {
+      "documentId": "qhfp0tmku5dbwao6vc0v6zjs",
       "tekkenId": "39djE47FB5Dr",
       "slug": "asy-dash",
       "name": "Asy_Dash",
@@ -4204,6 +4233,7 @@
       }
     },
     {
+      "documentId": "dbw5fjxjcm5fvdhu75s9dubv",
       "tekkenId": "2DmRRQbrRbR4",
       "slug": "mizrkat",
       "name": "Mizrkat",
@@ -4334,6 +4364,7 @@
       }
     },
     {
+      "documentId": "u64r5p5oicc1nam762x7h4zd",
       "tekkenId": "4yyrMRGEara8",
       "slug": "dark-m",
       "name": "Dark M",
@@ -4372,6 +4403,7 @@
       }
     },
     {
+      "documentId": "dv1i8di5ta5hf1bghg30p8rg",
       "tekkenId": "3br8jhtfqBAh",
       "slug": "ojakz",
       "name": "Ojakz",
@@ -4576,6 +4608,7 @@
       }
     },
     {
+      "documentId": "uqg6c8g2cuy3mvn8go0i6qr5",
       "tekkenId": "3R7fJMHQgeyJ",
       "slug": "aruyuzu",
       "name": "Aru​Yuzu",
@@ -4845,6 +4878,7 @@
       }
     },
     {
+      "documentId": "r9tpovhimtegj276mvibjgah",
       "tekkenId": "62tJRrMqTt4d",
       "slug": "yama​fuji",
       "name": "Yama​Fuji",
@@ -4883,6 +4917,7 @@
       }
     },
     {
+      "documentId": "z908o9u6ag0rm1hqtl9qxr79",
       "tekkenId": "5EDAq3QEJHTr",
       "slug": "sweet_martabak",
       "name": "Sweet Martabak",
@@ -5050,6 +5085,7 @@
       }
     },
     {
+      "documentId": "zek7nrr3vegp55xnn1dkgz35",
       "tekkenId": "2m5GGj7ba4BB",
       "slug": "kitsurione",
       "name": "Kitsurione",
@@ -5228,6 +5264,7 @@
       }
     },
     {
+      "documentId": "pus9nmt6lydnbsplui5zdk6u",
       "tekkenId": "5MLhATFYqyjj",
       "slug": "mandrake",
       "name": "Mandrake",
