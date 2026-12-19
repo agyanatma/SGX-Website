@@ -20,3 +20,7 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 
 - DO NOT write with any or unknown types
 - If I ask heavy or big features and not using grill-with-docs skill, then stop me and ask me to use it
+
+## Strapi
+
+Read [the frontend Strapi guide](docs/strapi.md) before configuring an API token, fetching CMS content, or mapping Strapi JSON and media into the static site.
