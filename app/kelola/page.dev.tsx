@@ -2,7 +2,7 @@
 /* eslint-disable @next/next/no-img-element */
 import { DataForm } from "@/components/kelola/data-form";
 import { Field, TwoLanguages } from "@/components/kelola/fields";
-import { type Contacts, read, tournamentKey } from "@/lib/kelola/store";
+import { type Contacts, previewLogo, read, tournamentKey } from "@/lib/kelola/store";
 import { type Partner, partnerTypes } from "@/lib/partners";
 import type { Profile } from "@/lib/profile";
 import type { Tournament } from "@/lib/tournaments";
@@ -94,13 +94,14 @@ function TournamentForm({ t }: { t?: Tournament }) {
       <label className="field field-wide">
         <span>Tambah foto</span>
         <input name="newPhotos" type="file" accept="image/jpeg,image/png,image/webp" multiple />
-        <small>JPG, PNG, atau WebP, maksimal 15 MB per foto. Keterangan foto bisa diisi setelah disimpan.</small>
+        <small>JPG, PNG, atau WebP, maksimal 10 foto, 15 MB dan 40 megapiksel per foto, 32 MB per formulir. Keterangan foto bisa diisi setelah disimpan.</small>
       </label>
     </DataForm>
   );
 }
 
-function PartnerForm({ p }: { p?: Partner }) {
+async function PartnerForm({ p }: { p?: Partner }) {
+  const preview = p && await previewLogo(p);
   return (
     <DataForm
       action="savePartner"
@@ -125,7 +126,7 @@ function PartnerForm({ p }: { p?: Partner }) {
       <Field label="Tautan mitra" name="link" type="url" value={p?.link} placeholder="https://" />
       {p?.logo && (
         <div className="field-wide logo-edit">
-          <img src={p.logo.src} alt={`Logo ${p.name} yang tersimpan`} width={p.logo.width} height={p.logo.height} />
+          {preview ? <img src={preview} alt={`Logo ${p.name} yang tersimpan`} width={p.logo.width} height={p.logo.height} /> : <small>Logo belum tersedia di komputer ini.</small>}
           <label className="check">
             <input type="checkbox" name="removeLogo" /> Hapus logo
           </label>
@@ -133,8 +134,8 @@ function PartnerForm({ p }: { p?: Partner }) {
       )}
       <label className="field field-wide">
         <span>{p?.logo ? "Ganti logo" : "Logo"}</span>
-        <input name="logo" type="file" accept="image/png,image/webp,image/jpeg,image/svg+xml" />
-        <small>PNG berlatar transparan paling rapi.</small>
+        <input name="logo" type="file" accept="image/png,image/webp,image/jpeg" />
+        <small>JPG, PNG, atau WebP hingga 15 MB dan 40 megapiksel. Logo tanpa izin hanya tersimpan di komputer ini.</small>
       </label>
       <label className="check field-wide">
         <input type="checkbox" name="approved" defaultChecked={p?.approved} /> Mitra mengizinkan nama dan logonya dipajang

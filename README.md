@@ -15,7 +15,7 @@ npm install
 npm run dev
 ```
 
-Buka http://localhost:3000.
+Buka http://localhost:3000. Server pengembangan dan port Docker Compose dibatasi ke 127.0.0.1 karena /kelola dapat mengubah berkas proyek tanpa login.
 
 ## Pratinjau produksi dengan Wrangler
 
@@ -47,14 +47,17 @@ Hasil isian tersimpan sebagai berkas di folder proyek:
 | Isian | Berkas |
 | --- | --- |
 | Turnamen | `data/tournaments.json`, foto di `public/turnamen/` |
-| Sponsor dan mitra | `data/partners.json`, logo di `public/mitra/` |
+| Sponsor dan mitra | `data/partners.json`, logo berizin di `public/mitra/`, draf lokal di `.private/mitra/` |
 | Profil SGX | `data/profile.json` |
 | Kontak | `data/contacts.json` |
 | Pemain | `data/players.json` (diedit langsung) |
 
 Aturan isian:
 - Teks bahasa Indonesia wajib. Bahasa Inggris boleh kosong.
-- Sponsor tidak tampil di situs publik sampai kotak izin menampilkan nama dan logo dicentang.
+- Logo tanpa izin disimpan di `.private/mitra/` dan tidak masuk Git. Setujui logo di komputer tempat mengunggahnya atau unggah ulang di komputer lain. Data nama mitra tetap tersimpan di JSON.
+- Saat izin dicabut, logo kembali ke folder lokal. Commit penghapusan logo publik dan deploy ulang. Salinan di riwayat Git atau deployment lama tetap ada.
+- Build berhenti jika ada berkas di `public/mitra/` yang tidak tercantum sebagai logo berizin.
+- Gunakan JPG, PNG, atau WebP statis hingga 40 megapiksel dan 15 MB per gambar. Maksimal 10 foto per pengiriman dan 32 MB untuk seluruh formulir.
 - Bagian yang datanya kosong disembunyikan di situs publik.
 
 ## Cara kerja bareng
@@ -92,7 +95,7 @@ Semua orang boleh membuka situs di HP dan laptop untuk mengecek tampilan, lalu m
 | Perintah | Fungsi |
 | --- | --- |
 | `npm run dev` | Jalankan situs dan halaman /kelola di komputer sendiri |
-| `npm test` | Jalankan tes data |
+| `npm test` | Jalankan tes data dan keamanan /kelola di folder sementara |
 | `npm run build` | Buat berkas statis produksi di `out/` |
 | `npm run preview` | Sajikan hasil build lewat Wrangler di port 8788 |
 | `npm run deploy` | Build dan unggah ke Cloudflare Pages lewat Wrangler |
