@@ -8,10 +8,12 @@
     "build": "next build",
     "start": "wrangler pages dev --port 3000",
     "test": "node --test scripts/lib/data.test.mjs scripts/lib/security.test.mjs",
+    "test:seo": "node scripts/check_seo.mjs",
     "snapshot": "node scripts/update_snapshot.mjs",
     "images": "node scripts/fetch_character_images.mjs",
     "preview": "wrangler pages dev",
-    "deploy": "npm run build && wrangler pages deploy"
+    "build:production": "npm run build && npm run test:seo -- --production",
+    "deploy": "npm run build:production && wrangler pages deploy"
   },
   "engines": {
     "node": ">=22.19.0"
@@ -30,6 +32,8 @@
     "@types/node": "^22.20.7",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
+    "cheerio": "^1.2.0",
+    "robots-parser": "^3.1.2",
     "sharp": "^0.35.6",
     "typescript": "^7.0.2",
     "wrangler": "^4.176.0"

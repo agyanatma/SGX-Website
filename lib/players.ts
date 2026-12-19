@@ -29,6 +29,7 @@ type Snapshot = {
 const data = snapshot as unknown as Snapshot;
 
 export const season = data.season;
+export const snapshotDate = data.updatedAt;
 export const updatedLabel = (lang: Locale) =>
   new Date(data.updatedAt).toLocaleDateString(dict(lang).locale, { dateStyle: "long", timeZone: "Asia/Jakarta" });
 

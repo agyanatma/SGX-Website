@@ -14,9 +14,9 @@ const shown = 10;
 export function pageMetadata(lang: Locale): Metadata {
   const t = dict(lang).dashboard;
   return pageMeta(lang, "/dashboard", {
-    title: t.title,
+    title: t.metaTitle,
     description: t.description(summary.players, season),
-    ogTitle: "Dashboard SGX",
+    ogTitle: `${t.metaTitle} | SGX`,
   });
 }
 
@@ -26,6 +26,7 @@ export default function Dashboard({ lang }: { lang: Locale }) {
   return (
     <div className="wrap page">
       <h1>{t.title}</h1>
+      <p className="page-lead">{t.overview(summary.players, summary.ranked, season, summary.charactersPlayed)}</p>
       <DataNote lang={lang} />
 
       <dl className="tiles">

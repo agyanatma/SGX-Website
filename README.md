@@ -28,15 +28,23 @@ Buka http://localhost:8788. Next.js membuat HTML untuk setiap halaman, termasuk 
 
 ## Deploy ke Cloudflare Pages
 
-Untuk deploy otomatis dari Git, sambungkan repo ke proyek Pages. Gunakan branch produksi `main`, perintah build `npm run build`, dan direktori output `out`. Atur `NODE_VERSION` ke versi Node.js 22.19 atau lebih baru di pengaturan build Pages.
+Untuk deploy otomatis dari Git, sambungkan repo ke proyek Pages. Gunakan branch produksi `main`, perintah build `npm run build:production`, dan direktori output `out`. Atur `NODE_VERSION` ke versi Node.js 22.19 atau lebih baru di pengaturan build Pages.
 
 Untuk upload manual lewat Wrangler, gunakan proyek Pages yang sudah ada atau buat dengan `npx wrangler pages project create`. Samakan `name` di `wrangler.jsonc` dengan nama proyek. Setelah login lewat `npx wrangler login`, jalankan build dan upload dalam satu langkah:
 
 ```bash
-NEXT_PUBLIC_SITE_URL=https://sgx-website.pages.dev npm run deploy
+npm run deploy
 ```
 
-Gunakan URL produksi yang sebenarnya untuk `NEXT_PUBLIC_SITE_URL`, termasuk bila memakai domain sendiri. Atur variabel yang sama di pengaturan build jika deploy dari Git agar URL kanonis, sitemap, dan gambar pratinjau memakai domain produksi.
+Domain kanonis adalah `https://sgxesports.web.id` di `lib/origin.mjs`. Hubungkan domain ini ke proyek Cloudflare Pages. Hapus nilai lama `NEXT_PUBLIC_SITE_URL` di pengaturan build atau samakan dengan domain kanonis. Build produksi menolak domain lain. Untuk pratinjau lokal, gunakan alamat localhost seperti contoh di atas.
+
+## SEO dan pencarian AI
+
+Setiap build membuat ulang [sitemap](https://sgxesports.web.id/sitemap.xml) dan [llms.txt](https://sgxesports.web.id/llms.txt) dari daftar halaman di `lib/discovery.ts`. Keduanya memuat dua bahasa, semua profil pemain, dan halaman turnamen saat datanya tersedia. Halaman yang menampilkan tanggal pembaruan data pemain menggunakan tanggal tersebut sebagai `lastmod`. Perubahan pada data baru muncul di situs setelah build dan deploy berikutnya.
+
+`npm run build:production` menjalankan `npm run test:seo -- --production` sebelum deploy. Pemeriksaan ini mencakup domain, akses perayap di robots.txt, tautan antarbahasa, metadata, data terstruktur, gambar pratinjau, dan kesesuaian daftar URL dengan HTML di `out/`. Untuk hasil build lokal, jalankan `NEXT_PUBLIC_SITE_URL=http://localhost:8788 npm run test:seo`.
+
+Setelah deploy, pastikan Cloudflare mengizinkan perayap pencarian mengakses halaman publik. Daftarkan `https://sgxesports.web.id/sitemap.xml` di Google Search Console dan Bing Webmaster Tools. Workflow GitHub Pages lama hanya menerbitkan folder `site/`, terpisah dari ekspor Next.js di `out/`.
 
 ## Mengisi data lewat /kelola
 

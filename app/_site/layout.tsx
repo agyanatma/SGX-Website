@@ -9,16 +9,17 @@ import contacts from "@/data/contacts.json";
 import { fontClasses } from "@/lib/fonts";
 import { dict } from "@/lib/i18n";
 import { href, type Locale } from "@/lib/paths";
-import { navRoutes, siteUrl } from "@/lib/site";
+import { navRoutes, siteName, siteUrl } from "@/lib/site";
 import "../globals.css";
 
 export function layoutMetadata(lang: Locale): Metadata {
   const t = dict(lang);
   return {
+    robots: { googleBot: { "max-image-preview": "large" } },
     metadataBase: new URL(siteUrl),
-    title: { default: "SGX Esport Semarang", template: "%s | SGX Esport Semarang" },
+    title: { default: t.site.title, template: `%s | ${siteName}` },
     description: t.site.description,
-    openGraph: { siteName: "SGX Esport Semarang", locale: t.ogLocale, type: "website" },
+    openGraph: { siteName, locale: t.ogLocale, type: "website" },
   };
 }
 
@@ -30,6 +31,9 @@ export function SiteLayout({ children, lang }: { children: ReactNode; lang: Loca
 
   return (
     <html lang={lang} className={fontClasses}>
+      <head>
+        <link rel="describedby" href="/llms.txt" />
+      </head>
       <body>
         <a className="skip" href="#isi">
           {t.site.skip}
@@ -51,7 +55,7 @@ export function SiteLayout({ children, lang }: { children: ReactNode; lang: Loca
             <p>{contacts.address}</p>
             <p className="fine">
               {t.site.fineBefore} <a href="https://wank.wavu.wiki">Wavu Wank</a>
-              {t.site.fineAfter}
+              {t.site.fineAfter} <a href="/sitemap.xml">{t.site.sitemap}</a>
             </p>
           </div>
         </footer>

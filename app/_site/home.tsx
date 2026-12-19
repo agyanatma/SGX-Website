@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Collab, CollabChannels, Join, JoinChannels } from "@/components/channels";
+import { HomeSchema } from "@/components/structured-data";
 import { DataNote } from "@/components/data-note";
 import { HeroParallax } from "@/components/hero-parallax";
 import { Pending } from "@/components/pending";
@@ -35,7 +36,7 @@ const featuredPhotos = (() => {
 })();
 
 export function pageMetadata(lang: Locale): Metadata {
-  return pageMeta(lang, "/", { description: dict(lang).site.description, ogTitle: "SGX Esport Semarang" });
+  return pageMeta(lang, "/", { description: dict(lang).site.description, ogTitle: dict(lang).site.title });
 }
 
 function EventMeta({ t, lang }: { t: Tournament; lang: Locale }) {
@@ -60,6 +61,7 @@ export default function Home({ lang }: { lang: Locale }) {
 
   return (
     <>
+      <HomeSchema lang={lang} />
       <HeroParallax
         title={t.welcome}
         tagline={t.tagline}

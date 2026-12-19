@@ -1,15 +1,21 @@
 import type { Metadata } from "next";
 import tournaments from "@/data/tournaments.json";
 import { dict, type NavKey } from "./i18n";
-import { href, type Locale, locales } from "./paths";
+import { siteOrigin } from "./origin.mjs";
+import { href, type Locale } from "./paths";
 
-// Alamat situs untuk tautan pratinjau dan sitemap.
-export const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ??
-  process.env.CF_PAGES_URL ??
-  (process.env.VERCEL_PROJECT_PRODUCTION_URL
-    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-    : "http://localhost:3000");
+// CF_PAGES_URL bisa berubah tiap deploy. Gunakan domain produksi yang tetap.
+export const siteName = "SGX Esport Semarang";
+export const siteUrl = siteOrigin(
+  process.env.NEXT_PUBLIC_SITE_URL || (process.env.NODE_ENV === "development" ? "http://localhost:3000" : undefined),
+  Boolean(process.env.CF_PAGES || process.env.VERCEL),
+);
+
+export function pageUrls(route: string) {
+  const id = new URL(href("id", route), siteUrl).href;
+  const en = new URL(href("en", route), siteUrl).href;
+  return { id, en, "x-default": id };
+}
 
 // Menu utama, berupa folder halaman. Turnamen baru muncul setelah ada data di data/tournaments.json.
 export const navRoutes: { route: string; key: NavKey }[] = [
@@ -25,27 +31,34 @@ export const navRoutes: { route: string; key: NavKey }[] = [
 export function pageMeta(
   lang: Locale,
   route: string,
-  { title, description, ogTitle, imagePath = "/opengraph-image.png" }: {
+  { title, description, ogTitle, image }: {
     title?: string;
     description: string;
     ogTitle?: string;
-    imagePath?: string;
+    image?: { path: string; alt: string };
   },
 ): Metadata {
+  const languages = pageUrls(route);
+  const canonical = languages[lang];
   return {
     ...(title && { title }),
     description,
-    alternates: {
-      canonical: href(lang, route),
-      languages: { ...Object.fromEntries(locales.map((l) => [l, href(l, route)])), "x-default": href("id", route) },
-    },
+    alternates: { canonical, languages },
     openGraph: {
       ...(ogTitle && { title: ogTitle }),
       description,
-      siteName: "SGX Esport Semarang",
+      siteName,
+      url: canonical,
+      alternateLocale: dict(lang === "id" ? "en" : "id").ogLocale,
       locale: dict(lang).ogLocale,
       type: "website",
-      images: [{ url: href(lang, imagePath), type: "image/png", width: 1200, height: 630, alt: "SGX Esport Semarang" }],
+      images: [{
+        url: href(lang, image?.path ?? "/opengraph-image.png"),
+        type: "image/png",
+        width: 1200,
+        height: 630,
+        alt: image?.alt ?? dict(lang).site.previewAlt,
+      }],
     },
   };
 }

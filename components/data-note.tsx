@@ -1,13 +1,13 @@
 import { dict } from "@/lib/i18n";
 import type { Locale } from "@/lib/paths";
-import { season, updatedLabel } from "@/lib/players";
+import { season, snapshotDate, updatedLabel } from "@/lib/players";
 
 export function DataNote({ lang }: { lang: Locale }) {
-  const [before, after] = dict(lang).data.note(season, updatedLabel(lang));
+  const t = dict(lang).data;
   return (
     <p className="data-note">
-      {before} <a href="https://wank.wavu.wiki">Wavu Wank</a>
-      {after}
+      {t.updated(season)} <time dateTime={snapshotDate}>{updatedLabel(lang)}</time> {t.source}{" "}
+      <a href="https://wank.wavu.wiki">Wavu Wank</a>. {t.explanation}
     </p>
   );
 }

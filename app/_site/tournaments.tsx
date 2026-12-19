@@ -11,7 +11,10 @@ export function pageMetadata(lang: Locale): Metadata {
   const t = dict(lang).tournaments;
   const meta = pageMeta(lang, "/turnamen", { title: t.title, description: t.description, ogTitle: `${t.title} SGX` });
   const cover = tournaments[0]?.photos?.[0];
-  return cover ? { ...meta, openGraph: { ...meta.openGraph, images: [cover.src] } } : meta;
+  if (!tournaments.length) return { ...meta, robots: { index: false } };
+  if (!cover) return meta;
+  const image = { url: cover.src, width: cover.width, height: cover.height, alt: pick(cover.alt, lang) };
+  return { ...meta, openGraph: { ...meta.openGraph, images: [image] } };
 }
 
 function Event({ t, lang }: { t: Tournament; lang: Locale }) {

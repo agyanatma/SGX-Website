@@ -3,10 +3,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { DataNote } from "@/components/data-note";
+import { PlayerSchema } from "@/components/structured-data";
 import { ShareButton } from "@/components/share";
 import { dict } from "@/lib/i18n";
 import { href, type Locale } from "@/lib/paths";
-import { ago, players, season, type Player } from "@/lib/players";
+import { ago, players, season, updatedLabel, type Player } from "@/lib/players";
 import { pageMeta } from "@/lib/site";
 
 export type PlayerPageProps = { params: Promise<{ slug: string }> };
@@ -14,20 +15,22 @@ export type PlayerPageProps = { params: Promise<{ slug: string }> };
 const find = (slug: string) => players.find((p) => p.slug === slug);
 
 function summary(player: Player, lang: Locale) {
-  const t = dict(lang).data;
-  const rating = player.rating ? `ELO ${player.rating.value} (${player.rating.chara})` : t.noRating;
-  const rank = player.rank ? `${player.rank.name} (${player.rank.chara})` : t.noRank(season);
+  const { data: t, player: labels } = dict(lang);
+  const rating = player.rating ? `${labels.topElo} (Glicko-2) ${player.rating.value} (${player.rating.chara})` : t.noRating;
+  const rank = player.rank ? `${labels.topRank(season)} ${player.rank.name} (${player.rank.chara})` : t.noRank(season);
   return `${rating}. ${rank}.`;
 }
 
 export async function playerMetadata(lang: Locale, { params }: PlayerPageProps): Promise<Metadata> {
   const player = find((await params).slug);
   if (!player) return {};
+  const t = dict(lang).player;
+  const details = summary(player, lang);
   return pageMeta(lang, `/pemain/${player.slug}`, {
-    title: player.name,
-    description: dict(lang).player.description(summary(player, lang)),
+    title: t.title(player.name),
+    description: t.description(player.name, details, updatedLabel(lang)),
     ogTitle: `${player.name} | SGX`,
-    imagePath: `/pemain/opengraph/${player.slug}.png`,
+    image: { path: `/pemain/opengraph/${player.slug}.png`, alt: t.previewAlt(player.name, details) },
   });
 }
 
@@ -40,6 +43,7 @@ export default async function PlayerPage({ lang, params }: PlayerPageProps & { l
 
   return (
     <div className="wrap page">
+      <PlayerSchema lang={lang} player={player} />
       <p className="back">
         <Link href={href(lang, "/pemain")}>{t.back}</Link>
       </p>
