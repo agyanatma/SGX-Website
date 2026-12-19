@@ -10,3 +10,6 @@ assets
 
 .private
 .env*
+
+.strapi-*
+data/players.json

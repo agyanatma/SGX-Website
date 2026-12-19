@@ -117,7 +117,7 @@ for (const file of readdirSync("out", { recursive: true }).filter((path) => path
   }
   const image = new URL(field('meta[property="og:image"]', "content"));
   assert.equal(image.origin, origin, url);
-  assert(existsSync(`out${image.pathname}`), image.href);
+  assert(existsSync(`out${decodeURIComponent(image.pathname)}`), image.href);
   field('meta[property="og:image:alt"]', "content");
   if (date || $(".data-note time").length) {
     assert.equal(date, field(".data-note time", "datetime"), url);

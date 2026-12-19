@@ -1,4 +1,4 @@
-// Mitra SGX dari data/partners.json, diisi lewat /kelola.
+// Mitra SGX dari data/partners.json, diisi lewat Strapi.
 import data from "@/data/partners.json";
 import type { Localized } from "./i18n";
 

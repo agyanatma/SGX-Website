@@ -4,7 +4,7 @@ import { Join } from "@/components/channels";
 import { mapLink } from "@/components/contact-links";
 import contacts from "@/data/contacts.json";
 import team from "@/data/team.json";
-import { dict, pick } from "@/lib/i18n";
+import { dict, pick, type Localized } from "@/lib/i18n";
 import { href } from "@/lib/paths";
 import { cards } from "@/lib/players";
 import { profile } from "@/lib/profile";
@@ -68,7 +68,7 @@ export default function About({ lang }: { lang: Locale }) {
       <section aria-labelledby="pengurus" className="block team">
         <h2 id="pengurus">{t.team}</h2>
         <ul>
-          {team.map((m) => (
+          {(team as { name: string; role: Localized }[]).map((m) => (
             <li key={m.name}>
               <span className="team-role">{pick(m.role, lang)}</span>
               <span className="team-name">{m.name}</span>

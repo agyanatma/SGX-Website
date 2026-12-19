@@ -12,7 +12,7 @@ import { pageMeta } from "@/lib/site";
 
 export type PlayerPageProps = { params: Promise<{ slug: string }> };
 
-const find = (slug: string) => players.find((p) => p.slug === slug);
+const find = (slug: string) => players.find((p) => p.slug === slug || encodeURIComponent(p.slug) === slug);
 
 function summary(player: Player, lang: Locale) {
   const { data: t, player: labels } = dict(lang);

@@ -1,6 +1,7 @@
 // Data pemain untuk halaman, dibaca saat build.
 // Tekken ID sengaja tidak ikut disalin, jadi tidak pernah sampai ke halaman.
 import characters from "@/data/characters.json";
+import roster from "@/data/roster.json";
 import snapshot from "@/data/snapshot.json";
 import ranks from "@/data/ranks.json";
 import images from "@/public/characters/index.json";
@@ -12,6 +13,7 @@ type Snapshot = {
   season: number;
   scannedUntil: number;
   players: {
+    documentId?: string;
     slug: string;
     name: string;
     inGameName: string | null;
@@ -66,8 +68,14 @@ function rankEmblem(rankId: number) {
   return Number.isInteger(rankId) && rankId >= 0 && rankId < ranks.length ? `/ranks/${rankId}.webp` : null;
 }
 
+// Snapshot sebelum migrasi Strapi hanya memiliki slug.
+const byId = new Map(roster.map((row) => [row.documentId, row]));
+const bySlug = new Map(roster.map((row) => [row.slug, row]));
+
 export const players = data.players
-  .map((p) => {
+  .flatMap((p) => {
+    const member = p.documentId ? byId.get(p.documentId) : bySlug.get(p.slug);
+    if (!member) return [];
     const ratings = p.ratings
       .map((r) => {
         const rankId = r.charaId === null ? undefined : p.season[String(r.charaId)]?.rank;
@@ -82,8 +90,8 @@ export const players = data.players
       .sort((a, b) => b.rating - a.rating);
     const latest = [...ratings].sort((a, b) => b.lastSeen - a.lastSeen)[0] ?? null;
     return {
-      slug: p.slug,
-      name: p.name,
+      slug: member.slug,
+      name: member.name,
       inGameName: p.inGameName,
       image: characterImage(p.top.cardCharaId),
       cardChara: characterName(p.top.cardCharaId, null),

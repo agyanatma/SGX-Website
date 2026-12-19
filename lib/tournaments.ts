@@ -12,7 +12,6 @@
 //   "photos": [{ "src": "/turnamen/weekly-1/1.webp", "alt": "Isi foto", "width": 1800, "height": 1200 }],
 //   "results": [{ "place": 1, "name": "Dori" }, { "place": 2, "name": "Muteki" }]
 // }
-// Cara termudah mengisinya: jalankan `npm run dev`, lalu buka /kelola.
 // Foto pertama tampil paling besar dan jadi sampul.
 // Teks bisa ditulis dua bahasa: "alt": { "id": "...", "en": "..." }.
 import data from "@/data/tournaments.json";

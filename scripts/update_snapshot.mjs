@@ -6,6 +6,7 @@
 //   yang dimainkan di season ini. Puncak rank yang sudah turun tidak terlihat.
 //
 // Kalau Wavu Wank gagal, snapshot lama tidak ditimpa.
+import { snapshotInputs } from "./lib/strapi.mjs";
 import { existsSync } from "node:fs";
 import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import path from "node:path";
@@ -19,9 +20,7 @@ const LAG = 600; // sisakan 10 menit terakhir agar data sudah lengkap
 const readJson = async (file) => JSON.parse(await readFile(path.join(DATA, file), "utf8"));
 
 async function main() {
-  const [roster, season, characters, ranks] = await Promise.all(
-    ["players.json", "season.json", "characters.json", "ranks.json"].map(readJson),
-  );
+  const { roster, season, characters, ranks } = await snapshotInputs(process.env);
   const previous = existsSync(path.join(DATA, "snapshot.json")) ? await readJson("snapshot.json") : null;
   const sameSeason = previous?.season === season.number;
   const before = new Map((previous?.players ?? []).map((p) => [p.tekkenId, p]));
@@ -29,15 +28,16 @@ async function main() {
   const end = Math.floor(Date.now() / 1000) - LAG;
   const { minGameVersion } = season;
 
-  // Hanya pemain di players.json yang ikut; yang dihapus hilang dari snapshot.
+  // Hanya pemain di Strapi yang ikut; yang dihapus hilang dari snapshot.
   const players = new Map(
-    roster.map(({ tekkenId, slug, name }) => {
+    roster.map(({ documentId, tekkenId, slug, name }) => {
       const id = normalizeId(tekkenId);
       const old = before.get(id);
       return [id, {
+        documentId,
         tekkenId: id,
         slug,
-        name, // nama tampil, diisi pengurus di players.json
+        name, // nama tampil, diisi pengurus di Strapi
         inGameName: old?.inGameName ?? null,
         ratings: old?.ratings ?? [],
         season: sameSeason ? structuredClone(old?.season ?? {}) : {},

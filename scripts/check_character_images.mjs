@@ -8,6 +8,6 @@ const characters = JSON.parse(readFileSync(path.join(ROOT, "data", "characters.j
 const missing = characters.filter(({ slug }) => !existsSync(path.join(ROOT, "public", "characters", `${slug}.webp`)));
 
 if (missing.length) {
-  console.error(`Gambar karakter belum ada: ${missing.map((c) => c.name).join(", ")}. Jalankan: npm run images`);
+  console.error(`Gambar karakter belum ada: ${missing.map((c) => c.name).join(", ")}. Jalankan: npm run sync`);
   process.exit(1);
 }

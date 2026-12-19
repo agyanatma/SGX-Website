@@ -1,4 +1,4 @@
-// Fakta "Apa itu SGX" dari data/profile.json, diisi lewat /kelola. Yang kosong tidak ditampilkan.
+// Fakta "Apa itu SGX" dari data/profile.json, diisi lewat Strapi. Yang kosong tidak ditampilkan.
 import data from "@/data/profile.json";
 import type { Localized } from "./i18n";
 
