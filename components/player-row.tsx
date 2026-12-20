@@ -1,4 +1,4 @@
-// Satu baris per pemain: karakter, nama dan rank Season 3, lalu ELO tertinggi.
+// Satu baris per pemain, dengan rank dan ELO karakter utamanya.
 import Image from "next/image";
 import Link from "next/link";
 import { dict } from "@/lib/i18n";

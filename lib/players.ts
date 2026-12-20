@@ -72,7 +72,7 @@ function rankEmblem(rankId: number) {
 const byId = new Map(data.players.filter((p) => p.documentId).map((p) => [p.documentId, p]));
 const legacyBySlug = new Map(data.players.filter((p) => !p.documentId).map((p) => [p.slug, p]));
 
-export const players = roster
+const playerData = roster
   .map((member) => {
     // Pemain yang baru terbit belum tentu masuk snapshot harian.
     const p: Pick<Snapshot["players"][number], "inGameName" | "ratings" | "season" | "top"> =
@@ -100,7 +100,7 @@ export const players = roster
       })
       .sort((a, b) => b.rating - a.rating);
     const latest = [...ratings].sort((a, b) => b.lastSeen - a.lastSeen)[0] ?? null;
-    return {
+    const player = {
       slug: member.slug,
       name: member.name,
       inGameName: p.inGameName,
@@ -119,7 +119,20 @@ export const players = roster
       latest: latest && { chara: latest.chara, at: latest.lastSeen },
       ratings,
     };
-  })
+    const topRank = p.top.rank;
+    const rankedRating = topRank ? p.ratings.find((r) => r.charaId === topRank.charaId) : undefined;
+    const mainRating = rankedRating
+      ? {
+        value: rankedRating.rating,
+        chara: characterName(rankedRating.charaId, rankedRating.chara),
+      }
+      : topRank ? null : player.rating;
+    const mainCharaId = topRank?.charaId ?? p.top.rating?.charaId ?? null;
+    return { player, mainRating, mainCharaId };
+  });
+
+export const players = playerData
+  .map(({ player }) => player)
   // ELO tertinggi di atas; pemain tanpa rating di bawah.
   .sort((a, b) => (b.rating?.value ?? -1) - (a.rating?.value ?? -1));
 
@@ -127,6 +140,15 @@ export type Player = (typeof players)[number];
 export type PlayerCardData = Omit<Player, "ratings">;
 
 export const cards: PlayerCardData[] = players.map(({ ratings: _ratings, ...card }) => card);
+
+export const catalogCards: PlayerCardData[] = playerData
+  .map(({ player: { ratings: _ratings, ...card }, mainRating, mainCharaId }) => ({
+    ...card,
+    image: characterImage(mainCharaId),
+    cardChara: characterName(mainCharaId, null),
+    rating: mainRating,
+  }))
+  .sort((a, b) => (b.rating?.value ?? -1) - (a.rating?.value ?? -1));
 
 export function playerParams() {
   return players.map(({ slug }) => ({ slug }));
