@@ -15,3 +15,11 @@ _Avoid_: Event member, turnamen luar
 **Mitra**:
 Pihak yang pernah bekerja sama dengan SGX, misalnya sebagai sponsor, penyedia tempat, atau media.
 _Avoid_: Partner, klien
+
+**Kartu pemain**:
+Kartu identitas digital yang merangkum profil seorang pemain dan dapat dibagikan sebagai gambar.
+_Avoid_: Kartu anggota, kartu keanggotaan
+
+**Karakter kartu**:
+Karakter yang menentukan ilustrasi, ELO, dan rank Season 3 pada kartu pemain. Pilihan ini bisa berbeda dari karakter dengan ELO tertinggi maupun karakter dengan rank tertinggi Season 3.
+_Avoid_: Karakter utama pemain, karakter favorit

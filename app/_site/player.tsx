@@ -8,6 +8,7 @@ import { ShareButton } from "@/components/share";
 import { dict } from "@/lib/i18n";
 import { href, type Locale } from "@/lib/paths";
 import { ago, players, season, updatedLabel, type Player } from "@/lib/players";
+import { productionOrigin } from "@/lib/origin.mjs";
 import { pageMeta } from "@/lib/site";
 
 export type PlayerPageProps = { params: Promise<{ slug: string }> };
@@ -39,6 +40,18 @@ export default async function PlayerPage({ lang, params }: PlayerPageProps & { l
   if (!player) notFound();
   const t = dict(lang).player;
   const d = dict(lang).data;
+  const primary = player.ratings.find((r) => r.chara === player.cardChara);
+  const artwork = [
+    {
+      name: player.cardChara ?? "SGX",
+      image: player.image,
+      rating: primary?.rating ?? null,
+      rank: primary?.rank ?? (player.rank?.chara === player.cardChara ? player.rank : null),
+    },
+    ...player.ratings
+      .filter((r) => r !== primary && !r.image.endsWith("placeholder.svg"))
+      .map(({ chara, image, rating, rank }) => ({ name: chara, image, rating, rank })),
+  ];
   const number = (n: number) => n.toLocaleString(dict(lang).locale);
 
   return (
@@ -97,7 +110,11 @@ export default async function PlayerPage({ lang, params }: PlayerPageProps & { l
             )}
             {player.latest && t.lastPlayed(ago(player.latest.at, lang), player.latest.chara)}
           </p>
-          <ShareButton title={`${player.name} | SGX Esport Semarang`} lang={lang} />
+          <ShareButton card={{
+            lang, season, artwork, updated: updatedLabel(lang),
+            url: new URL(href(lang, `/pemain/${player.slug}`), productionOrigin).href,
+            name: player.name, slug: player.slug,
+          }} />
           <DataNote lang={lang} />
         </div>
       </div>
@@ -125,7 +142,7 @@ export default async function PlayerPage({ lang, params }: PlayerPageProps & { l
                 <tr key={r.chara}>
                   <th scope="row">
                     {r.chara}
-                    {r.rankName && <span>{r.rankName}</span>}
+                    {r.rank && <span>{r.rank.name}</span>}
                   </th>
                   <td className="num elo-cell">{r.rating}</td>
                   <td className="num">{number(r.games)}</td>

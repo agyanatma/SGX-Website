@@ -1,0 +1,297 @@
+:global(html):has(.dialog[open]) {
+  overflow: hidden;
+}
+.dialog {
+  position: fixed;
+  inset: 0;
+  margin: 0;
+  max-width: none;
+  max-height: none;
+  width: 100%;
+  height: 100%;
+  background: #02051bd9;
+  color: white;
+  border: none;
+  backdrop-filter: blur(16px);
+  overscroll-behavior: contain;
+}
+.dialog::backdrop {
+  background: #03052355;
+}
+.dialog button {
+  background: none;
+  border: 0;
+  cursor: pointer;
+  color: inherit;
+}
+.dialog button:focus-visible {
+  outline-color: white;
+}
+.dialog button:disabled {
+  cursor: default;
+}
+.dialog .close {
+  position: absolute;
+  right: 16px;
+  top: 14px;
+  width: 45px;
+  height: 45px;
+  font: 300 36px/1 var(--sans);
+  z-index: 2;
+}
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 425px) minmax(0, 345px);
+  gap: clamp(40px, 7vw, 110px);
+  align-items: center;
+  max-width: 1000px;
+  min-height: 100%;
+  padding: 60px 42px 36px;
+  margin: auto;
+  justify-content: center;
+}
+.preview {
+  display: grid;
+  justify-items: center;
+  gap: 17px;
+  color: #d9dfef;
+  font-size: 15px;
+  grid-template-rows: auto 36px;
+}
+.dialog .stage {
+  position: relative;
+  display: block;
+  perspective: 1100px;
+  width: min(100%, 56vh);
+  aspect-ratio: 5/7;
+  touch-action: none;
+  user-select: none;
+  cursor: grab;
+}
+.dialog .stage:active {
+  cursor: grabbing;
+}
+.dialog .stage[data-format="Story"] {
+  width: min(100%, 44vh);
+  aspect-ratio: 9/16;
+  touch-action: auto;
+}
+.tilt,
+.turn,
+.face,
+.back,
+.stage canvas {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.tilt,
+.turn {
+  transform-style: preserve-3d;
+}
+.tilt {
+  --dx: 0px;
+  --dy: 0px;
+}
+.turn {
+  transition: transform 0.55s ease;
+}
+.turn[data-back="true"],
+.back {
+  transform: rotateY(180deg);
+}
+.face,
+.back {
+  backface-visibility: hidden;
+  overflow: hidden;
+  box-shadow: 0 24px 60px #0008;
+  border-radius: 3% / 2.14%;
+}
+.stage:not([data-format="Kartu"]) .face {
+  border-radius: 0;
+}
+.stage[data-format="Kartu"] :is(.face, .back)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at calc(50% + 36 * var(--dx)) calc(50% + 48 * var(--dy)),
+    #fff4,
+    transparent 52%
+  );
+  opacity: 0;
+  transition: opacity 0.35s;
+  mix-blend-mode: screen;
+}
+.stage[data-format="Kartu"]:is(:hover, :active) :is(.face, .back)::after {
+  opacity: 1;
+}
+.layout h2 {
+  font-size: clamp(36px, 4vw, 54px);
+}
+.layout h3 {
+  font: 600 12px var(--sans);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #c2cae3;
+  margin: 26px 0 12px;
+}
+.layout strong {
+  float: right;
+  color: white;
+}
+.art,
+.formats {
+  display: flex;
+  gap: 9px;
+}
+.art {
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #747e9a transparent;
+  padding: 5px 5px 10px;
+  margin: -5px;
+}
+.art button,
+.formats button,
+.dialog .download {
+  border: 1px solid #ffffff45;
+  background: #ffffff09;
+}
+.art button {
+  flex: 0 0 61px;
+  overflow: hidden;
+}
+.art img {
+  width: 100%;
+  height: 60px;
+  object-fit: cover;
+  object-position: top;
+}
+.formats button {
+  flex: 1;
+  height: 44px;
+  font-weight: 600;
+}
+.formats {
+  margin-bottom: 30px;
+}
+.art button[aria-pressed="true"] {
+  border-color: white;
+  background: #39425d;
+  box-shadow: inset 0 -4px #ff263d;
+}
+.formats button[aria-pressed="true"] {
+  color: #0b1030;
+  background: white;
+}
+.layout section > button {
+  width: 100%;
+  font: 600 13px var(--sans);
+  height: 48px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+.layout section > button:first-of-type {
+  background: var(--red);
+}
+.dialog .download {
+  margin-top: 10px;
+}
+.layout section > button:disabled {
+  opacity: 0.55;
+}
+.layout button:hover:not(:disabled, .stage) {
+  filter: brightness(1.24);
+  border-color: white;
+}
+.layout p {
+  color: #dbe1fa;
+  text-align: center;
+  font-size: 14px;
+}
+@media (max-width: 740px) {
+  .layout {
+    grid-template-columns: minmax(0, 385px);
+    padding: 44px 20px 20px;
+    gap: 14px;
+  }
+  .preview {
+    gap: 6px;
+  }
+  .dialog .stage {
+    width: min(78%, 36svh);
+  }
+  .dialog .stage[data-format="Story"] {
+    width: min(69%, 30svh);
+  }
+  .layout h2 {
+    position: absolute;
+    top: 18px;
+    left: 20px;
+    font-size: 21px;
+  }
+  .dialog .close {
+    top: 4px;
+    right: 6px;
+  }
+  .layout h3 {
+    margin: 12px 0 9px;
+  }
+  .art button {
+    flex-basis: 51px;
+  }
+  .art img {
+    height: 50px;
+  }
+  .formats {
+    margin-bottom: 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .turn {
+    transition: none;
+  }
+  .stage .face::after,
+  .stage .back::after {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .stage[data-format="Kartu"] .sweep::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+      115deg,
+      transparent 34%,
+      #9cecff44 45%,
+      #ffffff80 50%,
+      #ffabe633 55%,
+      transparent 66%
+    );
+    animation: shine 0.8s ease-out both;
+    pointer-events: none;
+  }
+  @keyframes shine {
+    from {
+      transform: translateX(-100%);
+    }
+    to {
+      transform: translateX(100%);
+    }
+  }
+}
+.face canvas {
+  transform: translate(calc(var(--depth, 0) * var(--dx)), calc(var(--depth, 0) * var(--dy)));
+}
+.stage[aria-busy="true"] .turn {
+  opacity: 0.45;
+}
+.dialog .stage:disabled {
+  cursor: default;
+}

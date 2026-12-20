@@ -81,10 +81,15 @@ export const players = data.players
         const rankId = r.charaId === null ? undefined : p.season[String(r.charaId)]?.rank;
         return {
           chara: characterName(r.charaId, r.chara),
+          image: characterImage(r.charaId),
           rating: r.rating,
           games: r.games,
           lastSeen: r.lastSeen,
-          rankName: rankId === undefined ? null : (ranks[rankId] ?? `Rank #${rankId}`),
+          rank: rankId === undefined ? null : {
+            id: rankId,
+            name: ranks[rankId] ?? `Rank #${rankId}`,
+            emblem: rankEmblem(rankId),
+          },
         };
       })
       .sort((a, b) => b.rating - a.rating);

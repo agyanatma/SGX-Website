@@ -1,34 +1,23 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import { useState } from "react";
 import { dict } from "@/lib/i18n";
-import type { Locale } from "@/lib/paths";
+import type { Card } from "./card/render";
 
-export function ShareButton({ title, lang }: { title: string; lang: Locale }) {
-  const [status, setStatus] = useState("");
-  const t = dict(lang).player;
+const CardDialog = dynamic(() => import("./card/dialog"), {
+  loading: () => <span role="status">…</span>,
+  ssr: false,
+});
 
-  async function share() {
-    const url = window.location.href;
-    try {
-      if (navigator.share) {
-        await navigator.share({ title, url });
-        return;
-      }
-      await navigator.clipboard.writeText(url);
-      setStatus(t.copied);
-    } catch (error) {
-      // Menutup lembar bagikan bukan kegagalan.
-      if ((error as Error).name !== "AbortError") setStatus(t.copyFailed);
-    }
-  }
-
+export function ShareButton({ card }: { card: Card }) {
+  const [open, setOpen] = useState(false);
   return (
     <div className="share">
-      <button type="button" className="button button-line" onClick={share}>
-        {t.share}
+      <button type="button" className="button button-line" aria-haspopup="dialog" onClick={() => setOpen(true)}>
+        {dict(card.lang).player.share}
       </button>
-      <span role="status">{status}</span>
+      {open && <CardDialog card={card} close={() => setOpen(false)} />}
     </div>
   );
 }

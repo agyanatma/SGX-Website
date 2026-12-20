@@ -46,6 +46,39 @@ Player ratings and ranks come from recorded Wavu Wank match data, looked up by T
 - No login, admin panel, online registration, English version or other games in version 1.
 - Open: dashboard quotes, tournament data, whether to show the contact email.
 
+## Player card sharing
+
+- Any visitor can open “Bagikan Kartu” on a public player profile to preview a two-sided 5:7 portrait card in a dialog.
+- Combine an esports ID layout with collectible card details. Emphasize the player's name and character artwork. Include the SGX logo, character ELO and rank, season, membership label and data date. The back features SGX graphics and a QR code linking to that player's profile.
+- Use a full-screen dialog over a dark blurred backdrop. Place controls beside the card on desktop and below it on mobile. Open with a silent 800 ms reveal, rotating to the front with a light sweep as controls appear. Respect reduced motion.
+- In Kartu mode, tap or click to flip. Pointer movement or touch dragging tilts the card up to 15–20° with a moving reflection and spring return. Give the background, graphics, artwork, name and rank emblem progressively more depth. Story shows a static preview of the exported composition.
+- Offer “Bagikan Gambar” through the device share sheet, “Unduh PNG” for a high-resolution image and “Salin Tautan” for the profile URL. Export the card straight on with fixed lighting regardless of preview tilt.
+- Use a dark navy background, red accents, white type and metallic texture. Full-bleed artwork fades into a dark gradient behind the Barlow Condensed player name, ELO and rank emblem. Show ELO, the character name once and the rank emblem in three columns above “Kartu Member SGX” (“SGX Member Card” in English) and the update date with a history icon. Keep the Glicko-2 attribution on the profile page.
+- Default to the profile portrait. Visitors can select artwork from the player's rating history. Selecting a character updates its name, ELO, Season 3 rank emblem and rank finish in the preview and all exports.
+- Use horizontally scrolling character thumbnails and a brief artwork crossfade. Remember the last artwork and format locally for each player.
+- Characters without a Season 3 rank keep their artwork and ELO, with a matte silver border and “Belum Ranked”.
+- Share the front by default. Offer a standalone 1500 × 2100 px card and a separate back download. Instagram Story (1080 × 1920 px) centers the card and footer on an SGX background. Align the large QR code with the left card edge and the profile prompt and domain with the right edge.
+- If file sharing is unavailable, offer PNG download with “Browser ini belum mendukung berbagi gambar langsung. Unduh kartu untuk membagikannya.” Keep the dialog open without an error when sharing is cancelled.
+- The back includes the official logo, geometric pattern, matching rank finish, player name, season, profile QR and “Pindai untuk profil”. PNGs keep a diagonal foil highlight.
+- Download the visible side in Kartu mode. Label downloads “Unduh Kartu”, “Unduh Sisi Belakang” or “Unduh Story”. Sharing always uses the front in the selected format.
+- Name files SGX-{profile name}-Season{season}.png with -Back or -Story before the extension as applicable.
+- Use SGX graphics for missing artwork, a dash for missing ELO and rank text without a missing emblem. Reset unavailable selections to the default. Offer retry and profile link copying if PNG generation fails.
+
+### Rank borders and reflections
+
+| Season 3 rank | Finish |
+| --- | --- |
+| Beginner – Combatant | Silver |
+| Brawler – Cavalry | Emerald |
+| Warrior – Dominator | Yellow gold |
+| Vanquisher – Eliminator | Orange copper |
+| Garyu – Tenryu | Ruby |
+| Mighty Ruler – Battle Ruler | Amethyst |
+| Fujin – Bushin | Sapphire blue |
+| Tekken King – Tekken Emperor | Royal gold |
+| Tekken God – Tekken God Supreme | Crimson |
+| God of Destruction – God of Destruction ∞ | Prismatic holographic |
+
 ## Brand Commitments
 
 - Team name: SGX Esport Semarang (the logo reads "SGX eSports").
