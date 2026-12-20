@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-20T08:40:41.000Z",
+  "updatedAt": "2026-12-20T23:41:09.000Z",
   "season": 3,
-  "scannedUntil": 1797756041,
+  "scannedUntil": 1797810069,
   "gamesCountedSince": "2026-12-04T11:38:04.000Z",
   "players": [
     {
@@ -1150,10 +1150,10 @@
         {
           "charaId": 14,
           "chara": "Lili",
-          "rating": 1615,
-          "deviation": 68,
-          "games": 4138,
-          "lastSeen": 1797710643
+          "rating": 1600,
+          "deviation": 67,
+          "games": 4148,
+          "lastSeen": 1797791743
         },
         {
           "charaId": 42,
@@ -1265,8 +1265,8 @@
         },
         "14": {
           "rank": 30,
-          "lastSeen": 1797710643,
-          "games": 36
+          "lastSeen": 1797791743,
+          "games": 46
         },
         "42": {
           "rank": 28,
@@ -1563,10 +1563,10 @@
         {
           "charaId": 8,
           "chara": "Kazuya",
-          "rating": 1668,
+          "rating": 1695,
           "deviation": 62,
-          "games": 1141,
-          "lastSeen": 1797740335
+          "games": 1155,
+          "lastSeen": 1797774626
         },
         {
           "charaId": 44,
@@ -1654,8 +1654,8 @@
         },
         "8": {
           "rank": 32,
-          "lastSeen": 1797740335,
-          "games": 223
+          "lastSeen": 1797774626,
+          "games": 237
         },
         "16": {
           "rank": 30,
@@ -3237,18 +3237,18 @@
         {
           "charaId": 40,
           "chara": "Heihachi",
-          "rating": 1729,
-          "deviation": 66,
-          "games": 725,
-          "lastSeen": 1797691765
+          "rating": 1751,
+          "deviation": 65,
+          "games": 731,
+          "lastSeen": 1797758716
         },
         {
           "charaId": 35,
           "chara": "Victor",
-          "rating": 1711,
-          "deviation": 70,
-          "games": 1268,
-          "lastSeen": 1797615312
+          "rating": 1739,
+          "deviation": 69,
+          "games": 1271,
+          "lastSeen": 1797759645
         },
         {
           "charaId": 8,
@@ -3335,13 +3335,13 @@
         },
         "35": {
           "rank": 31,
-          "lastSeen": 1797615312,
-          "games": 0
+          "lastSeen": 1797759645,
+          "games": 3
         },
         "40": {
           "rank": 32,
-          "lastSeen": 1797691765,
-          "games": 3
+          "lastSeen": 1797758716,
+          "games": 9
         },
         "48": {
           "rank": 29,
