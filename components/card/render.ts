@@ -199,7 +199,7 @@ export async function render(card: Card, character: Card["artwork"][number], for
   const portraitLayer = layer(1, (c) => {
     if (portrait) {
       const w = Math.min(550, (640 * portrait.width) / portrait.height);
-      c.drawImage(portrait, 260 - w / 2, 21, w, (w * portrait.height) / portrait.width);
+      c.drawImage(portrait, (500 - w) / 2, 21, w, (w * portrait.height) / portrait.width);
     } else brand(c, 120, 85, 260);
     c.fillStyle = gradient(
       c,
