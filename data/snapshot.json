@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-20T02:47:54.000Z",
+  "updatedAt": "2026-12-20T08:40:41.000Z",
   "season": 3,
-  "scannedUntil": 1797734874,
+  "scannedUntil": 1797756041,
   "gamesCountedSince": "2026-12-04T11:38:04.000Z",
   "players": [
     {
@@ -38,10 +38,10 @@
         {
           "charaId": 1,
           "chara": "Law",
-          "rating": 1865,
-          "deviation": 64,
-          "games": 3225,
-          "lastSeen": 1797352226
+          "rating": 1877,
+          "deviation": 65,
+          "games": 3246,
+          "lastSeen": 1797742854
         },
         {
           "charaId": 34,
@@ -267,9 +267,9 @@
           "games": 0
         },
         "1": {
-          "rank": 33,
-          "lastSeen": 1797352226,
-          "games": 45
+          "rank": 34,
+          "lastSeen": 1797742854,
+          "games": 66
         },
         "13": {
           "rank": 29,
@@ -893,10 +893,10 @@
         {
           "charaId": 8,
           "chara": "Kazuya",
-          "rating": 1734,
-          "deviation": 61,
-          "games": 1669,
-          "lastSeen": 1797685969
+          "rating": 1748,
+          "deviation": 62,
+          "games": 1683,
+          "lastSeen": 1797748464
         },
         {
           "charaId": 15,
@@ -1003,8 +1003,8 @@
         },
         "8": {
           "rank": 33,
-          "lastSeen": 1797685969,
-          "games": 171
+          "lastSeen": 1797748464,
+          "games": 185
         },
         "13": {
           "rank": 31,
@@ -1563,10 +1563,10 @@
         {
           "charaId": 8,
           "chara": "Kazuya",
-          "rating": 1651,
+          "rating": 1668,
           "deviation": 62,
-          "games": 1116,
-          "lastSeen": 1797735178
+          "games": 1141,
+          "lastSeen": 1797740335
         },
         {
           "charaId": 44,
@@ -1654,8 +1654,8 @@
         },
         "8": {
           "rank": 32,
-          "lastSeen": 1797734749,
-          "games": 196
+          "lastSeen": 1797740335,
+          "games": 223
         },
         "16": {
           "rank": 30,
@@ -2380,10 +2380,10 @@
         {
           "charaId": 28,
           "chara": "Zafina",
-          "rating": 1867,
-          "deviation": 62,
-          "games": 348,
-          "lastSeen": 1797735174
+          "rating": 1851,
+          "deviation": 63,
+          "games": 369,
+          "lastSeen": 1797754139
         },
         {
           "charaId": 35,
@@ -2583,8 +2583,8 @@
         },
         "28": {
           "rank": 34,
-          "lastSeen": 1797734762,
-          "games": 347
+          "lastSeen": 1797754139,
+          "games": 369
         },
         "29": {
           "rank": 34,
@@ -3445,6 +3445,14 @@
           "lastSeen": 1729136273
         },
         {
+          "charaId": 48,
+          "chara": "Roger",
+          "rating": 1382,
+          "deviation": 140,
+          "games": 8,
+          "lastSeen": 1797749136
+        },
+        {
           "charaId": 2,
           "chara": "King",
           "rating": 1318,
@@ -3502,6 +3510,11 @@
           "rank": 27,
           "lastSeen": 1787754120,
           "games": 0
+        },
+        "48": {
+          "rank": 28,
+          "lastSeen": 1797749136,
+          "games": 8
         }
       },
       "backfilled": true,
@@ -5626,6 +5639,140 @@
           "rankName": "God of Destruction"
         },
         "cardCharaId": 43
+      }
+    },
+    {
+      "documentId": "oac8m2w0x9zw1h3ijkef8z43",
+      "tekkenId": "5ttgytn77ehT",
+      "slug": "pohl",
+      "name": "POHL",
+      "inGameName": "POHL",
+      "ratings": [
+        {
+          "charaId": 2,
+          "chara": "King",
+          "rating": 1533,
+          "deviation": 63,
+          "games": 2450,
+          "lastSeen": 1797660503
+        },
+        {
+          "charaId": 6,
+          "chara": "Jin",
+          "rating": 1396,
+          "deviation": 62,
+          "games": 1200,
+          "lastSeen": 1797004304
+        },
+        {
+          "charaId": 44,
+          "chara": "Armor King",
+          "rating": 1417,
+          "deviation": 75,
+          "games": 764,
+          "lastSeen": 1791722182
+        },
+        {
+          "charaId": 14,
+          "chara": "Lili",
+          "rating": 1697,
+          "deviation": 293,
+          "games": 2,
+          "lastSeen": 1728142960
+        },
+        {
+          "charaId": 12,
+          "chara": "Devil Jin",
+          "rating": 1270,
+          "deviation": 261,
+          "games": 4,
+          "lastSeen": 1722079422
+        },
+        {
+          "charaId": 15,
+          "chara": "Dragunov",
+          "rating": 1234,
+          "deviation": 157,
+          "games": 428,
+          "lastSeen": 1731423118
+        },
+        {
+          "charaId": 11,
+          "chara": "Asuka",
+          "rating": 1204,
+          "deviation": 216,
+          "games": 9,
+          "lastSeen": 1731597812
+        },
+        {
+          "charaId": 8,
+          "chara": "Kazuya",
+          "rating": 1156,
+          "deviation": 140,
+          "games": 349,
+          "lastSeen": 1768228366
+        },
+        {
+          "charaId": 22,
+          "chara": "Lee",
+          "rating": 1125,
+          "deviation": 257,
+          "games": 3,
+          "lastSeen": 1725803487
+        },
+        {
+          "charaId": 38,
+          "chara": "Eddy",
+          "rating": 1068,
+          "deviation": 233,
+          "games": 2,
+          "lastSeen": 1778415557
+        },
+        {
+          "charaId": 3,
+          "chara": "Yoshimitsu",
+          "rating": 1064,
+          "deviation": 164,
+          "games": 57,
+          "lastSeen": 1726410501
+        }
+      ],
+      "season": {
+        "2": {
+          "rank": 30,
+          "lastSeen": 1797660503,
+          "games": 0
+        },
+        "6": {
+          "rank": 29,
+          "lastSeen": 1797004304,
+          "games": 0
+        },
+        "38": {
+          "rank": 23,
+          "lastSeen": 1778415557,
+          "games": 0
+        },
+        "44": {
+          "rank": 29,
+          "lastSeen": 1791722182,
+          "games": 0
+        }
+      },
+      "backfilled": true,
+      "top": {
+        "rating": {
+          "charaId": 14,
+          "chara": "Lili",
+          "value": 1697
+        },
+        "rank": {
+          "charaId": 2,
+          "chara": "King",
+          "rankId": 30,
+          "rankName": "God of Destruction I"
+        },
+        "cardCharaId": 2
       }
     }
   ]
