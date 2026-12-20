@@ -33,6 +33,16 @@ for (const entry of xml("urlset > url")) {
   pages.set(url, { links, date: node.children("lastmod").text() });
 }
 assert(pages.has(`${origin}/`), "Beranda tidak ada di sitemap");
+const roster = JSON.parse(readFileSync("data/roster.json", "utf8"));
+for (const path of ["pemain", "en/players"]) {
+  const $ = load(read(`${path}.html`));
+  const links = new Set($("a[href]").toArray().map((a) => $(a).attr("href")));
+  for (const { slug } of roster) {
+    const profile = `/${path}/${slug}`;
+    assert(links.has(profile), `${profile} tidak ada di katalog`);
+    assert(pages.has(new URL(profile, origin).href), `${profile} tidak ada di sitemap`);
+  }
+}
 const guide = read("llms.txt");
 assert.match(guide, /^# SGX Esport Semarang\n/);
 const listed = [...guide.matchAll(/^- .*\]\((https?:\/\/[^)]+)\)$/gm)].map(([, url]) => url);

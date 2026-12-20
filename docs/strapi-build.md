@@ -50,4 +50,8 @@ Rute khusus harus mendukung `status=published`, `sort[0]=position:asc`, `sort[1]
 }
 ```
 
-Job menyimpan statistik di `data/snapshot.json` dan `data/snapshots/`. Keduanya tetap di Git dan memuat ID Tekken seperti sebelumnya. Batasi akses repo sesuai kebutuhan. ID tidak ditampilkan di situs. Website menggabungkan pemain yang terbit dengan statistik berdasarkan documentId, atau slug untuk snapshot lama. Pemain baru muncul setelah snapshot dan build berikutnya. Jalankan snapshot setelah mengganti season dan sebelum membangun situs untuk musim baru.
+Job menyimpan statistik di `data/snapshot.json` dan `data/snapshots/`. Keduanya tetap di Git dan memuat ID Tekken seperti sebelumnya. Batasi akses repo sesuai kebutuhan. ID tidak ditampilkan di situs. Website menggabungkan pemain yang terbit dengan statistik berdasarkan documentId, atau slug untuk snapshot lama. Pemain yang sudah terbit muncul setelah build dan deploy berikutnya. ELO dan rank baru tampil setelah snapshot memuat statistik pemain tersebut dan situs dibangun serta diterbitkan ulang. Jalankan snapshot setelah mengganti season dan sebelum membangun situs untuk musim baru.
+
+### Snapshot setelah perubahan pemain
+
+Aktifkan pemicu di server CMS dengan `SNAPSHOT_DISPATCH_TOKEN` sesuai README CMS. Saat pemain diterbitkan, ditarik dari publikasi, atau dihapus dari daftar terbit, CMS meminta GitHub Actions menjalankan workflow yang sama di `main`. Menyimpan draft tidak memicu snapshot. Token pemicu hanya dipasang di CMS. Jadwal harian pukul 03.47 WIB tetap berjalan.

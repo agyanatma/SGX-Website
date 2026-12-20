@@ -69,13 +69,19 @@ function rankEmblem(rankId: number) {
 }
 
 // Snapshot sebelum migrasi Strapi hanya memiliki slug.
-const byId = new Map(roster.map((row) => [row.documentId, row]));
-const bySlug = new Map(roster.map((row) => [row.slug, row]));
+const byId = new Map(data.players.filter((p) => p.documentId).map((p) => [p.documentId, p]));
+const legacyBySlug = new Map(data.players.filter((p) => !p.documentId).map((p) => [p.slug, p]));
 
-export const players = data.players
-  .flatMap((p) => {
-    const member = p.documentId ? byId.get(p.documentId) : bySlug.get(p.slug);
-    if (!member) return [];
+export const players = roster
+  .map((member) => {
+    // Pemain yang baru terbit belum tentu masuk snapshot harian.
+    const p: Pick<Snapshot["players"][number], "inGameName" | "ratings" | "season" | "top"> =
+      byId.get(member.documentId) ?? legacyBySlug.get(member.slug) ?? {
+        inGameName: null,
+        ratings: [],
+        season: {},
+        top: { rating: null, rank: null, cardCharaId: null },
+      };
     const ratings = p.ratings
       .map((r) => {
         const rankId = r.charaId === null ? undefined : p.season[String(r.charaId)]?.rank;
