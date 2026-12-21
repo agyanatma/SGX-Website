@@ -11,7 +11,7 @@ import { existsSync } from "node:fs";
 import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { applyMatches, characterId, derive, normalizeId } from "./lib/rules.mjs";
+import { applyMatches, catchUpRanks, characterId, derive, normalizeId } from "./lib/rules.mjs";
 import { WINDOW, getPlayerPage, getReplays } from "./lib/wavu.mjs";
 
 const DATA = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "data");
@@ -112,6 +112,10 @@ async function main() {
     player.backfilled = true;
     console.log(`${player.slug}: diisi, ${Object.keys(player.season).length}/${count} karakter`);
   }
+
+  // 4. Rank untuk match yang sudah masuk ELO tetapi melewati batas pemindaian.
+  const caughtUp = await catchUpRanks(players, getReplays, { seasonStart, minGameVersion });
+  if (caughtUp) console.log(`Rank disusulkan: ${caughtUp} waktu replay`);
 
   const snapshot = {
     updatedAt: new Date(end * 1000).toISOString(),

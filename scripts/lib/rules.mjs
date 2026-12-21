@@ -26,6 +26,24 @@ export function applyMatches(players, matches, { minGameVersion, countGames = fa
   }
 }
 
+// ELO dari halaman pemain bisa lebih baru daripada batas pemindaian replay.
+// Ambil rank pada match terakhir tiap karakter yang tertinggal. Game tidak
+// dihitung di sini karena pemindaian berikutnya akan membaca match yang sama.
+export async function catchUpRanks(players, fetchReplays, { seasonStart, minGameVersion }) {
+  const pending = new Map();
+  for (const [id, player] of players) {
+    for (const { charaId, lastSeen } of player.ratings) {
+      if (charaId === null || lastSeen < seasonStart) continue;
+      if (lastSeen <= (player.season[charaId]?.lastSeen ?? 0)) continue;
+      const at = lastSeen + 1;
+      if (!pending.has(at)) pending.set(at, new Map());
+      pending.get(at).set(id, player);
+    }
+  }
+  for (const [at, group] of pending) applyMatches(group, await fetchReplays(at), { minGameVersion });
+  return pending.size;
+}
+
 export function characterName(characters, charaId) {
   return characters.find((c) => c.id === charaId)?.name ?? `Karakter #${charaId}`;
 }
