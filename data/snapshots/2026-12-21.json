@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-21T00:59:46.000Z",
+  "updatedAt": "2026-12-21T01:09:47.000Z",
   "season": 3,
-  "scannedUntil": 1797814786,
+  "scannedUntil": 1797815387,
   "gamesCountedSince": "2026-12-04T11:38:04.000Z",
   "players": [
     {
@@ -794,9 +794,9 @@
           "games": 0
         },
         "21": {
-          "rank": 32,
-          "lastSeen": 1797062031,
-          "games": 139
+          "rank": 33,
+          "lastSeen": 1797815166,
+          "games": 141
         },
         "32": {
           "rank": 30,
@@ -829,8 +829,8 @@
         "rank": {
           "charaId": 21,
           "chara": "Nina",
-          "rankId": 32,
-          "rankName": "God of Destruction III"
+          "rankId": 33,
+          "rankName": "God of Destruction IV"
         },
         "cardCharaId": 21
       }
