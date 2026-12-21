@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-20T23:41:09.000Z",
+  "updatedAt": "2026-12-21T00:59:46.000Z",
   "season": 3,
-  "scannedUntil": 1797810069,
+  "scannedUntil": 1797814786,
   "gamesCountedSince": "2026-12-04T11:38:04.000Z",
   "players": [
     {
@@ -691,10 +691,10 @@
         {
           "charaId": 21,
           "chara": "Nina",
-          "rating": 1824,
+          "rating": 1839,
           "deviation": 62,
-          "games": 3964,
-          "lastSeen": 1797062031
+          "games": 3966,
+          "lastSeen": 1797815166
         },
         {
           "charaId": 8,
@@ -824,7 +824,7 @@
         "rating": {
           "charaId": 21,
           "chara": "Nina",
-          "value": 1824
+          "value": 1839
         },
         "rank": {
           "charaId": 21,
@@ -5773,6 +5773,400 @@
           "rankName": "God of Destruction I"
         },
         "cardCharaId": 2
+      }
+    },
+    {
+      "documentId": "ytmjwp9wmcx8v5m7bxb9fqh4",
+      "tekkenId": "3FyLjQGN6R6f",
+      "slug": "zabaniya",
+      "name": "Zabaniya",
+      "inGameName": "ZABANIYA",
+      "ratings": [
+        {
+          "charaId": 5,
+          "chara": "Xiaoyu",
+          "rating": 1394,
+          "deviation": 65,
+          "games": 1821,
+          "lastSeen": 1797221447
+        },
+        {
+          "charaId": 46,
+          "chara": "Kunimitsu",
+          "rating": 1330,
+          "deviation": 63,
+          "games": 664,
+          "lastSeen": 1797650528
+        },
+        {
+          "charaId": 3,
+          "chara": "Yoshimitsu",
+          "rating": 1055,
+          "deviation": 104,
+          "games": 147,
+          "lastSeen": 1787147853
+        },
+        {
+          "charaId": 35,
+          "chara": "Victor",
+          "rating": 1314,
+          "deviation": 303,
+          "games": 1,
+          "lastSeen": 1735554618
+        },
+        {
+          "charaId": 18,
+          "chara": "Alisa",
+          "rating": 1238,
+          "deviation": 246,
+          "games": 3,
+          "lastSeen": 1735551200
+        },
+        {
+          "charaId": 28,
+          "chara": "Zafina",
+          "rating": 1199,
+          "deviation": 196,
+          "games": 8,
+          "lastSeen": 1734016511
+        },
+        {
+          "charaId": 34,
+          "chara": "Azucena",
+          "rating": 1192,
+          "deviation": 247,
+          "games": 3,
+          "lastSeen": 1734198728
+        },
+        {
+          "charaId": 11,
+          "chara": "Asuka",
+          "rating": 1137,
+          "deviation": 170,
+          "games": 9,
+          "lastSeen": 1771129795
+        },
+        {
+          "charaId": 20,
+          "chara": "Shaheen",
+          "rating": 1135,
+          "deviation": 222,
+          "games": 6,
+          "lastSeen": 1734200730
+        },
+        {
+          "charaId": 21,
+          "chara": "Nina",
+          "rating": 982,
+          "deviation": 243,
+          "games": 3,
+          "lastSeen": 1735553341
+        }
+      ],
+      "season": {
+        "3": {
+          "rank": 24,
+          "lastSeen": 1787147853,
+          "games": 0
+        },
+        "5": {
+          "rank": 29,
+          "lastSeen": 1797221447,
+          "games": 0
+        },
+        "46": {
+          "rank": 29,
+          "lastSeen": 1797650528,
+          "games": 0
+        }
+      },
+      "backfilled": true,
+      "top": {
+        "rating": {
+          "charaId": 5,
+          "chara": "Xiaoyu",
+          "value": 1394
+        },
+        "rank": {
+          "charaId": 5,
+          "chara": "Xiaoyu",
+          "rankId": 29,
+          "rankName": "God of Destruction"
+        },
+        "cardCharaId": 5
+      }
+    },
+    {
+      "documentId": "xno80yx766oaljyid3j0wbdj",
+      "tekkenId": "5Q2QbmhH5GjT",
+      "slug": "reizzy",
+      "name": "Reizzy",
+      "inGameName": "Reizzy",
+      "ratings": [
+        {
+          "charaId": 40,
+          "chara": "Heihachi",
+          "rating": 1367,
+          "deviation": 74,
+          "games": 40,
+          "lastSeen": 1795371534
+        },
+        {
+          "charaId": 6,
+          "chara": "Jin",
+          "rating": 1366,
+          "deviation": 64,
+          "games": 258,
+          "lastSeen": 1796575907
+        },
+        {
+          "charaId": 8,
+          "chara": "Kazuya",
+          "rating": 1259,
+          "deviation": 73,
+          "games": 43,
+          "lastSeen": 1796840572
+        },
+        {
+          "charaId": 9,
+          "chara": "Steve",
+          "rating": 1459,
+          "deviation": 97,
+          "games": 40,
+          "lastSeen": 1792218306
+        },
+        {
+          "charaId": 7,
+          "chara": "Bryan",
+          "rating": 1372,
+          "deviation": 102,
+          "games": 24,
+          "lastSeen": 1792217835
+        },
+        {
+          "charaId": 46,
+          "chara": "Kunimitsu",
+          "rating": 1314,
+          "deviation": 92,
+          "games": 33,
+          "lastSeen": 1788161353
+        },
+        {
+          "charaId": 4,
+          "chara": "Hwoarang",
+          "rating": 1701,
+          "deviation": 187,
+          "games": 5,
+          "lastSeen": 1787172535
+        },
+        {
+          "charaId": 22,
+          "chara": "Lee",
+          "rating": 1689,
+          "deviation": 126,
+          "games": 15,
+          "lastSeen": 1791874899
+        },
+        {
+          "charaId": 12,
+          "chara": "Devil Jin",
+          "rating": 1623,
+          "deviation": 169,
+          "games": 10,
+          "lastSeen": 1795779889
+        },
+        {
+          "charaId": 3,
+          "chara": "Yoshimitsu",
+          "rating": 1499,
+          "deviation": 154,
+          "games": 8,
+          "lastSeen": 1787167968
+        },
+        {
+          "charaId": 11,
+          "chara": "Asuka",
+          "rating": 1462,
+          "deviation": 197,
+          "games": 4,
+          "lastSeen": 1789131417
+        },
+        {
+          "charaId": 35,
+          "chara": "Victor",
+          "rating": 1436,
+          "deviation": 113,
+          "games": 24,
+          "lastSeen": 1790524295
+        },
+        {
+          "charaId": 10,
+          "chara": "Jack-8",
+          "rating": 1405,
+          "deviation": 182,
+          "games": 5,
+          "lastSeen": 1787337901
+        },
+        {
+          "charaId": 24,
+          "chara": "Panda",
+          "rating": 1056,
+          "deviation": 204,
+          "games": 6,
+          "lastSeen": 1787339064
+        }
+      ],
+      "season": {
+        "3": {
+          "rank": 12,
+          "lastSeen": 1787167968,
+          "games": 0
+        },
+        "4": {
+          "rank": 11,
+          "lastSeen": 1787172535,
+          "games": 0
+        },
+        "6": {
+          "rank": 27,
+          "lastSeen": 1796575907,
+          "games": 0
+        },
+        "7": {
+          "rank": 24,
+          "lastSeen": 1792217835,
+          "games": 0
+        },
+        "8": {
+          "rank": 26,
+          "lastSeen": 1796840572,
+          "games": 0
+        },
+        "9": {
+          "rank": 24,
+          "lastSeen": 1792218306,
+          "games": 0
+        },
+        "10": {
+          "rank": 19,
+          "lastSeen": 1787337901,
+          "games": 0
+        },
+        "11": {
+          "rank": 23,
+          "lastSeen": 1789131417,
+          "games": 0
+        },
+        "12": {
+          "rank": 25,
+          "lastSeen": 1795779889,
+          "games": 0
+        },
+        "22": {
+          "rank": 24,
+          "lastSeen": 1791874899,
+          "games": 0
+        },
+        "24": {
+          "rank": 19,
+          "lastSeen": 1787339064,
+          "games": 0
+        },
+        "35": {
+          "rank": 24,
+          "lastSeen": 1790524295,
+          "games": 0
+        },
+        "40": {
+          "rank": 26,
+          "lastSeen": 1795371534,
+          "games": 0
+        },
+        "46": {
+          "rank": 22,
+          "lastSeen": 1788161353,
+          "games": 0
+        }
+      },
+      "backfilled": true,
+      "top": {
+        "rating": {
+          "charaId": 4,
+          "chara": "Hwoarang",
+          "value": 1701
+        },
+        "rank": {
+          "charaId": 6,
+          "chara": "Jin",
+          "rankId": 27,
+          "rankName": "Tekken God"
+        },
+        "cardCharaId": 6
+      }
+    },
+    {
+      "documentId": "edcpvyk2r39awix3rjvyxaou",
+      "tekkenId": "2yNTadL72HQj",
+      "slug": "arullchan",
+      "name": "Arullchan",
+      "inGameName": "Arullchan",
+      "ratings": [
+        {
+          "charaId": 39,
+          "chara": "Lidia",
+          "rating": 1615,
+          "deviation": 71,
+          "games": 3373,
+          "lastSeen": 1793650654
+        },
+        {
+          "charaId": 35,
+          "chara": "Victor",
+          "rating": 1204,
+          "deviation": 131,
+          "games": 15,
+          "lastSeen": 1778181109
+        },
+        {
+          "charaId": 42,
+          "chara": "Anna",
+          "rating": 1099,
+          "deviation": 166,
+          "games": 6,
+          "lastSeen": 1778783605
+        }
+      ],
+      "season": {
+        "35": {
+          "rank": 20,
+          "lastSeen": 1778181109,
+          "games": 0
+        },
+        "39": {
+          "rank": 30,
+          "lastSeen": 1793650654,
+          "games": 0
+        },
+        "42": {
+          "rank": 21,
+          "lastSeen": 1778783605,
+          "games": 0
+        }
+      },
+      "backfilled": true,
+      "top": {
+        "rating": {
+          "charaId": 39,
+          "chara": "Lidia",
+          "value": 1615
+        },
+        "rank": {
+          "charaId": 39,
+          "chara": "Lidia",
+          "rankId": 30,
+          "rankName": "God of Destruction I"
+        },
+        "cardCharaId": 39
       }
     }
   ]
