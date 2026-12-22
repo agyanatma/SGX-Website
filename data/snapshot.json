@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-21T01:14:31.000Z",
+  "updatedAt": "2026-12-21T23:59:56.000Z",
   "season": 3,
-  "scannedUntil": 1797815671,
+  "scannedUntil": 1797897596,
   "gamesCountedSince": "2026-12-04T11:38:04.000Z",
   "players": [
     {
@@ -22,10 +22,10 @@
         {
           "charaId": 40,
           "chara": "Heihachi",
-          "rating": 1963,
-          "deviation": 69,
-          "games": 1553,
-          "lastSeen": 1796522086
+          "rating": 1904,
+          "deviation": 66,
+          "games": 1564,
+          "lastSeen": 1797822759
         },
         {
           "charaId": 42,
@@ -288,8 +288,8 @@
         },
         "40": {
           "rank": 34,
-          "lastSeen": 1796522086,
-          "games": 2
+          "lastSeen": 1797822759,
+          "games": 13
         },
         "42": {
           "rank": 31,
@@ -699,10 +699,10 @@
         {
           "charaId": 8,
           "chara": "Kazuya",
-          "rating": 1582,
+          "rating": 1634,
           "deviation": 62,
-          "games": 3758,
-          "lastSeen": 1797624422
+          "games": 3777,
+          "lastSeen": 1797877275
         },
         {
           "charaId": 32,
@@ -785,8 +785,8 @@
         },
         "8": {
           "rank": 31,
-          "lastSeen": 1797624422,
-          "games": 130
+          "lastSeen": 1797877275,
+          "games": 149
         },
         "12": {
           "rank": 25,
@@ -861,10 +861,10 @@
         {
           "charaId": 42,
           "chara": "Anna",
-          "rating": 1915,
-          "deviation": 63,
-          "games": 1839,
-          "lastSeen": 1797184012
+          "rating": 1902,
+          "deviation": 62,
+          "games": 1848,
+          "lastSeen": 1797876273
         },
         {
           "charaId": 46,
@@ -875,6 +875,14 @@
           "lastSeen": 1794415458
         },
         {
+          "charaId": 33,
+          "chara": "Reina",
+          "rating": 1771,
+          "deviation": 63,
+          "games": 860,
+          "lastSeen": 1797874212
+        },
+        {
           "charaId": 34,
           "chara": "Azucena",
           "rating": 1765,
@@ -883,20 +891,12 @@
           "lastSeen": 1794185716
         },
         {
-          "charaId": 33,
-          "chara": "Reina",
-          "rating": 1754,
-          "deviation": 64,
-          "games": 850,
-          "lastSeen": 1796884170
-        },
-        {
           "charaId": 8,
           "chara": "Kazuya",
           "rating": 1748,
           "deviation": 62,
-          "games": 1683,
-          "lastSeen": 1797748464
+          "games": 1697,
+          "lastSeen": 1797820185
         },
         {
           "charaId": 15,
@@ -1003,8 +1003,8 @@
         },
         "8": {
           "rank": 33,
-          "lastSeen": 1797748464,
-          "games": 185
+          "lastSeen": 1797820185,
+          "games": 199
         },
         "13": {
           "rank": 31,
@@ -1023,8 +1023,8 @@
         },
         "33": {
           "rank": 32,
-          "lastSeen": 1796884170,
-          "games": 6
+          "lastSeen": 1797874212,
+          "games": 16
         },
         "34": {
           "rank": 32,
@@ -1043,8 +1043,8 @@
         },
         "42": {
           "rank": 34,
-          "lastSeen": 1797184012,
-          "games": 113
+          "lastSeen": 1797876273,
+          "games": 122
         },
         "43": {
           "rank": 30,
@@ -1151,9 +1151,9 @@
           "charaId": 14,
           "chara": "Lili",
           "rating": 1600,
-          "deviation": 67,
-          "games": 4148,
-          "lastSeen": 1797791743
+          "deviation": 66,
+          "games": 4154,
+          "lastSeen": 1797863101
         },
         {
           "charaId": 42,
@@ -1265,8 +1265,8 @@
         },
         "14": {
           "rank": 30,
-          "lastSeen": 1797791743,
-          "games": 46
+          "lastSeen": 1797863101,
+          "games": 52
         },
         "42": {
           "rank": 28,
@@ -1563,10 +1563,10 @@
         {
           "charaId": 8,
           "chara": "Kazuya",
-          "rating": 1695,
+          "rating": 1762,
           "deviation": 62,
-          "games": 1155,
-          "lastSeen": 1797774626
+          "games": 1190,
+          "lastSeen": 1797859635
         },
         {
           "charaId": 44,
@@ -1654,8 +1654,8 @@
         },
         "8": {
           "rank": 32,
-          "lastSeen": 1797774626,
-          "games": 237
+          "lastSeen": 1797859635,
+          "games": 272
         },
         "16": {
           "rank": 30,
@@ -2119,20 +2119,20 @@
           "lastSeen": 1796565541
         },
         {
-          "charaId": 15,
-          "chara": "Dragunov",
-          "rating": 2012,
-          "deviation": 62,
-          "games": 1263,
-          "lastSeen": 1797528504
-        },
-        {
           "charaId": 7,
           "chara": "Bryan",
           "rating": 1983,
           "deviation": 66,
           "games": 4364,
           "lastSeen": 1796570349
+        },
+        {
+          "charaId": 15,
+          "chara": "Dragunov",
+          "rating": 1936,
+          "deviation": 62,
+          "games": 1290,
+          "lastSeen": 1797835787
         },
         {
           "charaId": 8,
@@ -2283,8 +2283,8 @@
         },
         "15": {
           "rank": 35,
-          "lastSeen": 1797528504,
-          "games": 599
+          "lastSeen": 1797835787,
+          "games": 626
         },
         "20": {
           "rank": 29,
@@ -2380,10 +2380,10 @@
         {
           "charaId": 28,
           "chara": "Zafina",
-          "rating": 1851,
-          "deviation": 63,
-          "games": 369,
-          "lastSeen": 1797754139
+          "rating": 1907,
+          "deviation": 61,
+          "games": 406,
+          "lastSeen": 1797897912
         },
         {
           "charaId": 35,
@@ -2583,8 +2583,8 @@
         },
         "28": {
           "rank": 34,
-          "lastSeen": 1797754139,
-          "games": 369
+          "lastSeen": 1797897912,
+          "games": 404
         },
         "29": {
           "rank": 34,
@@ -6167,6 +6167,58 @@
           "rankName": "God of Destruction I"
         },
         "cardCharaId": 39
+      }
+    },
+    {
+      "documentId": "jibqg7vletvo3ab1iqsvep3l",
+      "tekkenId": "4JM7TdAqm4hQ",
+      "slug": "cikicau",
+      "name": "Cikicau",
+      "inGameName": "cikicau",
+      "ratings": [
+        {
+          "charaId": 35,
+          "chara": "Victor",
+          "rating": 1266,
+          "deviation": 62,
+          "games": 1038,
+          "lastSeen": 1797883449
+        },
+        {
+          "charaId": 46,
+          "chara": "Kunimitsu",
+          "rating": 1252,
+          "deviation": 165,
+          "games": 5,
+          "lastSeen": 1794734899
+        }
+      ],
+      "season": {
+        "35": {
+          "rank": 27,
+          "lastSeen": 1797883449,
+          "games": 0
+        },
+        "46": {
+          "rank": 21,
+          "lastSeen": 1794734899,
+          "games": 0
+        }
+      },
+      "backfilled": true,
+      "top": {
+        "rating": {
+          "charaId": 35,
+          "chara": "Victor",
+          "value": 1266
+        },
+        "rank": {
+          "charaId": 35,
+          "chara": "Victor",
+          "rankId": 27,
+          "rankName": "Tekken God"
+        },
+        "cardCharaId": 35
       }
     }
   ]
