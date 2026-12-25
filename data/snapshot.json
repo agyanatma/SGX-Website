@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-24T00:39:13.000Z",
+  "updatedAt": "2026-12-25T00:35:35.000Z",
   "season": 3,
-  "scannedUntil": 1798072753,
+  "scannedUntil": 1798158935,
   "gamesCountedSince": "2026-12-04T11:38:04.000Z",
   "players": [
     {
@@ -1150,10 +1150,10 @@
         {
           "charaId": 14,
           "chara": "Lili",
-          "rating": 1567,
-          "deviation": 64,
-          "games": 4173,
-          "lastSeen": 1797963961
+          "rating": 1576,
+          "deviation": 66,
+          "games": 4192,
+          "lastSeen": 1798141035
         },
         {
           "charaId": 42,
@@ -1265,8 +1265,8 @@
         },
         "14": {
           "rank": 30,
-          "lastSeen": 1797963961,
-          "games": 71
+          "lastSeen": 1798141035,
+          "games": 90
         },
         "42": {
           "rank": 28,
@@ -1555,10 +1555,10 @@
         {
           "charaId": 2,
           "chara": "King",
-          "rating": 1916,
-          "deviation": 63,
-          "games": 1095,
-          "lastSeen": 1798046254
+          "rating": 1938,
+          "deviation": 62,
+          "games": 1185,
+          "lastSeen": 1798123546
         },
         {
           "charaId": 8,
@@ -1644,8 +1644,8 @@
       "season": {
         "2": {
           "rank": 34,
-          "lastSeen": 1798046254,
-          "games": 284
+          "lastSeen": 1798123546,
+          "games": 374
         },
         "6": {
           "rank": 34,
@@ -4104,10 +4104,10 @@
         {
           "charaId": 6,
           "chara": "Jin",
-          "rating": 1704,
-          "deviation": 63,
-          "games": 9201,
-          "lastSeen": 1797964059
+          "rating": 1730,
+          "deviation": 65,
+          "games": 9226,
+          "lastSeen": 1798125455
         },
         {
           "charaId": 44,
@@ -4152,9 +4152,9 @@
       ],
       "season": {
         "6": {
-          "rank": 32,
-          "lastSeen": 1797964059,
-          "games": 25
+          "rank": 33,
+          "lastSeen": 1798125455,
+          "games": 50
         },
         "8": {
           "rank": 29,
@@ -4182,13 +4182,13 @@
         "rating": {
           "charaId": 6,
           "chara": "Jin",
-          "value": 1704
+          "value": 1730
         },
         "rank": {
           "charaId": 6,
           "chara": "Jin",
-          "rankId": 32,
-          "rankName": "God of Destruction III"
+          "rankId": 33,
+          "rankName": "God of Destruction IV"
         },
         "cardCharaId": 6
       }
@@ -4900,17 +4900,17 @@
         {
           "charaId": 9,
           "chara": "Steve",
-          "rating": 1806,
-          "deviation": 66,
-          "games": 4706,
-          "lastSeen": 1796728115
+          "rating": 1819,
+          "deviation": 65,
+          "games": 4709,
+          "lastSeen": 1798087379
         }
       ],
       "season": {
         "9": {
           "rank": 33,
-          "lastSeen": 1796728115,
-          "games": 0
+          "lastSeen": 1798087379,
+          "games": 3
         }
       },
       "backfilled": true,
@@ -4918,7 +4918,7 @@
         "rating": {
           "charaId": 9,
           "chara": "Steve",
-          "value": 1806
+          "value": 1819
         },
         "rank": {
           "charaId": 9,
@@ -5659,10 +5659,10 @@
         {
           "charaId": 44,
           "chara": "Armor King",
-          "rating": 1450,
-          "deviation": 72,
-          "games": 768,
-          "lastSeen": 1798035143
+          "rating": 1441,
+          "deviation": 68,
+          "games": 778,
+          "lastSeen": 1798123228
         },
         {
           "charaId": 6,
@@ -5755,8 +5755,8 @@
         },
         "44": {
           "rank": 29,
-          "lastSeen": 1798035143,
-          "games": 4
+          "lastSeen": 1798123228,
+          "games": 14
         }
       },
       "backfilled": true,
@@ -5914,10 +5914,10 @@
         {
           "charaId": 6,
           "chara": "Jin",
-          "rating": 1366,
+          "rating": 1313,
           "deviation": 65,
-          "games": 258,
-          "lastSeen": 1796575907
+          "games": 271,
+          "lastSeen": 1798087138
         },
         {
           "charaId": 8,
@@ -6028,9 +6028,9 @@
           "games": 0
         },
         "6": {
-          "rank": 27,
-          "lastSeen": 1796575907,
-          "games": 0
+          "rank": 28,
+          "lastSeen": 1798087138,
+          "games": 13
         },
         "7": {
           "rank": 24,
@@ -6098,8 +6098,8 @@
         "rank": {
           "charaId": 6,
           "chara": "Jin",
-          "rankId": 27,
-          "rankName": "Tekken God"
+          "rankId": 28,
+          "rankName": "Tekken God Supreme"
         },
         "cardCharaId": 6
       }
@@ -6179,10 +6179,10 @@
         {
           "charaId": 35,
           "chara": "Victor",
-          "rating": 1308,
+          "rating": 1354,
           "deviation": 62,
-          "games": 1068,
-          "lastSeen": 1798036363
+          "games": 1086,
+          "lastSeen": 1798156042
         },
         {
           "charaId": 46,
@@ -6196,8 +6196,8 @@
       "season": {
         "35": {
           "rank": 28,
-          "lastSeen": 1798036363,
-          "games": 30
+          "lastSeen": 1798156042,
+          "games": 48
         },
         "46": {
           "rank": 21,
@@ -6210,7 +6210,7 @@
         "rating": {
           "charaId": 35,
           "chara": "Victor",
-          "value": 1308
+          "value": 1354
         },
         "rank": {
           "charaId": 35,
