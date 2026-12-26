@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-25T00:35:35.000Z",
+  "updatedAt": "2026-12-26T00:25:12.000Z",
   "season": 3,
-  "scannedUntil": 1798158935,
+  "scannedUntil": 1798244712,
   "gamesCountedSince": "2026-12-04T11:38:04.000Z",
   "players": [
     {
@@ -1150,10 +1150,10 @@
         {
           "charaId": 14,
           "chara": "Lili",
-          "rating": 1576,
-          "deviation": 66,
-          "games": 4192,
-          "lastSeen": 1798141035
+          "rating": 1573,
+          "deviation": 64,
+          "games": 4213,
+          "lastSeen": 1798180235
         },
         {
           "charaId": 42,
@@ -1265,8 +1265,8 @@
         },
         "14": {
           "rank": 30,
-          "lastSeen": 1798141035,
-          "games": 90
+          "lastSeen": 1798180235,
+          "games": 111
         },
         "42": {
           "rank": 28,
@@ -1555,18 +1555,18 @@
         {
           "charaId": 2,
           "chara": "King",
-          "rating": 1938,
+          "rating": 1931,
           "deviation": 62,
-          "games": 1185,
-          "lastSeen": 1798123546
+          "games": 1245,
+          "lastSeen": 1798187751
         },
         {
           "charaId": 8,
           "chara": "Kazuya",
-          "rating": 1787,
+          "rating": 1821,
           "deviation": 61,
-          "games": 1341,
-          "lastSeen": 1797997589
+          "games": 1346,
+          "lastSeen": 1798204042
         },
         {
           "charaId": 44,
@@ -1643,9 +1643,9 @@
       ],
       "season": {
         "2": {
-          "rank": 34,
-          "lastSeen": 1798123546,
-          "games": 374
+          "rank": 35,
+          "lastSeen": 1798187751,
+          "games": 434
         },
         "6": {
           "rank": 34,
@@ -1653,9 +1653,9 @@
           "games": 47
         },
         "8": {
-          "rank": 32,
-          "lastSeen": 1797997589,
-          "games": 423
+          "rank": 33,
+          "lastSeen": 1798204042,
+          "games": 428
         },
         "16": {
           "rank": 30,
@@ -3145,10 +3145,10 @@
         {
           "charaId": 33,
           "chara": "Reina",
-          "rating": 1498,
-          "deviation": 67,
-          "games": 3807,
-          "lastSeen": 1796466986
+          "rating": 1547,
+          "deviation": 62,
+          "games": 3877,
+          "lastSeen": 1798193564
         },
         {
           "charaId": 6,
@@ -3191,8 +3191,8 @@
         },
         "33": {
           "rank": 30,
-          "lastSeen": 1796466986,
-          "games": 0
+          "lastSeen": 1798193564,
+          "games": 70
         }
       },
       "backfilled": true,
@@ -3952,10 +3952,10 @@
         {
           "charaId": 46,
           "chara": "Kunimitsu",
-          "rating": 1474,
+          "rating": 1561,
           "deviation": 65,
-          "games": 1282,
-          "lastSeen": 1798020367
+          "games": 1288,
+          "lastSeen": 1798222017
         },
         {
           "charaId": 45,
@@ -3987,8 +3987,8 @@
         },
         "46": {
           "rank": 30,
-          "lastSeen": 1798020367,
-          "games": 7
+          "lastSeen": 1798222017,
+          "games": 13
         }
       },
       "backfilled": true,
@@ -3996,7 +3996,7 @@
         "rating": {
           "charaId": 46,
           "chara": "Kunimitsu",
-          "value": 1474
+          "value": 1561
         },
         "rank": {
           "charaId": 46,
@@ -5659,10 +5659,10 @@
         {
           "charaId": 44,
           "chara": "Armor King",
-          "rating": 1441,
-          "deviation": 68,
-          "games": 778,
-          "lastSeen": 1798123228
+          "rating": 1413,
+          "deviation": 65,
+          "games": 795,
+          "lastSeen": 1798199022
         },
         {
           "charaId": 6,
@@ -5755,8 +5755,8 @@
         },
         "44": {
           "rank": 29,
-          "lastSeen": 1798123228,
-          "games": 14
+          "lastSeen": 1798199022,
+          "games": 31
         }
       },
       "backfilled": true,
