@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-26T23:52:31.000Z",
+  "updatedAt": "2026-12-28T00:06:11.000Z",
   "season": 3,
-  "scannedUntil": 1798329151,
+  "scannedUntil": 1798416371,
   "gamesCountedSince": "2026-12-04T11:38:04.000Z",
   "players": [
     {
@@ -1150,10 +1150,10 @@
         {
           "charaId": 14,
           "chara": "Lili",
-          "rating": 1573,
-          "deviation": 64,
-          "games": 4213,
-          "lastSeen": 1798180235
+          "rating": 1651,
+          "deviation": 63,
+          "games": 4261,
+          "lastSeen": 1798393625
         },
         {
           "charaId": 42,
@@ -1264,9 +1264,9 @@
           "games": 0
         },
         "14": {
-          "rank": 30,
-          "lastSeen": 1798180235,
-          "games": 111
+          "rank": 31,
+          "lastSeen": 1798393625,
+          "games": 159
         },
         "42": {
           "rank": 28,
@@ -1284,8 +1284,8 @@
         "rank": {
           "charaId": 14,
           "chara": "Lili",
-          "rankId": 30,
-          "rankName": "God of Destruction I"
+          "rankId": 31,
+          "rankName": "God of Destruction II"
         },
         "cardCharaId": 14
       }
@@ -1563,10 +1563,10 @@
         {
           "charaId": 8,
           "chara": "Kazuya",
-          "rating": 1770,
+          "rating": 1784,
           "deviation": 62,
-          "games": 1459,
-          "lastSeen": 1798296603
+          "games": 1462,
+          "lastSeen": 1798340350
         },
         {
           "charaId": 44,
@@ -1654,8 +1654,8 @@
         },
         "8": {
           "rank": 33,
-          "lastSeen": 1798296603,
-          "games": 541
+          "lastSeen": 1798340350,
+          "games": 544
         },
         "16": {
           "rank": 30,
@@ -2380,10 +2380,10 @@
         {
           "charaId": 28,
           "chara": "Zafina",
-          "rating": 1864,
+          "rating": 1915,
           "deviation": 63,
-          "games": 547,
-          "lastSeen": 1798329480
+          "games": 586,
+          "lastSeen": 1798369483
         },
         {
           "charaId": 29,
@@ -2583,8 +2583,8 @@
         },
         "28": {
           "rank": 34,
-          "lastSeen": 1798329480,
-          "games": 545
+          "lastSeen": 1798369483,
+          "games": 586
         },
         "29": {
           "rank": 34,
@@ -2658,10 +2658,18 @@
         {
           "charaId": 44,
           "chara": "Armor King",
-          "rating": 1908,
-          "deviation": 72,
-          "games": 466,
-          "lastSeen": 1794981469
+          "rating": 1958,
+          "deviation": 62,
+          "games": 527,
+          "lastSeen": 1798365138
+        },
+        {
+          "charaId": 6,
+          "chara": "Jin",
+          "rating": 1798,
+          "deviation": 67,
+          "games": 234,
+          "lastSeen": 1798378461
         },
         {
           "charaId": 3,
@@ -2694,14 +2702,6 @@
           "deviation": 79,
           "games": 1801,
           "lastSeen": 1790961307
-        },
-        {
-          "charaId": 6,
-          "chara": "Jin",
-          "rating": 1696,
-          "deviation": 77,
-          "games": 213,
-          "lastSeen": 1791712832
         },
         {
           "charaId": 17,
@@ -2815,8 +2815,8 @@
         },
         "6": {
           "rank": 31,
-          "lastSeen": 1791712832,
-          "games": 0
+          "lastSeen": 1798378461,
+          "games": 21
         },
         "8": {
           "rank": 29,
@@ -2850,8 +2850,8 @@
         },
         "44": {
           "rank": 34,
-          "lastSeen": 1794981469,
-          "games": 0
+          "lastSeen": 1798365138,
+          "games": 61
         },
         "46": {
           "rank": 31,
@@ -3952,10 +3952,10 @@
         {
           "charaId": 46,
           "chara": "Kunimitsu",
-          "rating": 1606,
-          "deviation": 65,
-          "games": 1295,
-          "lastSeen": 1798328382
+          "rating": 1582,
+          "deviation": 64,
+          "games": 1328,
+          "lastSeen": 1798380006
         },
         {
           "charaId": 45,
@@ -3987,8 +3987,8 @@
         },
         "46": {
           "rank": 30,
-          "lastSeen": 1798328382,
-          "games": 20
+          "lastSeen": 1798380006,
+          "games": 53
         }
       },
       "backfilled": true,
@@ -3996,7 +3996,7 @@
         "rating": {
           "charaId": 46,
           "chara": "Kunimitsu",
-          "value": 1606
+          "value": 1582
         },
         "rank": {
           "charaId": 46,
@@ -4684,6 +4684,14 @@
           "lastSeen": 1780516272
         },
         {
+          "charaId": 15,
+          "chara": "Dragunov",
+          "rating": 1474,
+          "deviation": 95,
+          "games": 92,
+          "lastSeen": 1798393298
+        },
+        {
           "charaId": 7,
           "chara": "Bryan",
           "rating": 1418,
@@ -4714,14 +4722,6 @@
           "deviation": 119,
           "games": 33,
           "lastSeen": 1771784398
-        },
-        {
-          "charaId": 15,
-          "chara": "Dragunov",
-          "rating": 1489,
-          "deviation": 117,
-          "games": 85,
-          "lastSeen": 1773678391
         },
         {
           "charaId": 22,
@@ -4837,6 +4837,11 @@
           "rank": 26,
           "lastSeen": 1780511807,
           "games": 0
+        },
+        "15": {
+          "rank": 26,
+          "lastSeen": 1798393298,
+          "games": 7
         },
         "19": {
           "rank": 25,
@@ -5400,6 +5405,14 @@
           "lastSeen": 1798289586
         },
         {
+          "charaId": 1,
+          "chara": "Law",
+          "rating": 1424,
+          "deviation": 63,
+          "games": 75,
+          "lastSeen": 1798374051
+        },
+        {
           "charaId": 43,
           "chara": "Fahkumram",
           "rating": 1485,
@@ -5569,6 +5582,11 @@
         }
       ],
       "season": {
+        "1": {
+          "rank": 28,
+          "lastSeen": 1798374051,
+          "games": 75
+        },
         "3": {
           "rank": 19,
           "lastSeen": 1778333749,
@@ -5659,10 +5677,10 @@
         {
           "charaId": 44,
           "chara": "Armor King",
-          "rating": 1451,
+          "rating": 1486,
           "deviation": 64,
-          "games": 800,
-          "lastSeen": 1798299211
+          "games": 804,
+          "lastSeen": 1798385283
         },
         {
           "charaId": 6,
@@ -5755,8 +5773,8 @@
         },
         "44": {
           "rank": 29,
-          "lastSeen": 1798299211,
-          "games": 36
+          "lastSeen": 1798385283,
+          "games": 40
         }
       },
       "backfilled": true,
@@ -6179,10 +6197,10 @@
         {
           "charaId": 35,
           "chara": "Victor",
-          "rating": 1328,
+          "rating": 1296,
           "deviation": 62,
-          "games": 1098,
-          "lastSeen": 1798300073
+          "games": 1107,
+          "lastSeen": 1798414374
         },
         {
           "charaId": 46,
@@ -6196,8 +6214,8 @@
       "season": {
         "35": {
           "rank": 28,
-          "lastSeen": 1798300073,
-          "games": 60
+          "lastSeen": 1798414374,
+          "games": 69
         },
         "46": {
           "rank": 21,
@@ -6210,7 +6228,7 @@
         "rating": {
           "charaId": 35,
           "chara": "Victor",
-          "value": 1328
+          "value": 1296
         },
         "rank": {
           "charaId": 35,
