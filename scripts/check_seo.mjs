@@ -34,18 +34,29 @@ for (const entry of xml("urlset > url")) {
 }
 assert(pages.has(`${origin}/`), "Beranda tidak ada di sitemap");
 const roster = JSON.parse(readFileSync("data/roster.json", "utf8"));
+const { players, season } = JSON.parse(readFileSync("data/snapshot.json", "utf8"));
+const ranks = JSON.parse(readFileSync("data/ranks.json", "utf8"));
+const guide = read("llms.txt");
+const entries = [...guide.matchAll(/^- \[(.*)\]\((https?:\/\/[^)]+)\)(?: — (.+))?$/gm)];
+const unescapeText = (text) => text.replace(/\\(.)/g, "$1");
+const profiles = new Map(entries.map(([, label, url, rank]) => [url, [unescapeText(label), unescapeText(rank ?? "")]]));
 for (const path of ["pemain", "en/players"]) {
   const $ = load(read(`${path}.html`));
   const links = new Set($("a[href]").toArray().map((a) => $(a).attr("href")));
-  for (const { slug } of roster) {
+  const noRank = path === "pemain" ? `Belum ada rank Season ${season}` : `No Season ${season} rank yet`;
+  for (const { slug, documentId, name } of roster) {
     const profile = `/${path}/${slug}`;
+    const url = new URL(profile, origin).href;
     assert(links.has(profile), `${profile} tidak ada di katalog`);
-    assert(pages.has(new URL(profile, origin).href), `${profile} tidak ada di sitemap`);
+    assert(pages.has(url), `${profile} tidak ada di sitemap`);
+    const stats = players.find((p) => p.documentId === documentId) ?? players.find((p) => !p.documentId && p.slug === slug);
+    const rank = stats?.top.rank;
+    const expected = rank ? ranks[rank.rankId] ?? rank.rankName : noRank;
+    assert.deepEqual(profiles.get(url), [name, expected], `Nama atau rank llms.txt berbeda untuk ${profile}`);
   }
 }
-const guide = read("llms.txt");
 assert.match(guide, /^# SGX Esport Semarang\n/);
-const listed = [...guide.matchAll(/^- .*\]\((https?:\/\/[^)]+)\)$/gm)].map(([, url]) => url);
+const listed = entries.map(([, , url]) => url);
 assert.deepEqual(listed.sort(), [...pages.keys()].sort(), "Tautan llms.txt berbeda dari sitemap");
 
 function checkGraph($, url, lang, links) {

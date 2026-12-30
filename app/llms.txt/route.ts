@@ -1,4 +1,4 @@
-import { publicPages } from "@/lib/discovery";
+import { navPages, playerPages } from "@/lib/discovery";
 import { dict } from "@/lib/i18n";
 import { locales } from "@/lib/paths";
 import { season, updatedLabel } from "@/lib/players";
@@ -20,7 +20,13 @@ export function GET() {
       t.home.whatText,
       `${t.data.updated(season)} ${updatedLabel(lang)} ${t.data.source} [Wavu Wank](https://wank.wavu.wiki/). ${t.data.explanation}`,
       "",
-      ...publicPages.map(({ urls, title }) => `- [${linkText(title(lang))}](${urls[lang]})`),
+      ...navPages.map(({ urls, title }) => `- [${linkText(title(lang))}](${urls[lang]})`),
+      "",
+      `### ${t.catalog.heading} · Tekken 8 · ${t.player.topRank(season)}`,
+      "",
+      ...playerPages.map(({ urls, name, rank }) =>
+        `- [${linkText(name)}](${urls[lang]}) — ${linkText(rank ?? t.data.noRank(season))}`,
+      ),
       "",
     );
   }
