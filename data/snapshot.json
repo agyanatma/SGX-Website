@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31T01:09:38.000Z",
+  "updatedAt": "2026-12-31T12:32:19.000Z",
   "season": 3,
-  "scannedUntil": 1798679378,
+  "scannedUntil": 1798720339,
   "gamesCountedSince": "2026-12-04T11:38:04.000Z",
   "players": [
     {
@@ -1781,28 +1781,36 @@
       "inGameName": "SGX | MEUNANGNA",
       "ratings": [
         {
-          "charaId": 39,
-          "chara": "Lidia",
-          "rating": 1604,
-          "deviation": 72,
-          "games": 1660,
-          "lastSeen": 1796489227
-        },
-        {
           "charaId": 32,
           "chara": "Jun",
-          "rating": 1556,
-          "deviation": 67,
-          "games": 1465,
-          "lastSeen": 1797952526
+          "rating": 1568,
+          "deviation": 65,
+          "games": 1472,
+          "lastSeen": 1798716854
+        },
+        {
+          "charaId": 39,
+          "chara": "Lidia",
+          "rating": 1559,
+          "deviation": 69,
+          "games": 1665,
+          "lastSeen": 1798715434
         },
         {
           "charaId": 12,
           "chara": "Devil Jin",
-          "rating": 1353,
+          "rating": 1342,
           "deviation": 64,
-          "games": 240,
-          "lastSeen": 1798036247
+          "games": 242,
+          "lastSeen": 1798714561
+        },
+        {
+          "charaId": 15,
+          "chara": "Dragunov",
+          "rating": 1241,
+          "deviation": 74,
+          "games": 127,
+          "lastSeen": 1798714052
         },
         {
           "charaId": 33,
@@ -1827,14 +1835,6 @@
           "deviation": 79,
           "games": 636,
           "lastSeen": 1796488089
-        },
-        {
-          "charaId": 15,
-          "chara": "Dragunov",
-          "rating": 1245,
-          "deviation": 75,
-          "games": 121,
-          "lastSeen": 1798036943
         },
         {
           "charaId": 6,
@@ -1893,18 +1893,18 @@
         },
         "12": {
           "rank": 29,
-          "lastSeen": 1798036247,
-          "games": 78
+          "lastSeen": 1798714561,
+          "games": 80
         },
         "15": {
           "rank": 29,
-          "lastSeen": 1798036943,
-          "games": 21
+          "lastSeen": 1798714052,
+          "games": 27
         },
         "32": {
           "rank": 31,
-          "lastSeen": 1797952526,
-          "games": 34
+          "lastSeen": 1798716854,
+          "games": 41
         },
         "33": {
           "rank": 29,
@@ -1913,8 +1913,8 @@
         },
         "39": {
           "rank": 31,
-          "lastSeen": 1796489227,
-          "games": 7
+          "lastSeen": 1798715434,
+          "games": 12
         },
         "46": {
           "rank": 29,
@@ -1930,12 +1930,12 @@
           "value": 1814
         },
         "rank": {
-          "charaId": 39,
-          "chara": "Lidia",
+          "charaId": 32,
+          "chara": "Jun",
           "rankId": 31,
           "rankName": "God of Destruction II"
         },
-        "cardCharaId": 39
+        "cardCharaId": 32
       }
     },
     {
@@ -2388,10 +2388,10 @@
         {
           "charaId": 16,
           "chara": "Leo",
-          "rating": 1602,
-          "deviation": 64,
-          "games": 120,
-          "lastSeen": 1798621761
+          "rating": 1656,
+          "deviation": 63,
+          "games": 139,
+          "lastSeen": 1798718288
         },
         {
           "charaId": 29,
@@ -2573,8 +2573,8 @@
       "season": {
         "16": {
           "rank": 31,
-          "lastSeen": 1798621761,
-          "games": 74
+          "lastSeen": 1798718288,
+          "games": 93
         },
         "23": {
           "rank": 35,
@@ -2671,10 +2671,10 @@
         {
           "charaId": 6,
           "chara": "Jin",
-          "rating": 1834,
+          "rating": 1866,
           "deviation": 63,
-          "games": 275,
-          "lastSeen": 1798522502
+          "games": 280,
+          "lastSeen": 1798701932
         },
         {
           "charaId": 3,
@@ -2819,9 +2819,9 @@
           "games": 0
         },
         "6": {
-          "rank": 32,
-          "lastSeen": 1798522502,
-          "games": 62
+          "rank": 33,
+          "lastSeen": 1798701932,
+          "games": 67
         },
         "8": {
           "rank": 29,
@@ -3957,10 +3957,10 @@
         {
           "charaId": 46,
           "chara": "Kunimitsu",
-          "rating": 1589,
-          "deviation": 63,
-          "games": 1350,
-          "lastSeen": 1798591353
+          "rating": 1604,
+          "deviation": 62,
+          "games": 1367,
+          "lastSeen": 1798707492
         },
         {
           "charaId": 45,
@@ -3992,8 +3992,8 @@
         },
         "46": {
           "rank": 31,
-          "lastSeen": 1798591353,
-          "games": 75
+          "lastSeen": 1798707492,
+          "games": 92
         }
       },
       "backfilled": true,
@@ -4001,7 +4001,7 @@
         "rating": {
           "charaId": 46,
           "chara": "Kunimitsu",
-          "value": 1589
+          "value": 1604
         },
         "rank": {
           "charaId": 46,
@@ -4109,26 +4109,26 @@
         {
           "charaId": 6,
           "chara": "Jin",
-          "rating": 1730,
-          "deviation": 66,
-          "games": 9226,
-          "lastSeen": 1798125455
-        },
-        {
-          "charaId": 12,
-          "chara": "Devil Jin",
-          "rating": 1542,
-          "deviation": 68,
-          "games": 1539,
-          "lastSeen": 1798281063
+          "rating": 1734,
+          "deviation": 63,
+          "games": 9246,
+          "lastSeen": 1798720829
         },
         {
           "charaId": 44,
           "chara": "Armor King",
-          "rating": 1635,
-          "deviation": 75,
-          "games": 1289,
-          "lastSeen": 1793425571
+          "rating": 1572,
+          "deviation": 72,
+          "games": 1293,
+          "lastSeen": 1798716414
+        },
+        {
+          "charaId": 12,
+          "chara": "Devil Jin",
+          "rating": 1536,
+          "deviation": 65,
+          "games": 1551,
+          "lastSeen": 1798715594
         },
         {
           "charaId": 8,
@@ -4158,8 +4158,8 @@
       "season": {
         "6": {
           "rank": 33,
-          "lastSeen": 1798125455,
-          "games": 50
+          "lastSeen": 1798720829,
+          "games": 66
         },
         "8": {
           "rank": 29,
@@ -4168,8 +4168,8 @@
         },
         "12": {
           "rank": 30,
-          "lastSeen": 1798281063,
-          "games": 18
+          "lastSeen": 1798715594,
+          "games": 30
         },
         "15": {
           "rank": 29,
@@ -4178,8 +4178,8 @@
         },
         "44": {
           "rank": 31,
-          "lastSeen": 1793425571,
-          "games": 0
+          "lastSeen": 1798716414,
+          "games": 4
         }
       },
       "backfilled": true,
@@ -4187,7 +4187,7 @@
         "rating": {
           "charaId": 6,
           "chara": "Jin",
-          "value": 1730
+          "value": 1734
         },
         "rank": {
           "charaId": 6,
@@ -6242,6 +6242,71 @@
           "rankName": "Tekken God Supreme"
         },
         "cardCharaId": 35
+      }
+    },
+    {
+      "documentId": "b0157gy82v7s7p2gamq4y0ya",
+      "tekkenId": "2DL83hM4REbE",
+      "slug": "shynn",
+      "name": "Shynn",
+      "inGameName": "..S..",
+      "ratings": [
+        {
+          "charaId": 17,
+          "chara": "Lars",
+          "rating": 1617,
+          "deviation": 86,
+          "games": 5640,
+          "lastSeen": 1790160226
+        },
+        {
+          "charaId": 44,
+          "chara": "Armor King",
+          "rating": 1442,
+          "deviation": 88,
+          "games": 367,
+          "lastSeen": 1787815862
+        },
+        {
+          "charaId": 7,
+          "chara": "Bryan",
+          "rating": 1032,
+          "deviation": 166,
+          "games": 8,
+          "lastSeen": 1780976877
+        }
+      ],
+      "season": {
+        "7": {
+          "rank": 28,
+          "lastSeen": 1780976877,
+          "games": 0
+        },
+        "17": {
+          "rank": 30,
+          "lastSeen": 1790160226,
+          "games": 0
+        },
+        "44": {
+          "rank": 28,
+          "lastSeen": 1787815862,
+          "games": 0
+        }
+      },
+      "backfilled": true,
+      "top": {
+        "rating": {
+          "charaId": 17,
+          "chara": "Lars",
+          "value": 1617
+        },
+        "rank": {
+          "charaId": 17,
+          "chara": "Lars",
+          "rankId": 30,
+          "rankName": "God of Destruction I"
+        },
+        "cardCharaId": 17
       }
     }
   ]
