@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31T12:32:19.000Z",
+  "updatedAt": "2027-01-01T01:29:59.000Z",
   "season": 3,
-  "scannedUntil": 1798720339,
+  "scannedUntil": 1798766999,
   "gamesCountedSince": "2026-12-04T11:38:04.000Z",
   "players": [
     {
@@ -699,10 +699,10 @@
         {
           "charaId": 8,
           "chara": "Kazuya",
-          "rating": 1513,
+          "rating": 1547,
           "deviation": 62,
-          "games": 3812,
-          "lastSeen": 1798636833
+          "games": 3828,
+          "lastSeen": 1798725879
         },
         {
           "charaId": 32,
@@ -785,8 +785,8 @@
         },
         "8": {
           "rank": 31,
-          "lastSeen": 1798636833,
-          "games": 184
+          "lastSeen": 1798725879,
+          "games": 200
         },
         "12": {
           "rank": 25,
@@ -883,20 +883,20 @@
           "lastSeen": 1794185716
         },
         {
+          "charaId": 33,
+          "chara": "Reina",
+          "rating": 1752,
+          "deviation": 62,
+          "games": 878,
+          "lastSeen": 1798752080
+        },
+        {
           "charaId": 8,
           "chara": "Kazuya",
           "rating": 1749,
           "deviation": 63,
           "games": 1705,
           "lastSeen": 1798649082
-        },
-        {
-          "charaId": 33,
-          "chara": "Reina",
-          "rating": 1725,
-          "deviation": 62,
-          "games": 871,
-          "lastSeen": 1798543317
         },
         {
           "charaId": 7,
@@ -933,10 +933,10 @@
         {
           "charaId": 13,
           "chara": "Feng",
-          "rating": 1731,
-          "deviation": 81,
-          "games": 643,
-          "lastSeen": 1794190603
+          "rating": 1751,
+          "deviation": 79,
+          "games": 645,
+          "lastSeen": 1798752588
         },
         {
           "charaId": 40,
@@ -1008,8 +1008,8 @@
         },
         "13": {
           "rank": 31,
-          "lastSeen": 1794190603,
-          "games": 0
+          "lastSeen": 1798752588,
+          "games": 2
         },
         "15": {
           "rank": 33,
@@ -1023,8 +1023,8 @@
         },
         "33": {
           "rank": 32,
-          "lastSeen": 1798543317,
-          "games": 27
+          "lastSeen": 1798752080,
+          "games": 34
         },
         "34": {
           "rank": 32,
@@ -2388,10 +2388,10 @@
         {
           "charaId": 16,
           "chara": "Leo",
-          "rating": 1656,
+          "rating": 1736,
           "deviation": 63,
-          "games": 139,
-          "lastSeen": 1798718288
+          "games": 169,
+          "lastSeen": 1798741961
         },
         {
           "charaId": 29,
@@ -2572,9 +2572,9 @@
       ],
       "season": {
         "16": {
-          "rank": 31,
-          "lastSeen": 1798718288,
-          "games": 93
+          "rank": 32,
+          "lastSeen": 1798741961,
+          "games": 123
         },
         "23": {
           "rank": 35,
@@ -4109,18 +4109,18 @@
         {
           "charaId": 6,
           "chara": "Jin",
-          "rating": 1734,
+          "rating": 1744,
           "deviation": 63,
-          "games": 9246,
-          "lastSeen": 1798720829
+          "games": 9274,
+          "lastSeen": 1798739057
         },
         {
           "charaId": 44,
           "chara": "Armor King",
-          "rating": 1572,
-          "deviation": 72,
-          "games": 1293,
-          "lastSeen": 1798716414
+          "rating": 1621,
+          "deviation": 66,
+          "games": 1308,
+          "lastSeen": 1798742495
         },
         {
           "charaId": 12,
@@ -4158,8 +4158,8 @@
       "season": {
         "6": {
           "rank": 33,
-          "lastSeen": 1798720829,
-          "games": 66
+          "lastSeen": 1798739057,
+          "games": 98
         },
         "8": {
           "rank": 29,
@@ -4178,8 +4178,8 @@
         },
         "44": {
           "rank": 31,
-          "lastSeen": 1798716414,
-          "games": 4
+          "lastSeen": 1798742495,
+          "games": 19
         }
       },
       "backfilled": true,
@@ -4187,7 +4187,7 @@
         "rating": {
           "charaId": 6,
           "chara": "Jin",
-          "value": 1734
+          "value": 1744
         },
         "rank": {
           "charaId": 6,
