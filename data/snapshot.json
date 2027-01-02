@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-01T01:29:59.000Z",
+  "updatedAt": "2027-01-02T01:30:46.000Z",
   "season": 3,
-  "scannedUntil": 1798766999,
+  "scannedUntil": 1798853446,
   "gamesCountedSince": "2026-12-04T11:38:04.000Z",
   "players": [
     {
@@ -12,20 +12,20 @@
       "inGameName": "Gya​BaN",
       "ratings": [
         {
+          "charaId": 40,
+          "chara": "Heihachi",
+          "rating": 2016,
+          "deviation": 67,
+          "games": 1594,
+          "lastSeen": 1798803634
+        },
+        {
           "charaId": 48,
           "chara": "Roger",
           "rating": 1968,
           "deviation": 68,
           "games": 210,
           "lastSeen": 1796567028
-        },
-        {
-          "charaId": 40,
-          "chara": "Heihachi",
-          "rating": 1904,
-          "deviation": 68,
-          "games": 1564,
-          "lastSeen": 1797822759
         },
         {
           "charaId": 42,
@@ -46,10 +46,10 @@
         {
           "charaId": 34,
           "chara": "Azucena",
-          "rating": 1942,
-          "deviation": 87,
-          "games": 3396,
-          "lastSeen": 1786848277
+          "rating": 1872,
+          "deviation": 70,
+          "games": 3424,
+          "lastSeen": 1798815830
         },
         {
           "charaId": 36,
@@ -277,9 +277,9 @@
           "games": 0
         },
         "34": {
-          "rank": 32,
-          "lastSeen": 1786848277,
-          "games": 0
+          "rank": 33,
+          "lastSeen": 1798815830,
+          "games": 28
         },
         "36": {
           "rank": 34,
@@ -288,8 +288,8 @@
         },
         "40": {
           "rank": 34,
-          "lastSeen": 1797822759,
-          "games": 13
+          "lastSeen": 1798803634,
+          "games": 43
         },
         "42": {
           "rank": 31,
@@ -325,17 +325,17 @@
       "backfilled": true,
       "top": {
         "rating": {
-          "charaId": 48,
-          "chara": "Roger",
-          "value": 1968
+          "charaId": 40,
+          "chara": "Heihachi",
+          "value": 2016
         },
         "rank": {
-          "charaId": 48,
-          "chara": "Roger Jr.",
+          "charaId": 40,
+          "chara": "Heihachi",
           "rankId": 34,
           "rankName": "God of Destruction V"
         },
-        "cardCharaId": 48
+        "cardCharaId": 40
       }
     },
     {
@@ -691,18 +691,18 @@
         {
           "charaId": 21,
           "chara": "Nina",
-          "rating": 1839,
+          "rating": 1827,
           "deviation": 64,
-          "games": 3966,
-          "lastSeen": 1797815166
+          "games": 3971,
+          "lastSeen": 1798823599
         },
         {
           "charaId": 8,
           "chara": "Kazuya",
-          "rating": 1547,
+          "rating": 1524,
           "deviation": 62,
-          "games": 3828,
-          "lastSeen": 1798725879
+          "games": 3841,
+          "lastSeen": 1798822672
         },
         {
           "charaId": 32,
@@ -785,8 +785,8 @@
         },
         "8": {
           "rank": 31,
-          "lastSeen": 1798725879,
-          "games": 200
+          "lastSeen": 1798822672,
+          "games": 213
         },
         "12": {
           "rank": 25,
@@ -795,8 +795,8 @@
         },
         "21": {
           "rank": 33,
-          "lastSeen": 1797815166,
-          "games": 141
+          "lastSeen": 1798823599,
+          "games": 146
         },
         "32": {
           "rank": 30,
@@ -824,7 +824,7 @@
         "rating": {
           "charaId": 21,
           "chara": "Nina",
-          "value": 1839
+          "value": 1827
         },
         "rank": {
           "charaId": 21,
@@ -1563,10 +1563,10 @@
         {
           "charaId": 8,
           "chara": "Kazuya",
-          "rating": 1749,
+          "rating": 1764,
           "deviation": 61,
-          "games": 1467,
-          "lastSeen": 1798549238
+          "games": 1482,
+          "lastSeen": 1798809200
         },
         {
           "charaId": 44,
@@ -1654,8 +1654,8 @@
         },
         "8": {
           "rank": 33,
-          "lastSeen": 1798549238,
-          "games": 549
+          "lastSeen": 1798809200,
+          "games": 564
         },
         "16": {
           "rank": 30,
@@ -2388,10 +2388,10 @@
         {
           "charaId": 16,
           "chara": "Leo",
-          "rating": 1736,
-          "deviation": 63,
-          "games": 169,
-          "lastSeen": 1798741961
+          "rating": 1764,
+          "deviation": 62,
+          "games": 230,
+          "lastSeen": 1798832021
         },
         {
           "charaId": 29,
@@ -2573,8 +2573,8 @@
       "season": {
         "16": {
           "rank": 32,
-          "lastSeen": 1798741961,
-          "games": 123
+          "lastSeen": 1798832021,
+          "games": 184
         },
         "23": {
           "rank": 35,
@@ -2671,10 +2671,10 @@
         {
           "charaId": 6,
           "chara": "Jin",
-          "rating": 1866,
+          "rating": 1892,
           "deviation": 63,
-          "games": 280,
-          "lastSeen": 1798701932
+          "games": 285,
+          "lastSeen": 1798790282
         },
         {
           "charaId": 3,
@@ -2820,8 +2820,8 @@
         },
         "6": {
           "rank": 33,
-          "lastSeen": 1798701932,
-          "games": 67
+          "lastSeen": 1798790282,
+          "games": 72
         },
         "8": {
           "rank": 29,
@@ -3224,6 +3224,14 @@
       "inGameName": "starkoverflow",
       "ratings": [
         {
+          "charaId": 22,
+          "chara": "Lee",
+          "rating": 1949,
+          "deviation": 74,
+          "games": 1620,
+          "lastSeen": 1798802619
+        },
+        {
           "charaId": 29,
           "chara": "Leroy",
           "rating": 1863,
@@ -3234,18 +3242,18 @@
         {
           "charaId": 40,
           "chara": "Heihachi",
-          "rating": 1815,
+          "rating": 1812,
           "deviation": 65,
-          "games": 744,
-          "lastSeen": 1798038793
+          "games": 752,
+          "lastSeen": 1798802198
         },
         {
           "charaId": 35,
           "chara": "Victor",
-          "rating": 1739,
-          "deviation": 70,
-          "games": 1271,
-          "lastSeen": 1797759645
+          "rating": 1759,
+          "deviation": 67,
+          "games": 1288,
+          "lastSeen": 1798805799
         },
         {
           "charaId": 8,
@@ -3254,14 +3262,6 @@
           "deviation": 70,
           "games": 307,
           "lastSeen": 1797147965
-        },
-        {
-          "charaId": 22,
-          "chara": "Lee",
-          "rating": 1923,
-          "deviation": 76,
-          "games": 1618,
-          "lastSeen": 1792691224
         },
         {
           "charaId": 24,
@@ -3319,9 +3319,9 @@
           "games": 0
         },
         "22": {
-          "rank": 33,
-          "lastSeen": 1792691224,
-          "games": 0
+          "rank": 34,
+          "lastSeen": 1798802619,
+          "games": 2
         },
         "23": {
           "rank": 29,
@@ -3340,13 +3340,13 @@
         },
         "35": {
           "rank": 31,
-          "lastSeen": 1797759645,
-          "games": 3
+          "lastSeen": 1798805799,
+          "games": 20
         },
         "40": {
-          "rank": 32,
-          "lastSeen": 1798038793,
-          "games": 22
+          "rank": 33,
+          "lastSeen": 1798802198,
+          "games": 30
         },
         "48": {
           "rank": 29,
@@ -3359,15 +3359,15 @@
         "rating": {
           "charaId": 22,
           "chara": "Lee",
-          "value": 1923
+          "value": 1949
         },
         "rank": {
-          "charaId": 29,
-          "chara": "Leroy",
+          "charaId": 22,
+          "chara": "Lee",
           "rankId": 34,
           "rankName": "God of Destruction V"
         },
-        "cardCharaId": 29
+        "cardCharaId": 22
       }
     },
     {
@@ -3957,10 +3957,10 @@
         {
           "charaId": 46,
           "chara": "Kunimitsu",
-          "rating": 1604,
-          "deviation": 62,
-          "games": 1367,
-          "lastSeen": 1798707492
+          "rating": 1623,
+          "deviation": 63,
+          "games": 1388,
+          "lastSeen": 1798821598
         },
         {
           "charaId": 45,
@@ -3992,8 +3992,8 @@
         },
         "46": {
           "rank": 31,
-          "lastSeen": 1798707492,
-          "games": 92
+          "lastSeen": 1798821598,
+          "games": 113
         }
       },
       "backfilled": true,
@@ -4001,7 +4001,7 @@
         "rating": {
           "charaId": 46,
           "chara": "Kunimitsu",
-          "value": 1604
+          "value": 1623
         },
         "rank": {
           "charaId": 46,
@@ -5690,10 +5690,10 @@
         {
           "charaId": 44,
           "chara": "Armor King",
-          "rating": 1393,
+          "rating": 1382,
           "deviation": 63,
-          "games": 834,
-          "lastSeen": 1798553012
+          "games": 857,
+          "lastSeen": 1798813671
         },
         {
           "charaId": 14,
@@ -5778,8 +5778,8 @@
         },
         "44": {
           "rank": 29,
-          "lastSeen": 1798553012,
-          "games": 70
+          "lastSeen": 1798813671,
+          "games": 93
         }
       },
       "backfilled": true,
